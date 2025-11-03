@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Quiz Type - PATHFINDER</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .quiz-selection-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 30px;
+        }
+        
+        .quiz-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .quiz-card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            text-align: center;
+        }
+        
+        .quiz-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+        
+        .quiz-card h2 {
+            color: #2563eb;
+            margin-bottom: 15px;
+        }
+        
+        .quiz-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .quiz-card .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background 0.3s;
+        }
+        
+        .quiz-card .btn:hover {
+            background: #1d4ed8;
+        }
+        
+        .requirements {
+            background: #f0f9ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 0.9em;
+        }
+        
+        .requirements h4 {
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+        
+        .requirements ul {
+            text-align: left;
+            margin-left: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .quiz-options {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="{{ url_for('home') }}" class="nav-brand">PATHFINDER</a>
+            <div class="nav-links">
+                <a href="{{ url_for('home') }}" class="nav-link">Home</a>
+                <a href="{{ url_for('profile') }}" class="nav-link">Profile</a>
+                <a href="{{ url_for('logout') }}" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="quiz-selection-container">
+        <h1 style="text-align: center; color: #1e293b; margin-bottom: 10px;">Choose Your Career Quiz</h1>
+        <p style="text-align: center; color: #64748b; margin-bottom: 30px;">
+            Select the quiz that matches your current education level
+        </p>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="quiz-options">
+            <!-- 10th Grade Quiz -->
+            <div class="quiz-card">
+                <h2>After 10th Quiz</h2>
+                <p>For students who have completed 10th grade and are exploring career paths before choosing their stream in 11th/12th.</p>
+                
+                <div class="requirements">
+                    <h4>What You'll Need:</h4>
+                    <ul>
+                        <li>10th grade percentage</li>
+                        <li>Basic interests & skills</li>
+                        <li>8 aptitude questions</li>
+                    </ul>
+                </div>
+                
+                <a href="{{ url_for('quiz_profile_check', quiz_type='after_10th') }}" class="btn">Start 10th Quiz</a>
+            </div>
+
+            <!-- 12th Grade Quiz -->
+            <div class="quiz-card">
+                <h2>After 12th Quiz</h2>
+                <p>For students who have completed or are completing 12th grade and want detailed career recommendations based on their stream.</p>
+                
+                <div class="requirements">
+                    <h4>What You'll Need:</h4>
+                    <ul>
+                        <li>Both 10th & 12th percentages</li>
+                        <li>Stream selection</li>
+                        <li>Career preferences (affordability, job sector, etc.)</li>
+                        <li>20 comprehensive questions</li>
+                    </ul>
+                </div>
+                
+                <a href="{{ url_for('quiz_profile_check', quiz_type='after_12th') }}" class="btn">Start 12th Quiz</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

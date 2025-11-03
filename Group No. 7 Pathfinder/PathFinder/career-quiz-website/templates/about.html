@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PATHFINDER - About</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">PATHFINDER</h1>
+            <div class="nav-menu">
+                <a href="{{ url_for('home') }}" class="nav-link">Home</a>
+                {% if user %}
+                    <a href="{{ url_for('profile') }}" class="nav-link">Profile</a>
+                    <a href="{{ url_for('logout') }}" class="nav-link">Logout</a>
+                {% else %}
+                    <a href="{{ url_for('login') }}" class="nav-link">Login</a>
+                    <a href="{{ url_for('register') }}" class="nav-link">Register</a>
+                {% endif %}
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Section with Image -->
+        <div class="about-hero" style="text-align: center; margin-bottom: 4rem;">
+            <div class="hero-image" style="margin-bottom: 2rem;">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                     alt="Students planning their future careers" 
+                     style="width: 100%; max-width: 600px; height: 350px; object-fit: cover; border-radius: 1rem; box-shadow: var(--shadow-xl); margin: 0 auto; display: block;">
+            </div>
+            <h1>About PATHFINDER</h1>
+            <p class="hero-subtitle" style="font-size: 1.25rem; color: var(--text-secondary); max-width: 700px; margin: 0 auto;">Empowering students to discover their perfect career path through cutting-edge AI technology and personalized guidance</p>
+        </div>
+        
+        <div class="about-section" style="background: var(--bg-primary); padding: 3rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); margin-bottom: 3rem; border-left: 4px solid var(--primary-color);">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                <div style="font-size: 2.5rem;">🎯</div>
+                <h2 style="margin: 0; color: var(--primary-color);">Our Mission</h2>
+            </div>
+            <p style="font-size: 1.1rem; line-height: 1.7; color: var(--text-secondary);">PATHFINDER is dedicated to helping students discover their ideal career paths through AI-powered analysis and personalized guidance. We believe that every student has unique talents and potential, and our platform helps them identify and develop these strengths to build successful careers.</p>
+        </div>
+
+        <div class="about-section" style="background: var(--bg-primary); padding: 3rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); margin-bottom: 3rem; border-left: 4px solid var(--success-color);">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                <div style="font-size: 2.5rem;">🚀</div>
+                <h2 style="margin: 0; color: var(--success-color);">Our Vision</h2>
+            </div>
+            <p style="font-size: 1.1rem; line-height: 1.7; color: var(--text-secondary);">To become the leading career guidance platform that empowers students to make informed decisions about their future, reducing career uncertainty and increasing job satisfaction through data-driven insights and comprehensive educational support.</p>
+        </div>
+
+        <div class="about-section" style="margin-bottom: 4rem;">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">⚙️</div>
+                <h2 style="color: var(--primary-color);">How It Works</h2>
+                <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">Our simple 4-step process guides you from assessment to career development</p>
+            </div>
+            <div class="process-steps" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                <div class="step" style="background: var(--bg-primary); padding: 2.5rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); text-align: center; position: relative; overflow: hidden; transition: all 0.3s ease;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📝</div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">1. Take the Quiz</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.6;">Answer comprehensive questions tailored to your grade level: 8 questions for 10th grade (Multiple Intelligence Assessment) or 20 questions for 12th grade (5 detailed sections).</p>
+                </div>
+                <div class="step" style="background: var(--bg-primary); padding: 2.5rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); text-align: center; position: relative; overflow: hidden; transition: all 0.3s ease;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🤖</div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">2. AI Analysis</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.6;">Our advanced machine learning algorithms analyze your responses along with your academic profile to identify the best career matches.</p>
+                </div>
+                <div class="step" style="background: var(--bg-primary); padding: 2.5rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); text-align: center; position: relative; overflow: hidden; transition: all 0.3s ease;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📊</div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">3. Get Recommendations</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.6;">Receive personalized career recommendations with suitability percentages and detailed explanations.</p>
+                </div>
+                <div class="step" style="background: var(--bg-primary); padding: 2.5rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); text-align: center; position: relative; overflow: hidden; transition: all 0.3s ease;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📚</div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">4. Develop Skills</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.6;">Access curated learning resources and skill development paths for your recommended careers.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section" style="margin-bottom: 4rem;">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">✨</div>
+                <h2 style="color: var(--primary-color);">Key Features</h2>
+                <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">Discover what makes PATHFINDER the perfect choice for your career journey</p>
+            </div>
+            <div class="features-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="feature-item" style="background: var(--bg-primary); padding: 2rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); transition: all 0.3s ease; border: 2px solid transparent;">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎯</div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Dual Quiz System</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.6;">Separate quizzes for After 10th and After 12th students, each tailored to their educational stage and career options.</p>
+                </div>
+                <div class="feature-item" style="background: var(--bg-primary); padding: 2rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); transition: all 0.3s ease; border: 2px solid transparent;">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">🤖</div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">AI-Powered Analysis</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.6;">Advanced machine learning algorithms that consider multiple factors including academic performance, interests, and personality traits.</p>
+                </div>
+                <div class="feature-item" style="background: var(--bg-primary); padding: 2rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); transition: all 0.3s ease; border: 2px solid transparent;">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">📚</div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Comprehensive Guidance</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.6;">Detailed career information, skill requirements, and learning resources for each recommended career path.</p>
+                </div>
+                <div class="feature-item" style="background: var(--bg-primary); padding: 2rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); transition: all 0.3s ease; border: 2px solid transparent;">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">👤</div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Personalized Profiles</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.6;">Track your quiz history, update your academic information, and monitor your career exploration journey.</p>
+                </div>
+                <div class="feature-item" style="background: var(--bg-primary); padding: 2rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); transition: all 0.3s ease; border: 2px solid transparent;">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎓</div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Educational Focus</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.6;">Career recommendations that consider your academic background, performance, and educational goals.</p>
+                </div>
+                <div class="feature-item" style="background: var(--bg-primary); padding: 2rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); transition: all 0.3s ease; border: 2px solid transparent;">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">💡</div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Motivational Support</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.6;">Positive guidance and alternative pathways for students with different academic performance levels.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section" style="background: var(--bg-primary); padding: 3rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); margin-bottom: 3rem; border-left: 4px solid var(--accent-color);">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                <div style="font-size: 2.5rem;">🔧</div>
+                <h2 style="margin: 0; color: var(--accent-color);">Our Technology</h2>
+            </div>
+            <p style="font-size: 1.1rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 2rem;">PATHFINDER uses cutting-edge technology to provide accurate career guidance:</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                <div style="background: var(--bg-secondary); padding: 1.5rem; border-radius: var(--radius-lg); border-left: 3px solid var(--primary-color);">
+                    <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;">🧠 Machine Learning</h4>
+                    <p style="color: var(--text-secondary); margin: 0; font-size: 0.9rem;">Random Forest algorithms trained on extensive career data</p>
+                </div>
+                <div style="background: var(--bg-secondary); padding: 1.5rem; border-radius: var(--radius-lg); border-left: 3px solid var(--success-color);">
+                    <h4 style="color: var(--success-color); margin-bottom: 0.5rem;">📊 Data Analysis</h4>
+                    <p style="color: var(--text-secondary); margin: 0; font-size: 0.9rem;">Comprehensive analysis of academic performance, interests, and personality traits</p>
+                </div>
+                <div style="background: var(--bg-secondary); padding: 1.5rem; border-radius: var(--radius-lg); border-left: 3px solid var(--accent-color);">
+                    <h4 style="color: var(--accent-color); margin-bottom: 0.5rem;">🔐 Secure Authentication</h4>
+                    <p style="color: var(--text-secondary); margin: 0; font-size: 0.9rem;">JWT-based authentication system for user security</p>
+                </div>
+                <div style="background: var(--bg-secondary); padding: 1.5rem; border-radius: var(--radius-lg); border-left: 3px solid var(--error-color);">
+                    <h4 style="color: var(--error-color); margin-bottom: 0.5rem;">💻 Modern Interface</h4>
+                    <p style="color: var(--text-secondary); margin: 0; font-size: 0.9rem;">Responsive design built with HTML5, CSS3, and JavaScript</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section" style="background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white; padding: 3rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-xl); margin-bottom: 3rem; text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 1rem;">📞</div>
+            <h2 style="margin-bottom: 1rem; color: white;">Contact Us</h2>
+            <p style="margin-bottom: 2rem; opacity: 0.9;">Have questions or feedback? We'd love to hear from you!</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                <div style="background: rgba(255, 255, 255, 0.1); padding: 1.5rem; border-radius: var(--radius-lg); backdrop-filter: blur(10px);">
+                    <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">📧</div>
+                    <h4 style="margin-bottom: 0.5rem;">Email</h4>
+                    <p style="margin: 0; opacity: 0.9;">support@pathfinder.com</p>
+                </div>
+                <div style="background: rgba(255, 255, 255, 0.1); padding: 1.5rem; border-radius: var(--radius-lg); backdrop-filter: blur(10px);">
+                    <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">📱</div>
+                    <h4 style="margin-bottom: 0.5rem;">Phone</h4>
+                    <p style="margin: 0; opacity: 0.9;">+1 (555) 123-4567</p>
+                </div>
+                <div style="background: rgba(255, 255, 255, 0.1); padding: 1.5rem; border-radius: var(--radius-lg); backdrop-filter: blur(10px);">
+                    <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">📍</div>
+                    <h4 style="margin-bottom: 0.5rem;">Address</h4>
+                    <p style="margin: 0; opacity: 0.9;">123 Career Street, Guidance City</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-buttons" style="display: flex; gap: 1rem; justify-content: center; margin: 3rem 0;">
+            <a href="{{ url_for('home') }}" class="start-btn">Get Started</a>
+            {% if not user %}
+                <a href="{{ url_for('register') }}" class="secondary-btn">Create Account</a>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Include JavaScript for interactive features -->
+    <script src="/static/script.js"></script>
+    <script src="/static/chatbot.js"></script>
+</body>
+</html>
