@@ -1,0 +1,258 @@
+{
+  "after_10th": {
+    "Engineering": {
+      "careers": [
+        {
+          "name": "Diploma in Engineering",
+          "description": "3-year diploma program in various engineering fields",
+          "min_percentage": 50,
+          "streams": ["PCM"],
+          "skills": ["Mathematics", "Physics", "Problem Solving", "Technical Drawing"],
+          "learning_sources": {
+            "free": ["NPTEL Engineering Courses", "Khan Academy", "YouTube Engineering Channels"],
+            "paid": ["Coursera Engineering", "Udemy Technical Courses", "edX Engineering"]
+          }
+        },
+        {
+          "name": "ITI (Industrial Training Institute)",
+          "description": "Technical training in various trades",
+          "min_percentage": 35,
+          "streams": ["Any"],
+          "skills": ["Technical Skills", "Hands-on Work", "Safety Procedures", "Tool Usage"],
+          "learning_sources": {
+            "free": ["Government ITI Programs", "YouTube Technical Channels"],
+            "paid": ["Private ITI Institutes", "Technical Training Centers"]
+          }
+        }
+      ]
+    },
+    "Healthcare": {
+      "careers": [
+        {
+          "name": "Nursing",
+          "description": "Healthcare profession focused on patient care",
+          "min_percentage": 45,
+          "streams": ["PCB", "Any"],
+          "skills": ["Biology", "Chemistry", "Communication", "Empathy", "Medical Knowledge"],
+          "learning_sources": {
+            "free": ["Khan Academy Biology", "NPTEL Medical Courses", "YouTube Medical Channels"],
+            "paid": ["Nursing School Programs", "Medical Training Institutes", "Coursera Healthcare"]
+          }
+        },
+        {
+          "name": "Pharmacy Assistant",
+          "description": "Support role in pharmaceutical settings",
+          "min_percentage": 40,
+          "streams": ["PCB", "Any"],
+          "skills": ["Chemistry", "Biology", "Attention to Detail", "Customer Service"],
+          "learning_sources": {
+            "free": ["Khan Academy Chemistry", "NPTEL Pharmacy Courses"],
+            "paid": ["Pharmacy Training Programs", "Medical Institutes"]
+          }
+        }
+      ]
+    },
+    "Business": {
+      "careers": [
+        {
+          "name": "Diploma in Business Administration",
+          "description": "Business management and administration skills",
+          "min_percentage": 45,
+          "streams": ["Commerce", "Any"],
+          "skills": ["Mathematics", "Communication", "Business Knowledge", "Computer Skills"],
+          "learning_sources": {
+            "free": ["Khan Academy Business", "YouTube Business Channels", "Open Educational Resources"],
+            "paid": ["Business School Programs", "Coursera Business", "Udemy Business Courses"]
+          }
+        },
+        {
+          "name": "Banking and Finance",
+          "description": "Financial services and banking operations",
+          "min_percentage": 50,
+          "streams": ["Commerce", "Any"],
+          "skills": ["Mathematics", "Economics", "Customer Service", "Computer Skills"],
+          "learning_sources": {
+            "free": ["Khan Academy Economics", "YouTube Finance Channels"],
+            "paid": ["Banking Training Programs", "Finance Courses", "Coursera Finance"]
+          }
+        }
+      ]
+    },
+    "Arts": {
+      "careers": [
+        {
+          "name": "Diploma in Fine Arts",
+          "description": "Visual arts and creative expression",
+          "min_percentage": 40,
+          "streams": ["Arts", "Any"],
+          "skills": ["Creativity", "Drawing", "Color Theory", "Art History"],
+          "learning_sources": {
+            "free": ["YouTube Art Channels", "Online Art Tutorials", "Museum Resources"],
+            "paid": ["Art School Programs", "Udemy Art Courses", "Private Art Classes"]
+          }
+        },
+        {
+          "name": "Journalism and Mass Communication",
+          "description": "Media and communication studies",
+          "min_percentage": 45,
+          "streams": ["Arts", "Any"],
+          "skills": ["Writing", "Communication", "Current Affairs", "Media Knowledge"],
+          "learning_sources": {
+            "free": ["YouTube Journalism Channels", "Online Writing Resources"],
+            "paid": ["Journalism School Programs", "Media Training Institutes", "Coursera Communication"]
+          }
+        }
+      ]
+    }
+  },
+  "after_12th": {
+    "PCM": {
+      "careers": [
+        {
+          "name": "Engineering (B.Tech)",
+          "description": "4-year engineering degree in various specializations",
+          "min_percentage": 75,
+          "streams": ["PCM"],
+          "skills": ["Mathematics", "Physics", "Chemistry", "Problem Solving", "Programming"],
+          "learning_sources": {
+            "free": ["NPTEL Engineering", "Khan Academy", "MIT OpenCourseWare", "YouTube Engineering"],
+            "paid": ["Engineering Colleges", "Coursera Engineering", "Udemy Technical", "edX Engineering"]
+          }
+        },
+        {
+          "name": "Architecture",
+          "description": "Design and construction of buildings and structures",
+          "min_percentage": 70,
+          "streams": ["PCM"],
+          "skills": ["Mathematics", "Physics", "Design", "Creativity", "Technical Drawing"],
+          "learning_sources": {
+            "free": ["NPTEL Architecture", "YouTube Architecture", "Online Design Resources"],
+            "paid": ["Architecture Schools", "Design Institutes", "Coursera Design", "Udemy Architecture"]
+          }
+        },
+        {
+          "name": "Data Science",
+          "description": "Analysis and interpretation of complex data",
+          "min_percentage": 80,
+          "streams": ["PCM"],
+          "skills": ["Mathematics", "Statistics", "Programming", "Machine Learning", "Data Analysis"],
+          "learning_sources": {
+            "free": ["Khan Academy Statistics", "NPTEL Data Science", "YouTube Data Science", "Kaggle"],
+            "paid": ["Data Science Bootcamps", "Coursera Data Science", "Udemy Data Science", "edX Data Science"]
+          }
+        }
+      ]
+    },
+    "PCB": {
+      "careers": [
+        {
+          "name": "Medicine (MBBS)",
+          "description": "Medical degree for becoming a doctor",
+          "min_percentage": 90,
+          "streams": ["PCB"],
+          "skills": ["Biology", "Chemistry", "Physics", "Communication", "Empathy", "Problem Solving"],
+          "learning_sources": {
+            "free": ["Khan Academy Medicine", "NPTEL Medical", "YouTube Medical", "Medical Journals"],
+            "paid": ["Medical Schools", "Medical Coaching", "Coursera Medicine", "Medical Textbooks"]
+          }
+        },
+        {
+          "name": "Dentistry (BDS)",
+          "description": "Dental medicine and oral health",
+          "min_percentage": 85,
+          "streams": ["PCB"],
+          "skills": ["Biology", "Chemistry", "Physics", "Manual Dexterity", "Communication"],
+          "learning_sources": {
+            "free": ["Khan Academy Biology", "NPTEL Dental", "YouTube Dental", "Dental Resources"],
+            "paid": ["Dental Schools", "Dental Training", "Coursera Healthcare", "Dental Equipment Training"]
+          }
+        },
+        {
+          "name": "Pharmacy (B.Pharm)",
+          "description": "Pharmaceutical sciences and drug development",
+          "min_percentage": 70,
+          "streams": ["PCB"],
+          "skills": ["Chemistry", "Biology", "Mathematics", "Research", "Attention to Detail"],
+          "learning_sources": {
+            "free": ["Khan Academy Chemistry", "NPTEL Pharmacy", "YouTube Pharmacy", "Pharmaceutical Resources"],
+            "paid": ["Pharmacy Schools", "Pharmaceutical Training", "Coursera Pharmacy", "Research Programs"]
+          }
+        }
+      ]
+    },
+    "Commerce": {
+      "careers": [
+        {
+          "name": "Chartered Accountancy (CA)",
+          "description": "Professional accounting and financial management",
+          "min_percentage": 60,
+          "streams": ["Commerce"],
+          "skills": ["Mathematics", "Accounting", "Economics", "Analytical Thinking", "Attention to Detail"],
+          "learning_sources": {
+            "free": ["Khan Academy Economics", "YouTube Accounting", "Government Resources"],
+            "paid": ["CA Coaching Institutes", "Coursera Accounting", "Udemy Finance", "Professional Courses"]
+          }
+        },
+        {
+          "name": "Business Administration (BBA)",
+          "description": "Business management and administration",
+          "min_percentage": 60,
+          "streams": ["Commerce", "Any"],
+          "skills": ["Communication", "Leadership", "Business Knowledge", "Analytical Thinking", "Computer Skills"],
+          "learning_sources": {
+            "free": ["Khan Academy Business", "YouTube Business", "Open Educational Resources"],
+            "paid": ["Business Schools", "Coursera Business", "Udemy Management", "MBA Programs"]
+          }
+        },
+        {
+          "name": "Banking and Finance",
+          "description": "Financial services and banking operations",
+          "min_percentage": 65,
+          "streams": ["Commerce", "Any"],
+          "skills": ["Mathematics", "Economics", "Financial Analysis", "Communication", "Risk Assessment"],
+          "learning_sources": {
+            "free": ["Khan Academy Finance", "YouTube Finance", "Financial Resources"],
+            "paid": ["Finance Institutes", "Coursera Finance", "Udemy Banking", "Professional Certifications"]
+          }
+        }
+      ]
+    },
+    "Arts": {
+      "careers": [
+        {
+          "name": "Law (LLB)",
+          "description": "Legal studies and practice",
+          "min_percentage": 50,
+          "streams": ["Arts", "Any"],
+          "skills": ["Critical Thinking", "Communication", "Research", "Analytical Skills", "Writing"],
+          "learning_sources": {
+            "free": ["YouTube Law Channels", "Legal Resources", "Court Proceedings"],
+            "paid": ["Law Schools", "Legal Training", "Coursera Law", "Legal Internships"]
+          }
+        },
+        {
+          "name": "Journalism and Mass Communication",
+          "description": "Media, communication, and journalism",
+          "min_percentage": 55,
+          "streams": ["Arts", "Any"],
+          "skills": ["Writing", "Communication", "Current Affairs", "Media Production", "Research"],
+          "learning_sources": {
+            "free": ["YouTube Journalism", "Online Writing Resources", "Media Resources"],
+            "paid": ["Journalism Schools", "Media Training", "Coursera Communication", "Media Internships"]
+          }
+        },
+        {
+          "name": "Social Work",
+          "description": "Community service and social welfare",
+          "min_percentage": 50,
+          "streams": ["Arts", "Any"],
+          "skills": ["Empathy", "Communication", "Problem Solving", "Community Knowledge", "Counselling"],
+          "learning_sources": {
+            "free": ["YouTube Social Work", "Community Resources", "Social Work Resources"],
+            "paid": ["Social Work Schools", "Counselling Training", "Coursera Social Work", "Volunteer Programs"]
+          }
+        }
+      ]
+    }
+  }
+}

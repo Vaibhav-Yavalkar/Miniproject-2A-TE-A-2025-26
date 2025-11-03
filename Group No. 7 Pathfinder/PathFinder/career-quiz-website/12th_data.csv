@@ -1,0 +1,1161 @@
+Stream,percentage,interests,skills,affordability,family_income,salary_expectation,job_sector,personality,work_style,quiz_q1,quiz_q2,quiz_q3,quiz_q4,quiz_q5,quiz_q6,quiz_q7,quiz_q8,quiz_q9,quiz_q10,quiz_q11,quiz_q12,quiz_q13,quiz_q14,quiz_q15,quiz_q16,quiz_q17,quiz_q18,quiz_q19,career_path
+"PCM (Physics, Chemistry, Math)",92.5,Technology,Programming,High,1500000,800000,Private,Introvert,Analytical,A,A,A,A,A,A,A,A,A,B,C,C,A,A,A,A,A,A,A,data scientist
+"PCM (Physics, Chemistry, Math)",93.6,Technology,Programming,High,1639783,698615,Private,Ambivert,Analytical,A,A,A,A,A,A,B,B,A,B,A,C,A,A,A,A,A,A,A,data scientist
+"PCM (Physics, Chemistry, Math)",100.0,Technology,Programming,Low,1315269,851084,Private,Introvert,Collaborative,A,A,A,A,A,A,B,C,A,C,B,B,A,A,A,A,A,A,A,data scientist
+"PCM (Physics, Chemistry, Math)",91.7,Technology,Programming,High,1584683,627969,Private,Introvert,Analytical,B,A,A,A,C,A,B,B,A,B,C,B,A,A,A,A,A,B,A,data scientist
+"PCM (Physics, Chemistry, Math)",96.7,Technology,Programming,Medium,1551808,901361,Private,Ambivert,Collaborative,C,B,A,A,C,A,B,B,A,B,C,C,C,B,C,A,C,C,A,data scientist
+"PCM (Physics, Chemistry, Math)",86.9,Technology,Programming,High,1501086,991034,Private,Ambivert,Creative,C,A,A,A,C,A,A,B,C,B,C,C,A,A,A,A,C,C,A,data scientist
+"PCM (Physics, Chemistry, Math)",100.0,Technology,Programming,Medium,1542923,686922,Private,Introvert,Analytical,A,A,A,A,A,C,B,B,A,B,C,C,A,B,B,A,C,A,C,data scientist
+"PCM (Physics, Chemistry, Math)",87.8,Technology,Programming,High,1893405,692235,Private,Introvert,Analytical,A,A,A,A,B,A,A,A,B,C,B,B,A,A,A,A,A,A,A,data scientist
+"PCM (Physics, Chemistry, Math)",88.0,Technology,Programming,High,1652202,866728,Private,Introvert,Creative,B,A,A,A,C,A,A,B,A,B,C,C,C,B,A,A,A,A,C,data scientist
+"PCM (Physics, Chemistry, Math)",83.5,Technology,Programming,Low,1507077,725396,Private,Extrovert,Analytical,A,B,A,A,A,A,A,A,A,B,B,C,A,B,A,A,C,A,A,data scientist
+"PCM (Physics, Chemistry, Math)",88.0,Technology,Programming,High,1200000,1000000,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,A,B,B,A,A,A,A,A,A,A,software engineer
+"PCM (Physics, Chemistry, Math)",87.2,Technology,Programming,High,945498,875926,Private,Introvert,Collaborative,A,A,A,A,A,A,B,A,A,A,B,B,B,A,A,A,A,C,A,software engineer
+"PCM (Physics, Chemistry, Math)",80.2,Technology,Programming,High,1376039,1164207,Private,Extrovert,Analytical,A,A,A,C,A,C,A,A,A,A,B,B,A,A,A,A,A,A,C,software engineer
+"PCM (Physics, Chemistry, Math)",99.0,Technology,Programming,High,848379,1031853,Private,Extrovert,Analytical,A,C,A,A,A,B,B,A,A,A,A,B,A,A,A,C,A,A,A,software engineer
+"PCM (Physics, Chemistry, Math)",85.7,Technology,Programming,High,1424756,990683,Government,Extrovert,Analytical,A,A,A,A,A,A,A,A,C,A,B,B,A,A,A,A,A,A,A,software engineer
+"PCM (Physics, Chemistry, Math)",95.6,Technology,Programming,High,1075067,987885,Private,Extrovert,Analytical,A,A,A,A,A,A,B,B,A,A,C,B,A,B,C,A,C,C,C,software engineer
+"PCM (Physics, Chemistry, Math)",99.2,Technology,Programming,High,1332050,808192,Government,Extrovert,Analytical,A,A,A,A,A,A,A,A,C,A,B,B,A,C,A,A,A,B,A,software engineer
+"PCM (Physics, Chemistry, Math)",91.3,Technology,Programming,High,1299336,1013749,Private,Extrovert,Analytical,A,A,A,A,A,A,C,B,A,A,C,C,A,B,C,A,C,C,C,software engineer
+"PCM (Physics, Chemistry, Math)",99.9,Technology,Programming,High,1325388,1029719,Private,Introvert,Collaborative,A,A,C,A,C,A,A,A,A,A,B,B,B,B,A,A,C,A,A,software engineer
+"PCM (Physics, Chemistry, Math)",93.6,Technology,Programming,High,1298028,849566,Private,Extrovert,Collaborative,A,B,A,A,A,A,B,C,A,A,C,B,A,C,A,A,C,A,A,software engineer
+"PCM (Physics, Chemistry, Math)",90.0,Technology,Programming,High,1400000,1200000,Private,Introvert,Analytical,A,A,A,A,A,A,A,A,A,B,C,B,A,A,A,A,A,A,A,artificial intelligence engineer
+"PCM (Physics, Chemistry, Math)",93.5,Technology,Programming,High,1370713,1302489,Private,Introvert,Collaborative,C,A,B,A,B,A,B,C,A,B,C,C,A,A,A,A,A,C,C,artificial intelligence engineer
+"PCM (Physics, Chemistry, Math)",100.0,Technology,Programming,High,1410429,1214673,Private,Introvert,Analytical,A,A,A,A,A,A,C,B,A,B,C,C,B,B,C,A,A,A,A,artificial intelligence engineer
+"PCM (Physics, Chemistry, Math)",78.2,Technology,Programming,High,1721697,1073652,Private,Introvert,Analytical,A,B,B,B,C,A,B,B,A,B,C,C,C,B,C,A,A,B,C,artificial intelligence engineer
+"PCM (Physics, Chemistry, Math)",100.0,Technology,Programming,High,1795078,1103710,Private,Introvert,Analytical,A,B,C,A,A,A,B,B,A,C,B,B,C,A,A,A,A,A,A,artificial intelligence engineer
+"PCM (Physics, Chemistry, Math)",89.8,Technology,Programming,High,1257087,1155086,Government,Introvert,Analytical,A,C,A,A,A,A,A,C,A,B,B,A,A,A,A,A,A,A,A,artificial intelligence engineer
+"PCM (Physics, Chemistry, Math)",75.1,Technology,Programming,High,1529406,1040713,Private,Introvert,Analytical,B,C,A,A,A,A,B,A,A,B,B,B,A,C,A,A,A,A,C,artificial intelligence engineer
+"PCM (Physics, Chemistry, Math)",87.6,Technology,Programming,High,1400648,1355905,Government,Introvert,Analytical,A,A,A,A,C,B,B,A,A,B,A,C,C,B,C,A,B,A,C,artificial intelligence engineer
+"PCM (Physics, Chemistry, Math)",80.9,Technology,Programming,High,1781833,1155778,Private,Introvert,Analytical,B,A,A,A,A,A,B,A,A,B,C,C,A,C,A,A,A,A,C,artificial intelligence engineer
+"PCM (Physics, Chemistry, Math)",82.8,Technology,Programming,High,1366610,1336027,Private,Introvert,Creative,A,C,A,A,A,A,A,A,A,B,C,B,A,A,C,A,A,A,A,artificial intelligence engineer
+"PCM (Physics, Chemistry, Math)",89.0,Technology,Programming,High,1300000,1100000,Private,Introvert,Analytical,A,A,A,A,A,A,B,A,A,B,C,B,A,A,A,A,A,A,A,machine learning engineer
+"PCM (Physics, Chemistry, Math)",96.0,Technology,Programming,High,1635562,923649,Private,Introvert,Analytical,A,A,A,A,A,A,A,A,C,B,C,C,A,B,C,A,A,A,A,machine learning engineer
+"PCM (Physics, Chemistry, Math)",77.2,Technology,Programming,High,1121170,1200711,Private,Introvert,Analytical,A,A,A,A,A,A,B,B,A,C,C,C,A,B,C,A,C,C,C,machine learning engineer
+"PCM (Physics, Chemistry, Math)",88.8,Technology,Programming,High,1164742,988163,Private,Introvert,Analytical,A,A,A,A,A,A,A,B,A,B,B,A,A,C,A,A,A,A,A,machine learning engineer
+"PCM (Physics, Chemistry, Math)",79.4,Technology,Programming,High,1038543,1058008,Private,Introvert,Analytical,A,B,A,A,A,A,B,A,C,B,C,C,B,A,A,A,A,A,A,machine learning engineer
+"PCM (Physics, Chemistry, Math)",85.4,Technology,Programming,High,1357585,1023908,Private,Introvert,Analytical,A,A,A,A,A,A,B,A,A,B,B,B,C,A,A,A,A,A,A,machine learning engineer
+"PCM (Physics, Chemistry, Math)",83.4,Technology,Programming,High,1264760,1082032,Government,Introvert,Analytical,B,A,A,A,A,A,A,A,A,B,C,B,C,B,A,A,A,A,A,machine learning engineer
+"PCM (Physics, Chemistry, Math)",94.4,Technology,Programming,High,1091749,989214,Private,Introvert,Analytical,B,A,A,A,A,A,B,A,A,B,A,B,A,A,A,A,A,A,A,machine learning engineer
+"PCM (Physics, Chemistry, Math)",92.3,Technology,Programming,High,1337653,930671,Government,Introvert,Collaborative,A,A,A,A,C,A,B,A,A,B,B,C,A,B,A,A,A,A,A,machine learning engineer
+"PCM (Physics, Chemistry, Math)",79.2,Technology,Programming,High,1087980,937504,Private,Introvert,Collaborative,A,A,C,A,A,C,B,A,A,A,C,C,A,A,A,A,A,A,A,machine learning engineer
+"PCM (Physics, Chemistry, Math)",87.0,Technology,Programming,High,1100000,900000,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,A,B,B,A,A,A,A,A,A,A,cloud engineer
+"PCM (Physics, Chemistry, Math)",79.3,Technology,Programming,High,1156465,1057953,Private,Extrovert,Analytical,A,A,A,A,C,C,A,A,A,A,B,A,B,A,C,A,C,A,A,cloud engineer
+"PCM (Physics, Chemistry, Math)",74.5,Technology,Programming,High,1398870,878227,Private,Ambivert,Analytical,A,A,A,A,A,C,A,A,A,A,B,B,A,A,A,A,A,B,A,cloud engineer
+"PCM (Physics, Chemistry, Math)",81.2,Technology,Programming,High,1221916,878533,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,A,A,B,A,A,A,A,A,A,A,cloud engineer
+"PCM (Physics, Chemistry, Math)",96.9,Technology,Programming,Low,1124505,771391,Private,Ambivert,Analytical,A,A,A,A,A,C,B,C,A,A,B,B,A,A,A,A,B,A,A,cloud engineer
+"PCM (Physics, Chemistry, Math)",92.8,Technology,Programming,Medium,1446745,909477,Both,Extrovert,Collaborative,A,B,A,A,C,A,B,A,A,A,B,B,C,C,C,A,A,A,A,cloud engineer
+"PCM (Physics, Chemistry, Math)",75.8,Technology,Programming,High,1118720,911193,Private,Extrovert,Analytical,B,A,A,B,A,A,A,A,A,A,C,C,B,A,C,A,C,A,A,cloud engineer
+"PCM (Physics, Chemistry, Math)",72.9,Technology,Programming,High,717868,1016157,Private,Extrovert,Creative,A,A,A,A,A,A,A,A,A,A,B,A,A,A,A,A,A,A,A,cloud engineer
+"PCM (Physics, Chemistry, Math)",90.6,Technology,Programming,High,1336613,1059677,Government,Extrovert,Analytical,A,A,A,A,A,A,A,A,A,A,B,B,A,A,A,A,A,A,A,cloud engineer
+"PCM (Physics, Chemistry, Math)",95.3,Technology,Programming,High,919562,751688,Government,Introvert,Analytical,A,A,C,A,C,B,B,B,A,A,C,C,C,B,C,A,C,C,C,cloud engineer
+"PCM (Physics, Chemistry, Math)",85.0,Technology,Programming,Medium,800000,700000,Private,Introvert,Analytical,A,A,A,A,A,A,A,A,A,B,B,C,A,A,A,A,A,A,A,web developer
+"PCM (Physics, Chemistry, Math)",72.0,Technology,Programming,Medium,912877,821284,Private,Introvert,Collaborative,A,A,A,A,A,C,B,A,A,B,B,C,C,A,C,A,A,A,C,web developer
+"PCM (Physics, Chemistry, Math)",97.5,Technology,Programming,Low,443244,712559,Both,Introvert,Creative,A,B,A,A,B,A,A,A,A,B,C,A,C,B,A,A,A,A,C,web developer
+"PCM (Physics, Chemistry, Math)",86.9,Technology,Programming,Medium,656970,799340,Private,Introvert,Analytical,A,A,B,A,A,A,B,A,A,B,C,C,A,A,A,A,A,A,A,web developer
+"PCM (Physics, Chemistry, Math)",99.3,Technology,Programming,Low,871500,807510,Private,Ambivert,Creative,A,B,A,C,A,A,A,A,A,B,C,B,A,A,A,B,B,C,A,web developer
+"PCM (Physics, Chemistry, Math)",84.1,Technology,Programming,Medium,1165898,879981,Private,Introvert,Analytical,A,A,A,A,A,A,A,A,A,B,C,A,A,A,A,C,A,B,A,web developer
+"PCM (Physics, Chemistry, Math)",74.3,Technology,Programming,High,472944,681132,Private,Introvert,Collaborative,A,A,C,A,C,C,A,A,C,B,C,A,A,A,C,A,A,C,A,web developer
+"PCM (Physics, Chemistry, Math)",73.7,Technology,Programming,Medium,1042549,643679,Private,Introvert,Analytical,A,A,A,A,A,A,A,A,A,B,C,A,B,A,C,A,A,A,A,web developer
+"PCM (Physics, Chemistry, Math)",72.0,Technology,Programming,Medium,1058282,746897,Private,Ambivert,Collaborative,A,A,A,C,A,A,A,A,A,B,B,B,A,C,A,A,A,B,A,web developer
+"PCM (Physics, Chemistry, Math)",86.2,Technology,Programming,Medium,800040,730993,Both,Extrovert,Analytical,A,A,A,A,A,A,A,A,B,B,C,A,A,A,A,A,A,A,A,web developer
+"PCM (Physics, Chemistry, Math)",86.0,Technology,Programming,Medium,900000,800000,Private,Ambivert,Analytical,A,A,A,A,A,A,A,A,A,B,C,B,A,A,A,A,A,A,A,mobile app developer
+"PCM (Physics, Chemistry, Math)",85.8,Technology,Programming,High,1105797,602399,Private,Extrovert,Analytical,B,A,A,B,C,C,B,B,A,B,C,C,A,A,A,A,A,A,C,mobile app developer
+"PCM (Physics, Chemistry, Math)",92.6,Technology,Programming,Medium,864285,939675,Private,Ambivert,Analytical,A,A,A,B,A,A,B,A,A,B,A,C,A,A,A,A,A,C,A,mobile app developer
+"PCM (Physics, Chemistry, Math)",79.6,Technology,Programming,Medium,1055636,912362,Private,Ambivert,Analytical,A,A,A,A,A,A,B,A,A,B,B,C,A,A,A,A,A,A,A,mobile app developer
+"PCM (Physics, Chemistry, Math)",81.2,Technology,Programming,Medium,949010,875774,Private,Extrovert,Analytical,A,B,A,A,C,C,B,C,A,B,C,C,C,A,A,A,C,A,C,mobile app developer
+"PCM (Physics, Chemistry, Math)",71.7,Technology,Programming,Medium,969143,969604,Both,Ambivert,Analytical,C,A,A,A,A,A,A,A,B,B,C,B,A,A,A,A,B,A,A,mobile app developer
+"PCM (Physics, Chemistry, Math)",78.1,Technology,Programming,Medium,1035467,613513,Private,Ambivert,Analytical,A,A,A,A,C,C,A,C,A,B,C,B,A,A,A,A,C,A,A,mobile app developer
+"PCM (Physics, Chemistry, Math)",81.5,Technology,Programming,Medium,935942,816731,Both,Introvert,Collaborative,A,A,C,A,A,A,A,A,A,B,C,C,A,A,A,B,A,B,A,mobile app developer
+"PCM (Physics, Chemistry, Math)",93.9,Technology,Programming,Medium,721454,931983,Private,Extrovert,Analytical,A,A,A,A,A,A,B,C,A,B,B,B,A,A,A,A,A,A,A,mobile app developer
+"PCM (Physics, Chemistry, Math)",85.0,Technology,Programming,Medium,823862,748379,Private,Extrovert,Analytical,A,C,A,A,A,A,A,A,A,C,C,C,A,A,A,A,A,A,A,mobile app developer
+"PCM (Physics, Chemistry, Math)",88.0,Technology,Programming,High,1200000,1000000,Private,Introvert,Analytical,A,A,A,A,A,A,B,A,A,B,C,B,A,A,A,A,A,A,A,cybersecurity analyst
+"PCM (Physics, Chemistry, Math)",85.8,Technology,Programming,High,887766,1141177,Private,Introvert,Analytical,A,A,A,A,A,A,A,B,A,B,B,C,A,A,A,A,A,A,A,cybersecurity analyst
+"PCM (Physics, Chemistry, Math)",85.7,Technology,Programming,High,1435570,1146871,Private,Introvert,Analytical,C,A,A,A,C,A,B,A,A,C,A,C,B,A,C,A,A,A,A,cybersecurity analyst
+"PCM (Physics, Chemistry, Math)",83.8,Technology,Programming,High,1039552,957422,Private,Introvert,Creative,A,A,A,A,A,A,B,A,A,B,C,C,C,A,B,C,A,A,C,cybersecurity analyst
+"PCM (Physics, Chemistry, Math)",91.0,Technology,Programming,High,1305114,1040621,Private,Introvert,Analytical,C,B,A,A,B,A,A,B,A,B,C,C,A,B,A,B,A,B,C,cybersecurity analyst
+"PCM (Physics, Chemistry, Math)",96.0,Technology,Programming,High,986751,870677,Private,Introvert,Analytical,A,A,A,A,C,A,A,A,A,B,C,C,A,B,A,A,C,C,A,cybersecurity analyst
+"PCM (Physics, Chemistry, Math)",78.5,Technology,Programming,Medium,1175781,1069424,Private,Introvert,Analytical,A,A,A,A,A,A,B,A,A,B,B,B,A,B,A,A,A,A,A,cybersecurity analyst
+"PCM (Physics, Chemistry, Math)",87.0,Technology,Programming,High,1598129,931731,Private,Introvert,Creative,A,A,A,A,A,A,B,A,A,B,C,B,A,C,B,A,A,A,A,cybersecurity analyst
+"PCM (Physics, Chemistry, Math)",81.1,Technology,Programming,High,1128935,942144,Private,Extrovert,Analytical,A,A,A,A,A,A,B,B,B,B,C,C,A,A,C,A,C,A,C,cybersecurity analyst
+"PCM (Physics, Chemistry, Math)",100.0,Technology,Programming,High,961837,948938,Private,Introvert,Analytical,A,A,A,A,A,A,B,A,A,B,B,B,A,A,A,A,A,A,A,cybersecurity analyst
+Arts/Humanities,84.0,Technology,Programming,Medium,750000,650000,Private,Introvert,Analytical,A,A,A,A,A,A,B,A,A,B,C,C,A,A,A,A,A,A,A,database administrator
+Arts/Humanities,71.3,Technology,Programming,Medium,760096,757256,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,C,B,C,B,A,A,A,A,A,A,database administrator
+Arts/Humanities,96.1,Technology,Programming,Medium,986318,734751,Government,Introvert,Analytical,C,A,A,A,A,A,B,A,A,B,C,C,C,B,A,A,A,B,A,database administrator
+Arts/Humanities,97.4,Technology,Programming,Medium,624247,763721,Private,Introvert,Analytical,A,A,A,A,C,C,B,B,C,B,C,A,A,B,A,A,C,C,C,database administrator
+Arts/Humanities,95.6,Technology,Programming,Medium,533219,738461,Private,Introvert,Analytical,A,A,A,A,C,A,C,B,B,B,C,C,C,B,B,A,B,C,C,database administrator
+Arts/Humanities,92.7,Technology,Programming,Medium,749308,566716,Government,Introvert,Analytical,A,A,A,A,A,C,A,A,C,C,C,C,A,B,C,A,A,A,A,database administrator
+Arts/Humanities,92.3,Technology,Programming,Medium,732497,769552,Private,Introvert,Analytical,C,A,A,C,C,A,B,B,A,A,C,C,C,B,A,A,C,C,A,database administrator
+Arts/Humanities,83.8,Technology,Programming,Medium,874120,473280,Private,Introvert,Analytical,A,A,A,A,B,A,B,C,A,A,C,B,A,B,A,A,B,A,A,database administrator
+Arts/Humanities,97.7,Technology,Programming,Medium,883090,756236,Private,Introvert,Creative,A,A,A,A,A,A,B,A,A,B,C,C,C,A,A,A,A,A,A,database administrator
+Arts/Humanities,89.0,Technology,Programming,Medium,1105449,677338,Private,Introvert,Collaborative,A,A,A,A,A,B,B,A,A,B,B,C,A,A,A,A,A,A,A,database administrator
+"PCM (Physics, Chemistry, Math)",86.0,Technology,Programming,Medium,850000,750000,Private,Extrovert,Analytical,A,A,A,A,A,A,A,A,A,A,B,B,A,A,A,A,A,A,A,network engineer
+"PCM (Physics, Chemistry, Math)",76.9,Technology,Programming,High,759028,610886,Private,Extrovert,Analytical,A,A,A,C,C,A,A,A,A,A,B,B,C,B,C,A,B,A,C,network engineer
+"PCM (Physics, Chemistry, Math)",98.5,Technology,Programming,Medium,970746,869902,Private,Extrovert,Analytical,A,A,C,A,A,B,A,A,A,A,B,B,A,A,C,A,A,A,A,network engineer
+"PCM (Physics, Chemistry, Math)",96.1,Technology,Programming,Medium,846752,882844,Private,Extrovert,Analytical,A,A,A,A,B,B,B,B,A,C,B,B,A,A,A,A,A,C,A,network engineer
+"PCM (Physics, Chemistry, Math)",71.8,Technology,Programming,High,1000203,632822,Government,Extrovert,Creative,A,A,A,A,A,A,B,C,A,C,B,B,A,A,C,C,A,A,A,network engineer
+"PCM (Physics, Chemistry, Math)",93.6,Technology,Programming,Medium,572073,790945,Private,Extrovert,Analytical,A,C,A,C,A,A,C,A,B,A,B,B,A,A,A,A,A,A,A,network engineer
+"PCM (Physics, Chemistry, Math)",96.4,Technology,Programming,Medium,728454,577208,Private,Introvert,Analytical,A,A,A,A,A,A,A,B,A,A,C,B,A,A,C,A,A,C,A,network engineer
+"PCM (Physics, Chemistry, Math)",84.3,Technology,Programming,High,712350,843827,Private,Introvert,Creative,A,A,A,A,A,C,B,C,A,A,B,B,A,A,A,A,A,A,C,network engineer
+"PCM (Physics, Chemistry, Math)",84.9,Technology,Programming,Low,499102,651376,Private,Extrovert,Analytical,A,A,A,A,A,B,B,A,B,A,B,B,B,A,A,A,A,B,A,network engineer
+"PCM (Physics, Chemistry, Math)",80.6,Technology,Programming,Medium,667797,728485,Private,Introvert,Analytical,A,A,A,A,A,A,B,A,A,C,B,B,A,A,A,B,A,A,A,network engineer
+"PCM (Physics, Chemistry, Math)",89.0,Technology,Programming,High,1350000,1150000,Private,Introvert,Analytical,A,A,A,A,A,A,B,A,A,B,B,C,A,A,A,A,A,A,A,blockchain developer
+"PCM (Physics, Chemistry, Math)",81.9,Technology,Programming,Low,1690723,1141352,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,B,C,B,B,A,A,A,C,A,A,A,blockchain developer
+"PCM (Physics, Chemistry, Math)",74.8,Technology,Programming,High,1475350,1136008,Private,Introvert,Analytical,A,A,A,A,B,A,B,A,C,C,A,B,A,A,A,B,A,A,A,blockchain developer
+"PCM (Physics, Chemistry, Math)",82.6,Technology,Programming,Low,971247,1010270,Private,Extrovert,Analytical,A,C,A,B,B,A,A,A,A,B,C,C,C,A,C,A,B,C,C,blockchain developer
+"PCM (Physics, Chemistry, Math)",93.3,Technology,Programming,High,1097251,1054827,Private,Introvert,Analytical,A,A,A,A,A,A,A,A,C,B,B,B,A,A,A,B,A,A,A,blockchain developer
+"PCM (Physics, Chemistry, Math)",88.1,Technology,Programming,High,1446949,1155117,Both,Introvert,Analytical,A,A,A,A,C,A,A,C,A,B,B,C,A,A,C,A,B,A,A,blockchain developer
+"PCM (Physics, Chemistry, Math)",79.5,Technology,Programming,Medium,1509347,1014667,Private,Introvert,Analytical,B,A,A,A,C,A,A,B,C,B,C,C,A,B,C,A,C,C,C,blockchain developer
+"PCM (Physics, Chemistry, Math)",94.9,Technology,Programming,High,1636853,1011414,Private,Ambivert,Analytical,B,A,A,C,B,A,B,B,C,B,C,C,C,A,C,A,A,A,A,blockchain developer
+"PCM (Physics, Chemistry, Math)",85.0,Technology,Programming,High,1250570,1123173,Private,Introvert,Analytical,A,C,A,A,C,A,A,A,A,B,B,B,A,B,B,A,A,A,A,blockchain developer
+"PCM (Physics, Chemistry, Math)",100.0,Technology,Programming,High,1528978,1166905,Private,Extrovert,Analytical,A,A,A,A,A,A,A,A,A,C,C,C,C,A,A,A,C,A,A,blockchain developer
+"PCM (Physics, Chemistry, Math)",85.0,Technology,Programming,Medium,800000,700000,Private,Extrovert,Analytical,A,A,A,A,A,A,A,A,A,A,B,B,A,A,A,A,A,A,A,game developer
+"PCM (Physics, Chemistry, Math)",74.5,Technology,Programming,Medium,1016514,592365,Both,Introvert,Analytical,C,A,C,A,A,C,A,C,A,A,A,B,A,B,A,A,A,A,A,game developer
+"PCM (Physics, Chemistry, Math)",78.6,Technology,Programming,Medium,629411,743362,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,A,B,B,A,C,A,A,A,A,A,game developer
+"PCM (Physics, Chemistry, Math)",92.0,Technology,Programming,Medium,439032,636325,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,A,B,B,A,A,A,A,B,A,A,game developer
+"PCM (Physics, Chemistry, Math)",72.0,Technology,Programming,Medium,1166757,741784,Private,Extrovert,Analytical,A,A,A,B,A,A,A,A,A,A,B,B,A,A,B,A,A,A,A,game developer
+"PCM (Physics, Chemistry, Math)",89.5,Technology,Programming,Medium,932904,815744,Both,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,C,B,B,A,A,A,A,C,A,A,game developer
+"PCM (Physics, Chemistry, Math)",93.9,Technology,Programming,Medium,618341,536681,Private,Extrovert,Analytical,C,A,A,A,A,A,B,A,A,A,B,B,A,A,C,A,A,A,A,game developer
+"PCM (Physics, Chemistry, Math)",84.7,Technology,Programming,Medium,917772,755392,Private,Extrovert,Collaborative,B,C,A,A,A,A,B,B,A,A,B,B,A,A,A,A,A,A,A,game developer
+"PCM (Physics, Chemistry, Math)",78.6,Technology,Programming,Medium,713573,851733,Private,Extrovert,Analytical,A,A,A,A,A,A,A,A,A,C,B,B,A,A,A,B,A,C,A,game developer
+"PCM (Physics, Chemistry, Math)",82.8,Technology,Programming,Medium,623460,522150,Private,Extrovert,Analytical,A,A,A,B,B,A,B,A,A,A,B,B,A,A,A,A,A,A,A,game developer
+"PCM (Physics, Chemistry, Math)",87.0,Technology,Programming,High,1100000,900000,Private,Ambivert,Analytical,A,A,A,A,A,A,A,A,A,B,B,B,A,A,A,A,A,A,A,devops engineer
+"PCM (Physics, Chemistry, Math)",87.7,Technology,Programming,High,917288,954991,Private,Ambivert,Analytical,A,A,A,A,A,A,A,B,A,B,C,C,A,A,C,A,C,C,A,devops engineer
+"PCM (Physics, Chemistry, Math)",73.9,Technology,Programming,High,909670,1035911,Private,Ambivert,Analytical,A,A,A,A,C,C,B,B,A,C,C,C,A,A,C,A,C,A,C,devops engineer
+"PCM (Physics, Chemistry, Math)",100.0,Technology,Programming,High,1122156,952389,Private,Extrovert,Creative,A,A,A,A,B,A,B,A,A,B,C,B,A,C,C,A,A,A,A,devops engineer
+"PCM (Physics, Chemistry, Math)",84.9,Technology,Programming,High,1234617,903180,Private,Ambivert,Analytical,C,A,A,A,B,A,A,A,A,B,B,B,A,A,A,B,A,A,A,devops engineer
+"PCM (Physics, Chemistry, Math)",78.4,Technology,Programming,High,1414226,1002773,Government,Introvert,Analytical,A,A,A,A,A,B,B,A,A,B,C,C,C,A,A,A,A,A,B,devops engineer
+"PCM (Physics, Chemistry, Math)",97.1,Technology,Programming,High,1172777,702078,Private,Ambivert,Analytical,A,A,A,A,A,A,A,A,A,B,C,C,A,A,A,A,A,B,A,devops engineer
+"PCM (Physics, Chemistry, Math)",94.0,Technology,Programming,High,1417437,947649,Private,Ambivert,Collaborative,A,A,A,A,A,A,A,A,A,B,A,B,A,A,A,A,A,B,A,devops engineer
+"PCM (Physics, Chemistry, Math)",99.1,Technology,Programming,High,863818,754166,Private,Ambivert,Creative,A,A,A,A,A,B,B,B,A,B,C,A,A,A,C,A,A,A,A,devops engineer
+"PCM (Physics, Chemistry, Math)",97.2,Technology,Programming,High,868432,1027738,Private,Extrovert,Analytical,B,A,A,A,A,B,A,A,A,C,C,C,A,A,A,A,A,A,B,devops engineer
+Arts/Humanities,91.0,Science,Research Skills,High,1400000,1200000,Private,Introvert,Analytical,B,B,A,B,B,B,B,B,B,B,C,C,C,B,B,B,C,B,B,research scientist
+Arts/Humanities,100.0,Science,Research Skills,High,1091794,1060160,Private,Extrovert,Analytical,A,B,A,B,B,B,B,B,B,B,C,C,C,A,B,C,B,B,C,research scientist
+Arts/Humanities,93.4,Science,Research Skills,Low,1340409,1264199,Private,Introvert,Analytical,B,B,A,B,C,B,B,B,B,B,C,C,C,B,A,B,B,B,C,research scientist
+Arts/Humanities,93.7,Science,Research Skills,High,1727052,1122454,Private,Introvert,Analytical,B,B,B,B,C,B,B,B,B,B,C,C,A,B,C,B,C,C,B,research scientist
+Arts/Humanities,90.0,Science,Research Skills,High,1200293,1190746,Government,Introvert,Collaborative,A,B,A,B,C,B,A,B,A,B,A,C,C,C,B,A,B,C,B,research scientist
+Arts/Humanities,78.4,Science,Research Skills,High,1201168,1331298,Both,Introvert,Collaborative,B,B,B,B,B,B,B,B,A,B,C,C,A,A,C,A,B,C,B,research scientist
+Arts/Humanities,97.7,Science,Research Skills,High,1033929,1094068,Private,Introvert,Analytical,B,A,A,B,C,B,B,B,B,C,C,C,B,B,B,A,C,C,B,research scientist
+Arts/Humanities,80.8,Science,Research Skills,High,1649251,1200579,Private,Ambivert,Analytical,B,A,A,B,B,A,B,B,A,B,C,C,A,C,C,A,B,B,B,research scientist
+Arts/Humanities,76.1,Science,Research Skills,High,1760146,1264131,Government,Introvert,Collaborative,A,B,A,B,B,C,B,B,A,A,C,C,B,B,B,A,C,C,B,research scientist
+Arts/Humanities,80.4,Science,Research Skills,High,1261571,1371046,Private,Ambivert,Analytical,B,A,A,B,C,B,B,B,A,B,C,C,C,A,C,A,C,A,B,research scientist
+"PCB (Physics, Chemistry, Biology)",88.0,Science,Research Skills,High,1200000,1000000,Private,Extrovert,Analytical,A,B,B,B,A,B,B,B,B,A,B,B,A,A,B,B,B,B,A,biotechnologist
+"PCB (Physics, Chemistry, Biology)",77.6,Science,Research Skills,Low,1168945,823219,Private,Extrovert,Analytical,B,B,A,B,B,B,B,B,A,C,C,B,A,A,B,A,B,B,C,biotechnologist
+"PCB (Physics, Chemistry, Biology)",95.1,Science,Research Skills,High,921709,1041374,Both,Extrovert,Analytical,A,B,A,A,B,B,B,B,B,A,B,B,A,A,B,B,B,B,B,biotechnologist
+"PCB (Physics, Chemistry, Biology)",94.8,Science,Research Skills,Medium,1245735,1020275,Government,Extrovert,Analytical,B,B,A,B,B,B,B,A,B,C,B,B,A,A,B,A,A,B,A,biotechnologist
+"PCB (Physics, Chemistry, Biology)",92.6,Science,Research Skills,High,1056667,1024632,Private,Extrovert,Analytical,A,A,C,A,A,B,B,B,B,A,B,B,A,A,A,A,B,B,B,biotechnologist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Research Skills,Low,1578999,1199088,Private,Extrovert,Analytical,A,A,A,A,B,B,B,B,B,A,B,B,A,A,B,A,B,B,A,biotechnologist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Research Skills,Medium,1177128,1156190,Private,Introvert,Creative,B,B,A,A,B,B,B,B,B,A,B,A,A,C,B,A,B,B,A,biotechnologist
+"PCB (Physics, Chemistry, Biology)",82.0,Science,Research Skills,High,1022059,1062699,Private,Ambivert,Analytical,B,B,B,B,C,B,B,B,B,A,B,C,A,B,C,B,B,B,C,biotechnologist
+"PCB (Physics, Chemistry, Biology)",76.2,Science,Research Skills,High,1575635,918102,Both,Extrovert,Collaborative,B,B,B,B,C,B,B,A,B,A,B,C,B,B,B,B,C,B,B,biotechnologist
+"PCB (Physics, Chemistry, Biology)",81.3,Science,Research Skills,High,1209925,916744,Private,Extrovert,Analytical,B,B,A,B,B,C,B,B,A,A,C,B,A,A,B,B,B,C,B,biotechnologist
+"PCM (Physics, Chemistry, Math)",90.0,Science,Research Skills,High,1300000,1100000,Private,Introvert,Analytical,A,B,B,B,A,B,B,B,B,B,C,B,A,A,B,B,A,B,B,genetic engineer
+"PCM (Physics, Chemistry, Math)",81.0,Science,Research Skills,Medium,1555377,903605,Private,Introvert,Creative,A,A,B,B,A,A,B,B,B,B,C,A,A,A,B,A,A,B,B,genetic engineer
+"PCM (Physics, Chemistry, Math)",100.0,Science,Research Skills,Low,1176456,1093926,Private,Ambivert,Analytical,B,A,A,A,B,A,B,B,B,B,B,C,A,A,B,B,A,A,A,genetic engineer
+"PCM (Physics, Chemistry, Math)",77.7,Science,Research Skills,High,1107110,987532,Private,Introvert,Creative,A,C,B,B,A,B,B,B,B,B,B,C,A,C,B,A,A,B,B,genetic engineer
+"PCM (Physics, Chemistry, Math)",92.5,Science,Research Skills,Low,1076806,1229501,Private,Introvert,Collaborative,A,B,A,A,A,B,B,B,C,A,C,B,A,A,B,B,B,B,B,genetic engineer
+"PCM (Physics, Chemistry, Math)",82.3,Science,Research Skills,High,1059996,1090758,Private,Introvert,Analytical,B,B,A,B,B,C,B,B,B,B,B,C,C,A,C,B,B,C,C,genetic engineer
+"PCM (Physics, Chemistry, Math)",100.0,Science,Research Skills,High,1634197,1176379,Private,Ambivert,Analytical,B,B,B,B,A,B,A,B,B,B,B,C,A,A,B,B,B,B,B,genetic engineer
+"PCM (Physics, Chemistry, Math)",95.0,Science,Research Skills,High,1676454,1291906,Private,Introvert,Analytical,B,C,B,A,A,B,B,B,B,B,B,C,A,A,B,A,B,B,A,genetic engineer
+"PCM (Physics, Chemistry, Math)",95.6,Science,Research Skills,High,1055608,1188294,Government,Extrovert,Creative,B,A,B,A,A,C,B,C,A,A,C,B,A,A,B,B,B,B,A,genetic engineer
+"PCM (Physics, Chemistry, Math)",97.6,Science,Research Skills,Medium,1125659,981777,Private,Introvert,Analytical,B,B,B,B,C,B,B,B,B,B,C,B,C,C,C,A,C,C,C,genetic engineer
+"PCB (Physics, Chemistry, Biology)",85.0,Science,Medical Knowledge,Medium,800000,700000,Private,Ambivert,Patient,A,A,B,B,B,B,B,B,B,B,B,B,B,B,B,A,B,B,B,pharmacist
+"PCB (Physics, Chemistry, Biology)",95.8,Science,Medical Knowledge,Medium,897686,694003,Private,Ambivert,Patient,B,B,B,B,B,B,B,C,B,B,C,C,A,C,C,A,B,B,C,pharmacist
+"PCB (Physics, Chemistry, Biology)",99.8,Science,Medical Knowledge,Medium,1184735,784216,Private,Ambivert,Patient,B,A,B,B,B,A,B,B,B,B,B,C,B,A,B,B,B,B,B,pharmacist
+"PCB (Physics, Chemistry, Biology)",75.9,Science,Medical Knowledge,Medium,792109,858641,Private,Ambivert,Creative,B,A,B,B,B,B,B,B,A,C,B,B,A,A,B,A,B,B,B,pharmacist
+"PCB (Physics, Chemistry, Biology)",91.1,Science,Medical Knowledge,Medium,710885,602949,Private,Ambivert,Patient,C,A,B,C,B,B,B,B,A,B,A,B,B,A,B,B,B,B,B,pharmacist
+"PCB (Physics, Chemistry, Biology)",82.3,Science,Medical Knowledge,High,759603,676266,Private,Ambivert,Collaborative,B,B,B,B,B,B,B,B,B,B,B,B,A,A,B,A,B,B,B,pharmacist
+"PCB (Physics, Chemistry, Biology)",84.9,Science,Medical Knowledge,Medium,422858,715272,Private,Introvert,Patient,B,B,A,C,B,B,B,B,B,B,C,C,C,B,C,B,B,B,C,pharmacist
+"PCB (Physics, Chemistry, Biology)",80.8,Science,Medical Knowledge,High,661277,614729,Private,Ambivert,Creative,A,A,B,B,B,B,B,B,A,B,B,C,A,B,B,B,B,B,C,pharmacist
+"PCB (Physics, Chemistry, Biology)",79.3,Science,Medical Knowledge,Medium,980894,832994,Private,Ambivert,Collaborative,A,C,A,A,C,B,B,B,A,B,C,B,A,A,B,B,C,B,C,pharmacist
+"PCB (Physics, Chemistry, Biology)",89.5,Science,Medical Knowledge,Medium,986340,587680,Private,Extrovert,Patient,C,B,A,B,B,B,B,B,B,B,C,C,C,B,A,B,B,B,B,pharmacist
+"PCB (Physics, Chemistry, Biology)",86.0,Science,Research Skills,Medium,900000,800000,Private,Extrovert,Analytical,A,B,B,A,A,B,B,B,B,A,B,B,A,A,B,A,A,B,A,food technologist
+"PCB (Physics, Chemistry, Biology)",95.7,Science,Research Skills,Medium,1010553,904391,Private,Extrovert,Analytical,A,C,B,A,B,B,B,B,B,A,A,B,A,A,B,B,B,B,B,food technologist
+"PCB (Physics, Chemistry, Biology)",96.1,Science,Research Skills,Low,926182,645630,Private,Ambivert,Analytical,A,A,A,A,A,B,B,B,B,A,B,B,A,A,B,B,A,B,A,food technologist
+"PCB (Physics, Chemistry, Biology)",78.6,Science,Research Skills,Medium,1024399,984095,Private,Extrovert,Analytical,C,B,B,B,B,A,B,B,B,A,A,A,A,B,B,B,B,B,A,food technologist
+"PCB (Physics, Chemistry, Biology)",98.7,Science,Research Skills,Medium,928831,946859,Private,Ambivert,Analytical,A,A,A,B,B,B,C,B,B,A,B,B,A,A,B,B,B,A,B,food technologist
+"PCB (Physics, Chemistry, Biology)",74.7,Science,Research Skills,Medium,812198,776031,Private,Introvert,Analytical,A,B,B,B,A,B,B,C,B,C,B,B,A,A,A,A,B,B,A,food technologist
+"PCB (Physics, Chemistry, Biology)",80.6,Science,Research Skills,High,700475,617175,Both,Introvert,Collaborative,A,C,A,B,B,B,B,B,C,A,B,B,A,A,C,A,B,B,B,food technologist
+"PCB (Physics, Chemistry, Biology)",78.5,Science,Research Skills,Medium,931128,726250,Private,Extrovert,Analytical,A,B,C,B,A,B,B,B,B,A,C,B,A,A,B,A,B,A,B,food technologist
+"PCB (Physics, Chemistry, Biology)",72.2,Science,Research Skills,Low,904855,884401,Private,Introvert,Collaborative,A,A,A,A,A,B,B,B,B,A,B,B,B,C,B,A,B,B,A,food technologist
+"PCB (Physics, Chemistry, Biology)",87.9,Science,Research Skills,Medium,1053489,822536,Private,Extrovert,Analytical,B,B,B,B,C,B,B,B,B,A,B,B,C,B,C,A,B,A,C,food technologist
+"PCB (Physics, Chemistry, Biology)",87.0,Science,Research Skills,Medium,950000,850000,Private,Introvert,Analytical,B,B,B,B,B,B,B,B,B,B,C,C,A,B,B,A,B,C,C,microbiologist
+"PCB (Physics, Chemistry, Biology)",72.2,Science,Research Skills,Medium,600668,672703,Both,Introvert,Analytical,B,B,B,B,C,A,B,B,A,B,C,C,B,B,C,B,C,B,C,microbiologist
+"PCB (Physics, Chemistry, Biology)",81.4,Science,Research Skills,Medium,1020092,811671,Private,Introvert,Creative,B,B,B,B,B,B,B,B,A,B,C,C,C,B,C,B,B,B,C,microbiologist
+"PCB (Physics, Chemistry, Biology)",75.0,Science,Research Skills,Medium,1105474,804064,Private,Introvert,Creative,A,B,B,A,A,B,B,B,B,B,C,C,C,A,C,B,B,A,B,microbiologist
+"PCB (Physics, Chemistry, Biology)",73.1,Science,Research Skills,High,728803,947438,Private,Introvert,Analytical,B,B,B,B,B,B,C,B,B,B,B,C,A,B,B,B,C,B,B,microbiologist
+"PCB (Physics, Chemistry, Biology)",93.2,Science,Research Skills,Medium,1332699,900345,Private,Introvert,Analytical,B,B,A,C,C,B,A,B,A,B,C,C,C,B,B,C,B,C,B,microbiologist
+"PCB (Physics, Chemistry, Biology)",85.5,Science,Research Skills,Low,610841,933947,Private,Extrovert,Analytical,A,B,A,B,C,B,B,B,A,B,C,C,A,A,C,B,C,C,C,microbiologist
+"PCB (Physics, Chemistry, Biology)",80.3,Science,Research Skills,Low,1344353,1021950,Government,Introvert,Collaborative,B,B,A,B,B,B,B,B,A,C,C,C,C,B,B,B,C,C,A,microbiologist
+"PCB (Physics, Chemistry, Biology)",74.2,Science,Research Skills,Medium,1019406,792487,Private,Introvert,Analytical,B,B,A,C,C,B,B,B,B,B,C,C,C,A,C,A,C,B,B,microbiologist
+"PCB (Physics, Chemistry, Biology)",75.5,Science,Research Skills,Medium,823719,1036511,Private,Introvert,Analytical,B,B,A,A,C,B,B,B,A,B,C,C,C,A,C,B,B,C,C,microbiologist
+Arts/Humanities,88.0,Science,Research Skills,High,1100000,900000,Private,Extrovert,Analytical,B,B,A,B,C,B,B,B,A,A,B,B,A,A,B,A,C,B,B,chemist
+Arts/Humanities,90.3,Science,Research Skills,High,1313319,941998,Private,Ambivert,Analytical,B,B,A,B,B,C,B,B,B,C,C,C,C,B,B,A,A,C,B,chemist
+Arts/Humanities,82.1,Science,Research Skills,High,1423989,807170,Private,Ambivert,Analytical,B,B,A,B,C,A,A,B,B,A,C,C,C,A,B,A,C,B,C,chemist
+Arts/Humanities,85.7,Science,Research Skills,High,1373510,807631,Private,Extrovert,Creative,B,B,A,B,B,B,B,B,B,A,C,B,A,B,B,A,B,B,C,chemist
+Arts/Humanities,79.6,Science,Research Skills,High,1496825,803460,Both,Introvert,Analytical,A,A,B,B,B,B,B,B,B,A,B,C,A,B,C,C,A,B,B,chemist
+Arts/Humanities,99.9,Science,Research Skills,High,938190,948556,Private,Ambivert,Collaborative,B,B,B,B,C,B,A,B,B,A,B,C,A,A,B,A,B,C,B,chemist
+Arts/Humanities,92.2,Science,Research Skills,High,1353232,769729,Private,Extrovert,Analytical,B,B,A,B,B,B,A,B,A,B,C,B,A,B,C,B,B,C,B,chemist
+Arts/Humanities,81.7,Science,Research Skills,High,1215503,961952,Both,Extrovert,Analytical,B,B,A,B,A,C,B,B,A,A,B,B,A,B,C,A,A,B,B,chemist
+Arts/Humanities,100.0,Science,Research Skills,High,907737,792337,Private,Extrovert,Analytical,B,B,B,B,B,B,B,B,A,A,A,B,A,A,C,A,B,B,C,chemist
+Arts/Humanities,92.6,Science,Research Skills,High,1339980,827901,Private,Extrovert,Analytical,B,B,B,B,B,B,B,B,A,A,B,C,A,A,C,C,C,C,B,chemist
+"PCM (Physics, Chemistry, Math)",89.0,Science,Research Skills,High,1200000,1000000,Private,Introvert,Analytical,B,B,B,B,C,B,B,B,B,B,C,C,A,B,B,B,C,B,C,physicist
+"PCM (Physics, Chemistry, Math)",89.9,Science,Research Skills,High,1280677,991226,Private,Introvert,Analytical,B,B,B,A,A,B,C,B,A,B,C,C,C,A,B,A,B,B,B,physicist
+"PCM (Physics, Chemistry, Math)",96.9,Science,Research Skills,High,1548690,1084107,Private,Introvert,Collaborative,A,B,B,B,C,C,B,B,A,B,C,C,C,B,C,A,C,B,C,physicist
+"PCM (Physics, Chemistry, Math)",77.5,Science,Research Skills,High,1252775,1134245,Private,Introvert,Analytical,B,B,A,B,B,B,B,B,A,B,C,C,C,A,C,A,B,C,C,physicist
+"PCM (Physics, Chemistry, Math)",95.0,Science,Research Skills,High,1298459,1006442,Both,Introvert,Analytical,B,A,B,B,B,B,B,B,B,B,B,C,A,A,B,A,B,A,B,physicist
+"PCM (Physics, Chemistry, Math)",100.0,Science,Research Skills,High,1093574,1015280,Private,Introvert,Analytical,B,B,B,B,B,B,B,B,B,B,C,C,C,B,C,A,B,C,A,physicist
+"PCM (Physics, Chemistry, Math)",83.7,Science,Research Skills,Low,1536448,1124680,Private,Ambivert,Collaborative,B,B,B,B,A,B,B,B,A,B,C,C,A,A,C,A,B,C,C,physicist
+"PCM (Physics, Chemistry, Math)",100.0,Science,Research Skills,High,1276068,1081988,Private,Extrovert,Analytical,B,B,A,B,C,C,B,B,A,B,C,C,C,B,C,A,B,C,B,physicist
+"PCM (Physics, Chemistry, Math)",100.0,Science,Research Skills,High,1158765,910955,Private,Introvert,Analytical,B,B,A,B,C,B,C,B,A,A,C,C,A,A,A,A,C,B,C,physicist
+"PCM (Physics, Chemistry, Math)",76.0,Science,Research Skills,High,1136623,937573,Private,Introvert,Analytical,A,B,C,C,C,B,B,B,B,B,C,C,A,B,B,A,C,B,C,physicist
+Arts/Humanities,86.0,Science,Research Skills,Medium,850000,750000,Private,Extrovert,Analytical,B,B,A,B,B,B,B,B,B,A,C,B,A,A,B,B,B,B,B,geologist
+Arts/Humanities,88.4,Science,Research Skills,Medium,530964,679446,Private,Introvert,Analytical,B,A,B,B,B,A,B,B,A,A,B,B,A,B,B,B,B,B,C,geologist
+Arts/Humanities,95.8,Science,Research Skills,Medium,1006301,722799,Both,Extrovert,Analytical,B,B,A,B,C,B,C,B,A,B,B,C,A,B,B,B,C,A,C,geologist
+Arts/Humanities,75.6,Science,Research Skills,Medium,1018056,885291,Private,Extrovert,Collaborative,B,B,B,B,C,A,B,B,A,A,B,C,C,B,B,B,C,C,C,geologist
+Arts/Humanities,98.3,Science,Research Skills,Medium,925046,709092,Private,Extrovert,Analytical,A,B,A,B,B,B,B,B,A,A,A,C,A,B,B,C,B,C,B,geologist
+Arts/Humanities,82.0,Science,Research Skills,Medium,1180086,801469,Private,Extrovert,Analytical,C,B,A,B,C,B,B,B,B,A,C,C,C,A,A,B,C,A,C,geologist
+Arts/Humanities,97.8,Science,Research Skills,Medium,853856,800746,Private,Extrovert,Analytical,A,B,B,B,C,C,B,B,A,A,B,B,C,C,C,B,C,B,B,geologist
+Arts/Humanities,75.2,Science,Research Skills,Low,956208,893192,Both,Extrovert,Analytical,B,B,B,C,B,A,B,B,B,A,B,B,A,A,B,B,C,B,B,geologist
+Arts/Humanities,73.2,Science,Research Skills,Medium,656623,745510,Private,Extrovert,Analytical,B,C,B,A,B,B,B,B,A,A,B,B,A,A,C,B,B,B,B,geologist
+Arts/Humanities,83.8,Science,Research Skills,Medium,521469,896701,Private,Extrovert,Analytical,B,B,A,A,C,B,B,B,B,A,B,B,C,A,C,B,C,B,B,geologist
+"PCB (Physics, Chemistry, Biology)",87.0,Science,Research Skills,Medium,900000,800000,Private,Ambivert,Analytical,B,B,A,B,C,B,B,B,B,B,C,C,A,A,B,B,B,B,C,meteorologist
+"PCB (Physics, Chemistry, Biology)",95.4,Science,Research Skills,Medium,1080421,823297,Private,Ambivert,Analytical,B,A,A,C,B,B,B,B,B,B,C,C,A,A,B,B,B,C,B,meteorologist
+"PCB (Physics, Chemistry, Biology)",77.4,Science,Research Skills,High,543306,673590,Private,Extrovert,Creative,B,A,C,B,C,B,A,B,A,B,C,C,A,C,B,C,C,B,C,meteorologist
+"PCB (Physics, Chemistry, Biology)",94.9,Science,Research Skills,Medium,1109476,762469,Private,Ambivert,Analytical,B,B,A,B,B,B,A,B,A,B,C,C,A,B,C,B,C,C,B,meteorologist
+"PCB (Physics, Chemistry, Biology)",87.6,Science,Research Skills,Medium,1241372,650078,Private,Ambivert,Analytical,B,A,B,B,C,A,B,C,B,B,B,C,A,B,B,B,B,B,B,meteorologist
+"PCB (Physics, Chemistry, Biology)",88.6,Science,Research Skills,Medium,845654,989565,Private,Introvert,Analytical,B,B,A,A,B,B,B,B,B,A,C,C,A,B,B,A,C,B,B,meteorologist
+"PCB (Physics, Chemistry, Biology)",78.6,Science,Research Skills,Medium,1175867,867357,Private,Introvert,Analytical,B,B,A,B,C,B,B,A,A,B,C,C,C,B,B,A,C,C,B,meteorologist
+"PCB (Physics, Chemistry, Biology)",82.7,Science,Research Skills,Medium,591328,724363,Both,Ambivert,Collaborative,B,B,B,B,C,B,B,B,A,B,C,C,A,A,C,A,C,C,B,meteorologist
+"PCB (Physics, Chemistry, Biology)",91.0,Science,Research Skills,Medium,1252359,779536,Private,Introvert,Creative,B,B,A,B,C,A,B,B,B,A,C,C,C,A,B,A,B,C,B,meteorologist
+"PCB (Physics, Chemistry, Biology)",75.2,Science,Research Skills,Medium,1138359,693707,Private,Ambivert,Analytical,B,B,A,B,B,B,B,B,B,B,C,C,A,B,B,B,C,A,B,meteorologist
+Arts/Humanities,90.0,Science,Research Skills,High,1300000,1100000,Private,Introvert,Analytical,B,B,B,B,C,B,B,B,A,B,C,C,A,A,C,A,C,C,C,space scientist
+Arts/Humanities,100.0,Science,Research Skills,Medium,1513020,1090853,Government,Introvert,Analytical,C,C,B,C,C,B,B,B,B,B,A,C,A,A,B,B,C,B,B,space scientist
+Arts/Humanities,83.3,Science,Research Skills,Low,1637533,1067472,Private,Introvert,Analytical,A,B,A,B,C,B,B,B,A,B,C,C,C,B,C,A,A,B,B,space scientist
+Arts/Humanities,89.4,Science,Research Skills,High,1258323,1100453,Private,Introvert,Analytical,B,B,A,C,C,B,B,B,A,C,A,C,C,B,B,B,C,A,B,space scientist
+Arts/Humanities,88.5,Science,Research Skills,High,1261180,1262513,Private,Introvert,Analytical,B,B,A,B,C,A,B,A,B,B,C,C,A,B,C,A,C,C,B,space scientist
+Arts/Humanities,91.8,Science,Research Skills,High,1162347,944589,Private,Ambivert,Analytical,B,B,B,B,B,B,A,B,B,A,C,C,B,A,C,B,B,C,C,space scientist
+Arts/Humanities,99.8,Science,Research Skills,High,1033221,1107028,Private,Introvert,Analytical,B,B,C,A,C,B,A,C,B,B,C,C,B,B,B,A,C,A,C,space scientist
+Arts/Humanities,100.0,Science,Research Skills,Low,1562713,1164878,Both,Introvert,Analytical,C,A,B,A,C,B,B,B,B,C,C,A,C,B,C,B,B,B,C,space scientist
+Arts/Humanities,78.7,Science,Research Skills,Medium,1055972,1037530,Private,Ambivert,Analytical,B,A,A,A,A,B,B,C,A,B,C,C,B,A,C,A,C,C,C,space scientist
+Arts/Humanities,86.2,Science,Research Skills,Low,1655425,1074644,Government,Introvert,Analytical,B,C,A,C,B,B,B,B,B,B,B,C,C,A,B,B,B,C,C,space scientist
+"PCM (Physics, Chemistry, Math)",88.0,Engineering,Technical Skills,High,1100000,900000,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,A,B,B,A,A,A,A,A,A,A,robotics engineer
+"PCM (Physics, Chemistry, Math)",84.6,Engineering,Technical Skills,High,891821,901487,Government,Extrovert,Analytical,A,A,A,C,A,A,A,A,A,A,C,B,C,A,A,A,A,C,A,robotics engineer
+"PCM (Physics, Chemistry, Math)",100.0,Engineering,Technical Skills,High,919039,897763,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,A,B,B,A,A,A,A,A,A,A,robotics engineer
+"PCM (Physics, Chemistry, Math)",87.5,Engineering,Technical Skills,High,1338462,790615,Private,Extrovert,Analytical,A,A,A,A,A,A,A,A,A,A,B,B,A,B,C,A,A,A,A,robotics engineer
+"PCM (Physics, Chemistry, Math)",88.4,Engineering,Technical Skills,High,1299711,834091,Private,Introvert,Creative,A,A,A,A,A,B,A,A,A,A,B,B,A,A,A,B,A,A,A,robotics engineer
+"PCM (Physics, Chemistry, Math)",100.0,Engineering,Technical Skills,High,1405217,1002803,Private,Extrovert,Analytical,A,A,A,A,A,C,A,B,A,A,B,C,A,B,A,A,A,C,A,robotics engineer
+"PCM (Physics, Chemistry, Math)",95.4,Engineering,Technical Skills,High,763958,929759,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,A,C,B,A,A,B,A,A,A,A,robotics engineer
+"PCM (Physics, Chemistry, Math)",87.5,Engineering,Technical Skills,High,826478,735542,Private,Extrovert,Analytical,C,A,A,A,A,A,A,B,A,A,B,B,A,A,A,A,A,A,A,robotics engineer
+"PCM (Physics, Chemistry, Math)",100.0,Engineering,Technical Skills,High,1042853,896575,Both,Extrovert,Analytical,A,A,A,C,A,B,A,B,A,A,C,B,A,C,A,A,C,A,A,robotics engineer
+"PCM (Physics, Chemistry, Math)",73.1,Engineering,Technical Skills,High,1301526,963960,Private,Extrovert,Analytical,C,A,A,A,A,A,B,B,B,C,B,B,C,A,C,A,C,A,C,robotics engineer
+"PCM (Physics, Chemistry, Math)",89.0,Engineering,Technical Skills,High,1200000,1000000,Private,Introvert,Analytical,A,A,A,A,A,A,A,A,A,B,B,B,A,A,A,A,A,A,A,aerospace engineer
+"PCM (Physics, Chemistry, Math)",98.1,Engineering,Technical Skills,High,989989,862213,Private,Introvert,Analytical,A,A,B,A,A,A,A,A,A,A,C,B,A,A,A,A,A,A,A,aerospace engineer
+"PCM (Physics, Chemistry, Math)",97.6,Engineering,Technical Skills,High,1010437,852479,Private,Introvert,Analytical,A,A,A,A,A,A,A,A,A,B,B,C,A,A,A,A,A,A,A,aerospace engineer
+"PCM (Physics, Chemistry, Math)",82.9,Engineering,Technical Skills,High,1028433,848006,Private,Extrovert,Analytical,A,A,A,B,A,A,B,A,A,B,C,C,A,A,B,C,A,A,A,aerospace engineer
+"PCM (Physics, Chemistry, Math)",76.9,Engineering,Technical Skills,High,1451925,952282,Private,Introvert,Analytical,A,A,A,A,B,A,B,A,A,B,C,C,A,B,A,A,A,A,A,aerospace engineer
+"PCM (Physics, Chemistry, Math)",97.1,Engineering,Technical Skills,High,923438,915036,Private,Introvert,Analytical,A,A,C,C,C,A,A,A,A,B,C,C,C,A,B,A,C,B,A,aerospace engineer
+"PCM (Physics, Chemistry, Math)",100.0,Engineering,Technical Skills,High,1550065,927109,Private,Introvert,Creative,B,A,A,A,A,A,A,A,A,B,C,B,B,A,A,A,A,C,A,aerospace engineer
+"PCM (Physics, Chemistry, Math)",100.0,Engineering,Technical Skills,High,857135,896846,Government,Extrovert,Analytical,C,A,A,A,A,A,B,A,A,B,B,C,A,A,A,A,A,A,A,aerospace engineer
+"PCM (Physics, Chemistry, Math)",91.1,Engineering,Technical Skills,High,1284095,841071,Private,Introvert,Analytical,C,A,A,B,A,A,A,A,A,B,C,C,A,A,A,A,A,B,B,aerospace engineer
+"PCM (Physics, Chemistry, Math)",76.4,Engineering,Technical Skills,High,927047,929311,Private,Introvert,Analytical,A,A,A,C,C,A,A,A,A,A,C,C,A,A,A,A,A,C,A,aerospace engineer
+"PCM (Physics, Chemistry, Math)",87.0,Engineering,Technical Skills,High,1000000,800000,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,A,B,B,A,A,A,A,A,A,A,mechanical engineer
+"PCM (Physics, Chemistry, Math)",77.7,Engineering,Technical Skills,High,848350,856713,Private,Extrovert,Collaborative,B,A,A,A,A,A,B,A,A,A,B,B,A,C,C,A,A,A,A,mechanical engineer
+"PCM (Physics, Chemistry, Math)",90.8,Engineering,Technical Skills,High,655186,995900,Private,Extrovert,Analytical,A,B,A,C,A,A,A,A,A,A,B,B,A,A,C,C,A,A,A,mechanical engineer
+"PCM (Physics, Chemistry, Math)",89.2,Engineering,Technical Skills,High,1110805,999065,Private,Extrovert,Creative,A,A,A,A,A,A,B,B,A,B,B,B,A,A,A,A,A,A,A,mechanical engineer
+"PCM (Physics, Chemistry, Math)",92.9,Engineering,Technical Skills,High,1112619,900718,Private,Extrovert,Collaborative,A,A,A,A,C,A,B,B,A,A,A,A,A,A,A,A,A,A,A,mechanical engineer
+"PCM (Physics, Chemistry, Math)",95.2,Engineering,Technical Skills,High,1217094,883350,Private,Extrovert,Analytical,A,C,A,A,C,A,B,B,A,C,C,A,B,A,C,A,C,A,A,mechanical engineer
+"PCM (Physics, Chemistry, Math)",93.1,Engineering,Technical Skills,Low,1180347,962493,Private,Ambivert,Analytical,A,A,A,A,A,B,B,A,A,A,B,B,A,A,A,A,A,C,A,mechanical engineer
+"PCM (Physics, Chemistry, Math)",80.9,Engineering,Technical Skills,High,645441,606940,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,B,C,B,B,A,A,A,A,A,A,A,mechanical engineer
+"PCM (Physics, Chemistry, Math)",80.4,Engineering,Technical Skills,High,1029480,853504,Private,Extrovert,Analytical,A,A,A,C,C,A,C,B,A,A,B,C,A,B,A,A,C,A,C,mechanical engineer
+"PCM (Physics, Chemistry, Math)",87.5,Engineering,Technical Skills,High,799568,670503,Private,Extrovert,Collaborative,A,A,A,A,A,A,B,A,A,C,B,B,A,A,A,A,A,A,A,mechanical engineer
+"PCM (Physics, Chemistry, Math)",86.0,Engineering,Technical Skills,Medium,850000,750000,Private,Ambivert,Analytical,A,A,A,A,A,A,A,A,A,B,B,C,A,A,A,A,A,A,A,civil engineer
+"PCM (Physics, Chemistry, Math)",92.2,Engineering,Technical Skills,Medium,1002068,729908,Private,Ambivert,Collaborative,A,A,A,A,A,A,A,A,A,B,C,B,A,B,A,A,A,A,A,civil engineer
+"PCM (Physics, Chemistry, Math)",83.9,Engineering,Technical Skills,Medium,610586,785894,Private,Extrovert,Analytical,A,A,A,A,B,A,A,A,B,B,C,C,A,C,A,A,A,A,A,civil engineer
+"PCM (Physics, Chemistry, Math)",76.7,Engineering,Technical Skills,Medium,623003,861202,Private,Introvert,Analytical,A,A,A,A,A,C,B,C,A,B,C,C,A,A,A,A,A,A,A,civil engineer
+"PCM (Physics, Chemistry, Math)",72.9,Engineering,Technical Skills,Medium,729994,793392,Private,Ambivert,Analytical,A,A,A,A,A,A,A,A,A,C,B,A,A,C,A,A,A,C,A,civil engineer
+"PCM (Physics, Chemistry, Math)",83.3,Engineering,Technical Skills,Medium,629660,862302,Private,Ambivert,Analytical,A,A,A,A,C,A,A,B,A,B,C,C,A,A,A,A,C,A,A,civil engineer
+"PCM (Physics, Chemistry, Math)",97.3,Engineering,Technical Skills,Medium,946558,796888,Private,Ambivert,Creative,A,A,A,A,A,B,B,B,A,B,B,B,A,C,A,A,A,A,A,civil engineer
+"PCM (Physics, Chemistry, Math)",72.2,Engineering,Technical Skills,Medium,527245,712279,Private,Ambivert,Analytical,A,A,C,A,A,A,B,A,C,B,B,C,A,A,A,A,A,A,A,civil engineer
+"PCM (Physics, Chemistry, Math)",88.8,Engineering,Technical Skills,High,793636,936917,Private,Ambivert,Analytical,A,B,A,A,C,A,B,A,A,B,C,C,C,B,C,A,A,C,C,civil engineer
+"PCM (Physics, Chemistry, Math)",90.7,Engineering,Technical Skills,Low,1223575,635251,Private,Ambivert,Analytical,A,A,A,A,A,C,B,B,A,B,C,C,C,A,C,A,A,C,B,civil engineer
+"PCM (Physics, Chemistry, Math)",88.0,Engineering,Technical Skills,High,1100000,900000,Private,Introvert,Analytical,A,A,A,A,A,A,B,A,A,B,C,C,A,A,A,A,A,A,A,electrical engineer
+"PCM (Physics, Chemistry, Math)",92.0,Engineering,Technical Skills,High,919482,845952,Private,Introvert,Analytical,C,A,A,A,A,A,B,A,B,B,A,C,A,C,A,A,B,A,A,electrical engineer
+"PCM (Physics, Chemistry, Math)",97.5,Engineering,Technical Skills,High,931926,712144,Both,Introvert,Analytical,A,A,A,A,B,A,B,A,A,B,A,C,C,B,C,A,A,B,A,electrical engineer
+"PCM (Physics, Chemistry, Math)",100.0,Engineering,Technical Skills,High,1497974,779030,Government,Introvert,Collaborative,A,A,C,A,A,A,A,C,A,B,B,C,A,B,A,A,A,A,A,electrical engineer
+"PCM (Physics, Chemistry, Math)",98.2,Engineering,Technical Skills,High,857406,1075161,Private,Ambivert,Creative,A,A,A,A,A,A,C,A,C,B,B,C,A,B,A,A,A,B,A,electrical engineer
+"PCM (Physics, Chemistry, Math)",82.2,Engineering,Technical Skills,High,1222089,1034813,Private,Ambivert,Analytical,B,A,A,A,B,A,C,A,A,B,B,C,A,A,A,A,A,B,A,electrical engineer
+"PCM (Physics, Chemistry, Math)",96.7,Engineering,Technical Skills,High,765358,810645,Private,Ambivert,Collaborative,A,A,A,A,A,A,A,B,A,B,C,C,A,C,C,A,A,A,A,electrical engineer
+"PCM (Physics, Chemistry, Math)",75.3,Engineering,Technical Skills,High,819558,902562,Private,Ambivert,Analytical,A,A,A,A,C,A,B,A,A,B,C,C,A,A,A,A,C,C,A,electrical engineer
+"PCM (Physics, Chemistry, Math)",80.5,Engineering,Technical Skills,High,759082,982744,Both,Introvert,Analytical,A,A,A,A,A,A,A,A,A,C,B,B,A,B,A,A,A,A,A,electrical engineer
+"PCM (Physics, Chemistry, Math)",73.9,Engineering,Technical Skills,High,1363395,837912,Private,Ambivert,Analytical,A,A,A,A,A,A,B,A,A,B,C,C,A,C,A,A,A,B,A,electrical engineer
+"PCM (Physics, Chemistry, Math)",87.0,Engineering,Technical Skills,Medium,950000,850000,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,A,B,B,A,A,A,A,A,A,A,electronics engineer
+"PCM (Physics, Chemistry, Math)",91.0,Engineering,Technical Skills,Medium,654183,896119,Private,Extrovert,Analytical,A,A,A,A,B,A,B,A,B,A,B,B,A,C,A,A,A,A,C,electronics engineer
+"PCM (Physics, Chemistry, Math)",89.4,Engineering,Technical Skills,Medium,1309529,970006,Private,Extrovert,Analytical,A,C,A,A,A,A,A,A,C,A,B,B,A,A,B,A,A,C,A,electronics engineer
+"PCM (Physics, Chemistry, Math)",92.5,Engineering,Technical Skills,Medium,941681,941074,Private,Ambivert,Analytical,A,A,A,A,A,A,A,B,A,A,B,B,C,A,A,C,C,A,A,electronics engineer
+"PCM (Physics, Chemistry, Math)",91.4,Engineering,Technical Skills,Medium,815979,745889,Private,Extrovert,Collaborative,B,A,A,A,A,A,A,A,A,A,B,A,A,B,A,A,A,B,A,electronics engineer
+"PCM (Physics, Chemistry, Math)",83.2,Engineering,Technical Skills,Medium,1220788,657889,Private,Extrovert,Creative,A,A,A,A,A,A,A,B,A,C,B,A,C,B,C,A,C,A,A,electronics engineer
+"PCM (Physics, Chemistry, Math)",76.7,Engineering,Technical Skills,Medium,1137679,678119,Private,Extrovert,Analytical,C,A,A,A,A,C,B,C,A,C,B,B,A,A,A,A,C,A,A,electronics engineer
+"PCM (Physics, Chemistry, Math)",84.5,Engineering,Technical Skills,High,724540,867414,Private,Extrovert,Analytical,A,A,A,A,A,A,B,A,A,A,B,C,A,A,C,A,A,A,A,electronics engineer
+"PCM (Physics, Chemistry, Math)",75.9,Engineering,Technical Skills,Medium,775266,934513,Private,Extrovert,Analytical,C,A,A,A,A,C,A,B,A,A,B,C,C,B,C,A,A,C,A,electronics engineer
+"PCM (Physics, Chemistry, Math)",85.5,Engineering,Technical Skills,Medium,717115,1007293,Private,Extrovert,Creative,A,A,A,A,A,A,B,B,A,A,B,B,B,A,A,A,C,A,A,electronics engineer
+"PCB (Physics, Chemistry, Biology)",90.0,Science,Medical Knowledge,High,1300000,1100000,Private,Introvert,Patient,A,B,B,B,B,B,B,B,A,B,C,C,B,B,B,A,B,B,B,doctor (general physician)
+"PCB (Physics, Chemistry, Biology)",84.0,Science,Medical Knowledge,Low,1162361,985723,Private,Introvert,Patient,B,A,A,B,C,B,B,B,A,B,C,B,C,A,C,A,C,C,B,doctor (general physician)
+"PCB (Physics, Chemistry, Biology)",77.4,Science,Medical Knowledge,High,1177720,963827,Private,Introvert,Patient,A,A,B,A,B,B,B,B,A,B,B,B,B,A,B,A,B,A,B,doctor (general physician)
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,High,999299,1007892,Private,Introvert,Creative,A,B,B,B,B,B,C,B,B,A,C,C,B,B,B,A,B,B,B,doctor (general physician)
+"PCB (Physics, Chemistry, Biology)",85.9,Science,Medical Knowledge,High,1657342,1170649,Government,Introvert,Analytical,A,B,B,C,B,C,C,B,B,B,C,B,B,B,B,C,B,B,B,doctor (general physician)
+"PCB (Physics, Chemistry, Biology)",93.2,Science,Medical Knowledge,Low,1582266,1125545,Private,Introvert,Patient,C,A,B,A,B,B,C,B,A,B,B,A,A,B,B,B,B,B,B,doctor (general physician)
+"PCB (Physics, Chemistry, Biology)",99.1,Science,Medical Knowledge,High,1245604,998818,Private,Introvert,Collaborative,C,B,B,B,B,B,B,B,C,B,C,C,A,A,B,B,B,B,B,doctor (general physician)
+"PCB (Physics, Chemistry, Biology)",91.9,Science,Medical Knowledge,Low,1480855,1071180,Private,Introvert,Patient,B,A,B,B,B,B,C,B,A,B,C,A,C,B,B,B,B,B,B,doctor (general physician)
+"PCB (Physics, Chemistry, Biology)",76.3,Science,Medical Knowledge,High,1118791,1041490,Private,Introvert,Patient,B,A,A,B,B,A,B,B,A,B,C,B,A,A,B,B,B,A,B,doctor (general physician)
+"PCB (Physics, Chemistry, Biology)",96.1,Science,Medical Knowledge,High,1238749,1181884,Private,Ambivert,Patient,B,A,A,B,C,B,C,B,A,B,C,C,B,B,B,A,B,B,B,doctor (general physician)
+"PCB (Physics, Chemistry, Biology)",91.0,Science,Medical Knowledge,High,1400000,1200000,Private,Extrovert,Patient,A,B,B,B,B,B,B,B,B,B,B,B,A,A,B,A,B,B,B,surgeon
+"PCB (Physics, Chemistry, Biology)",92.5,Science,Medical Knowledge,Medium,1672721,1159174,Private,Extrovert,Analytical,B,C,B,B,B,B,B,B,B,B,B,C,A,B,B,A,C,C,C,surgeon
+"PCB (Physics, Chemistry, Biology)",89.6,Science,Medical Knowledge,High,1075487,1186802,Private,Extrovert,Analytical,B,B,B,B,B,B,B,B,A,A,B,B,A,A,B,A,B,B,B,surgeon
+"PCB (Physics, Chemistry, Biology)",92.9,Science,Medical Knowledge,Low,1337322,1087244,Private,Extrovert,Patient,A,A,C,A,B,B,B,B,B,A,B,B,A,A,B,B,B,B,B,surgeon
+"PCB (Physics, Chemistry, Biology)",93.8,Science,Medical Knowledge,High,1483551,1184479,Private,Extrovert,Patient,B,C,B,B,B,B,B,B,B,B,B,B,A,A,B,A,B,B,B,surgeon
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,High,1250070,1265114,Government,Extrovert,Patient,B,A,B,B,B,B,B,B,C,A,B,B,B,B,B,B,B,B,B,surgeon
+"PCB (Physics, Chemistry, Biology)",93.4,Science,Medical Knowledge,High,1427215,1288986,Private,Extrovert,Patient,A,B,B,B,B,A,B,B,B,B,B,B,B,A,B,B,B,A,B,surgeon
+"PCB (Physics, Chemistry, Biology)",82.7,Science,Medical Knowledge,Medium,1113356,1228959,Government,Extrovert,Patient,A,A,B,B,B,B,B,B,A,A,B,B,A,A,B,A,B,B,B,surgeon
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,High,1257791,1236262,Private,Extrovert,Patient,B,B,B,C,B,C,B,B,A,A,B,B,B,B,B,A,B,B,B,surgeon
+"PCB (Physics, Chemistry, Biology)",82.6,Science,Medical Knowledge,High,1236439,1333641,Private,Extrovert,Analytical,B,C,B,A,B,C,B,B,C,B,B,B,B,B,B,C,B,B,B,surgeon
+"PCB (Physics, Chemistry, Biology)",88.0,Science,Medical Knowledge,High,1100000,900000,Private,Ambivert,Patient,B,A,B,B,B,B,B,B,B,B,C,B,A,B,B,B,B,B,B,dentist
+"PCB (Physics, Chemistry, Biology)",90.1,Science,Medical Knowledge,High,1454239,767721,Private,Ambivert,Collaborative,A,B,A,B,B,B,B,B,A,B,B,C,A,B,B,B,B,A,B,dentist
+"PCB (Physics, Chemistry, Biology)",76.7,Science,Medical Knowledge,High,715922,835853,Private,Ambivert,Analytical,B,A,B,A,B,C,B,B,B,B,B,B,C,C,B,B,B,B,B,dentist
+"PCB (Physics, Chemistry, Biology)",95.4,Science,Medical Knowledge,High,1218255,813650,Private,Ambivert,Patient,B,A,B,B,C,B,B,B,A,B,C,B,A,B,B,A,B,B,B,dentist
+"PCB (Physics, Chemistry, Biology)",80.7,Science,Medical Knowledge,High,1054134,915070,Government,Introvert,Patient,B,A,B,B,B,B,B,B,A,B,A,B,B,B,B,A,B,B,B,dentist
+"PCB (Physics, Chemistry, Biology)",85.4,Science,Medical Knowledge,High,1008733,889015,Private,Ambivert,Patient,B,B,A,B,B,B,B,B,B,B,B,C,A,A,B,C,B,A,B,dentist
+"PCB (Physics, Chemistry, Biology)",83.8,Science,Medical Knowledge,High,1491005,941529,Private,Extrovert,Patient,B,A,B,B,B,B,A,B,A,B,B,C,B,C,B,B,B,B,B,dentist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,High,1253892,807490,Both,Extrovert,Patient,B,A,B,B,B,B,B,B,A,B,B,B,B,B,B,A,B,B,A,dentist
+"PCB (Physics, Chemistry, Biology)",99.3,Science,Medical Knowledge,Low,1110604,886510,Private,Extrovert,Analytical,B,B,B,C,B,B,B,B,A,B,B,C,A,B,B,C,C,B,B,dentist
+"PCB (Physics, Chemistry, Biology)",91.6,Science,Medical Knowledge,High,1198944,852908,Both,Introvert,Patient,A,B,C,B,C,B,B,B,A,B,C,C,A,B,A,B,B,B,B,dentist
+"PCB (Physics, Chemistry, Biology)",89.0,Science,Medical Knowledge,High,1200000,1000000,Private,Introvert,Patient,A,A,B,B,B,B,B,B,B,B,B,B,A,A,B,B,B,B,B,ophthalmologist
+"PCB (Physics, Chemistry, Biology)",94.9,Science,Medical Knowledge,Low,1537280,831626,Private,Introvert,Patient,B,B,B,B,B,B,B,C,B,B,B,C,A,B,B,A,B,B,A,ophthalmologist
+"PCB (Physics, Chemistry, Biology)",81.9,Science,Medical Knowledge,High,927593,1084128,Private,Ambivert,Patient,B,B,A,B,C,B,B,B,B,B,C,C,C,B,B,B,A,B,C,ophthalmologist
+"PCB (Physics, Chemistry, Biology)",75.8,Science,Medical Knowledge,High,1525775,1141493,Private,Introvert,Patient,B,B,B,A,C,B,A,B,B,B,C,B,C,A,B,A,C,B,C,ophthalmologist
+"PCB (Physics, Chemistry, Biology)",98.1,Science,Medical Knowledge,High,1482101,1124043,Private,Introvert,Analytical,B,A,B,B,B,B,B,C,B,B,A,B,B,A,B,B,B,B,B,ophthalmologist
+"PCB (Physics, Chemistry, Biology)",97.5,Science,Medical Knowledge,High,1014916,1033807,Private,Introvert,Collaborative,A,A,B,B,A,B,B,B,B,B,C,B,B,B,B,B,B,B,B,ophthalmologist
+"PCB (Physics, Chemistry, Biology)",94.9,Science,Medical Knowledge,High,1480935,1035893,Private,Extrovert,Patient,B,C,C,B,B,B,B,B,A,B,C,C,C,B,B,A,A,C,C,ophthalmologist
+"PCB (Physics, Chemistry, Biology)",76.9,Science,Medical Knowledge,High,1307938,885582,Private,Introvert,Creative,A,B,A,B,B,B,B,B,B,C,C,C,C,A,C,A,B,B,B,ophthalmologist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,High,1240983,1067244,Private,Introvert,Collaborative,A,C,A,B,C,B,B,B,A,B,C,C,C,B,B,B,B,B,B,ophthalmologist
+"PCB (Physics, Chemistry, Biology)",87.9,Science,Medical Knowledge,High,897555,1165970,Private,Introvert,Collaborative,A,A,B,B,B,B,A,B,A,B,C,C,A,B,A,B,B,B,B,ophthalmologist
+"PCB (Physics, Chemistry, Biology)",90.0,Science,Medical Knowledge,High,1300000,1100000,Private,Extrovert,Patient,B,B,B,B,B,B,B,B,B,B,B,B,A,B,B,B,B,B,B,cardiologist
+"PCB (Physics, Chemistry, Biology)",94.5,Science,Medical Knowledge,High,1440622,1258911,Private,Extrovert,Patient,A,A,C,B,B,B,B,B,A,A,B,B,B,A,B,B,B,B,B,cardiologist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,High,1408110,908887,Private,Extrovert,Analytical,B,B,C,B,C,B,B,B,A,A,B,C,C,B,C,B,B,B,B,cardiologist
+"PCB (Physics, Chemistry, Biology)",99.5,Science,Medical Knowledge,High,1469519,1169426,Private,Introvert,Patient,A,C,A,B,B,B,A,B,B,A,B,B,C,A,B,B,B,B,B,cardiologist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,High,1148269,1227283,Private,Extrovert,Collaborative,A,A,B,A,B,B,B,B,A,B,B,B,B,A,B,A,B,B,B,cardiologist
+"PCB (Physics, Chemistry, Biology)",99.3,Science,Medical Knowledge,High,1591852,1079320,Private,Extrovert,Collaborative,B,A,A,B,B,B,A,B,B,C,B,B,A,B,B,C,B,B,B,cardiologist
+"PCB (Physics, Chemistry, Biology)",91.5,Science,Medical Knowledge,High,1216526,1082362,Government,Extrovert,Analytical,A,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,cardiologist
+"PCB (Physics, Chemistry, Biology)",79.1,Science,Medical Knowledge,High,971201,1242404,Private,Ambivert,Patient,A,B,A,B,C,B,B,B,C,A,C,C,C,A,B,B,B,C,A,cardiologist
+"PCB (Physics, Chemistry, Biology)",97.7,Science,Medical Knowledge,High,1387318,1274368,Government,Extrovert,Collaborative,A,A,B,B,C,B,B,B,B,A,B,C,B,B,B,B,B,B,B,cardiologist
+"PCB (Physics, Chemistry, Biology)",82.4,Science,Medical Knowledge,High,1131814,1190775,Private,Extrovert,Patient,B,B,A,B,C,C,B,B,A,A,B,C,C,C,C,B,B,B,B,cardiologist
+"PCB (Physics, Chemistry, Biology)",87.0,Science,Medical Knowledge,High,1000000,800000,Private,Introvert,Patient,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,A,B,B,B,neurologist
+"PCB (Physics, Chemistry, Biology)",96.2,Science,Medical Knowledge,High,1392294,940065,Private,Ambivert,Patient,A,A,B,B,B,B,B,B,B,C,B,B,A,B,B,B,B,B,B,neurologist
+"PCB (Physics, Chemistry, Biology)",78.5,Science,Medical Knowledge,High,798139,831687,Private,Introvert,Collaborative,A,B,B,B,B,B,B,B,A,B,C,B,B,A,B,B,B,B,B,neurologist
+"PCB (Physics, Chemistry, Biology)",77.8,Science,Medical Knowledge,High,1024555,871081,Government,Ambivert,Patient,A,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,neurologist
+"PCB (Physics, Chemistry, Biology)",81.6,Science,Medical Knowledge,Low,1392027,842875,Private,Introvert,Patient,A,A,B,A,B,B,B,B,A,B,C,A,B,A,B,C,B,B,C,neurologist
+"PCB (Physics, Chemistry, Biology)",80.2,Science,Medical Knowledge,High,887766,860442,Private,Introvert,Patient,B,A,B,B,B,B,B,C,A,B,B,B,A,A,B,A,B,B,B,neurologist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,High,717604,677041,Private,Introvert,Patient,B,B,A,B,B,C,B,B,B,B,C,C,A,A,B,A,C,B,A,neurologist
+"PCB (Physics, Chemistry, Biology)",96.6,Science,Medical Knowledge,High,869812,947684,Private,Introvert,Collaborative,C,B,B,C,B,A,B,B,A,B,C,B,A,C,B,A,B,C,B,neurologist
+"PCB (Physics, Chemistry, Biology)",87.5,Science,Medical Knowledge,Low,1362855,990933,Private,Introvert,Collaborative,B,B,B,B,B,B,B,B,B,A,B,B,A,B,B,A,B,B,B,neurologist
+"PCB (Physics, Chemistry, Biology)",73.2,Science,Medical Knowledge,High,715703,677169,Private,Introvert,Collaborative,C,B,A,B,B,B,B,B,B,B,C,C,C,A,B,C,C,C,B,neurologist
+"PCB (Physics, Chemistry, Biology)",88.0,Science,Medical Knowledge,High,1100000,900000,Private,Extrovert,Patient,A,A,B,B,B,B,B,B,B,A,B,B,A,A,B,A,B,B,B,dermatologist
+"PCB (Physics, Chemistry, Biology)",96.0,Science,Medical Knowledge,High,1079976,956013,Government,Extrovert,Analytical,A,A,B,B,B,B,B,B,B,A,B,C,B,B,A,B,B,B,B,dermatologist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,High,722195,856284,Both,Extrovert,Creative,A,B,C,A,B,C,B,B,B,B,B,B,A,B,B,A,B,B,B,dermatologist
+"PCB (Physics, Chemistry, Biology)",88.0,Science,Medical Knowledge,Medium,1020462,991347,Government,Extrovert,Patient,B,A,B,B,B,B,B,C,A,A,B,B,B,B,B,A,B,C,B,dermatologist
+"PCB (Physics, Chemistry, Biology)",76.6,Science,Medical Knowledge,High,1014014,821127,Private,Introvert,Collaborative,B,A,B,B,C,B,C,B,B,A,B,B,B,A,B,B,B,B,B,dermatologist
+"PCB (Physics, Chemistry, Biology)",90.8,Science,Medical Knowledge,High,1350898,714530,Private,Extrovert,Patient,C,A,B,B,B,B,B,B,A,A,B,B,A,B,B,B,B,B,B,dermatologist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,High,1360008,1014671,Private,Extrovert,Analytical,B,A,B,B,B,C,B,B,A,A,B,B,A,A,B,B,B,B,B,dermatologist
+"PCB (Physics, Chemistry, Biology)",92.8,Science,Medical Knowledge,High,1381785,794608,Private,Introvert,Creative,C,A,B,B,B,B,B,B,B,B,B,B,B,B,B,B,A,C,A,dermatologist
+"PCB (Physics, Chemistry, Biology)",85.0,Science,Medical Knowledge,High,1298427,826763,Private,Extrovert,Analytical,A,B,B,B,C,B,C,B,A,B,B,B,B,A,B,A,B,B,B,dermatologist
+"PCB (Physics, Chemistry, Biology)",95.3,Science,Medical Knowledge,High,1401368,732225,Government,Introvert,Collaborative,B,B,B,B,B,B,B,B,A,C,B,B,B,A,B,C,B,B,B,dermatologist
+Arts/Humanities,89.0,Science,Medical Knowledge,High,1200000,1000000,Private,Ambivert,Patient,B,A,B,B,B,B,B,B,B,B,C,C,B,B,B,B,B,B,B,psychiatrist
+Arts/Humanities,88.7,Science,Medical Knowledge,High,955035,870882,Private,Ambivert,Collaborative,A,C,A,B,C,B,B,B,A,B,B,B,B,B,C,B,B,B,A,psychiatrist
+Arts/Humanities,97.9,Science,Medical Knowledge,Medium,1178468,1089430,Private,Ambivert,Patient,B,B,B,B,B,B,B,B,A,B,B,B,B,B,B,B,B,B,B,psychiatrist
+Arts/Humanities,100.0,Science,Medical Knowledge,High,1194477,1141009,Private,Ambivert,Analytical,A,A,B,B,C,B,B,B,A,B,C,C,C,B,C,A,B,B,B,psychiatrist
+Arts/Humanities,88.3,Science,Medical Knowledge,High,995220,1077656,Both,Ambivert,Collaborative,B,A,B,B,B,B,B,B,A,B,C,B,A,B,B,B,B,A,B,psychiatrist
+Arts/Humanities,81.0,Science,Medical Knowledge,High,1457943,1116851,Private,Ambivert,Patient,B,A,B,A,C,B,A,B,B,C,C,C,A,A,B,A,B,B,B,psychiatrist
+Arts/Humanities,84.3,Science,Medical Knowledge,High,1489580,1150123,Private,Ambivert,Patient,A,B,B,B,B,B,B,B,B,B,C,C,A,A,B,A,B,B,B,psychiatrist
+Arts/Humanities,79.4,Science,Medical Knowledge,High,1561690,1010318,Private,Ambivert,Patient,B,B,A,B,B,C,B,B,C,B,C,C,C,A,B,B,C,B,B,psychiatrist
+Arts/Humanities,94.7,Science,Medical Knowledge,High,1124803,1050630,Government,Extrovert,Patient,B,A,A,A,B,B,B,B,B,B,C,C,A,A,B,A,B,B,B,psychiatrist
+Arts/Humanities,98.8,Science,Medical Knowledge,High,1126509,1191817,Private,Ambivert,Patient,A,A,B,A,B,B,B,B,A,B,B,C,B,B,B,A,B,B,C,psychiatrist
+"PCB (Physics, Chemistry, Biology)",86.0,Science,Medical Knowledge,Medium,850000,750000,Private,Introvert,Patient,A,A,B,B,B,B,B,B,A,B,B,B,B,B,B,B,B,B,B,radiologist
+"PCB (Physics, Chemistry, Biology)",82.0,Science,Medical Knowledge,Medium,970892,872275,Private,Ambivert,Patient,A,C,B,A,B,B,B,B,A,B,A,B,B,B,B,A,B,B,B,radiologist
+"PCB (Physics, Chemistry, Biology)",82.0,Science,Medical Knowledge,Medium,725794,612401,Both,Introvert,Analytical,B,A,B,B,B,B,B,B,B,B,A,B,A,A,B,B,B,B,B,radiologist
+"PCB (Physics, Chemistry, Biology)",86.5,Science,Medical Knowledge,Medium,534259,869956,Private,Introvert,Patient,B,A,B,B,B,B,B,B,B,B,B,C,B,A,B,A,B,B,B,radiologist
+"PCB (Physics, Chemistry, Biology)",78.6,Science,Medical Knowledge,Medium,996568,775043,Government,Introvert,Patient,C,A,C,C,B,B,B,B,B,B,C,C,B,C,B,B,B,B,B,radiologist
+"PCB (Physics, Chemistry, Biology)",86.1,Science,Medical Knowledge,Medium,1184697,782544,Government,Introvert,Patient,A,A,B,B,B,B,B,B,A,B,B,C,A,B,B,A,B,B,B,radiologist
+"PCB (Physics, Chemistry, Biology)",91.4,Science,Medical Knowledge,Medium,868388,791014,Government,Ambivert,Patient,A,B,C,A,B,B,B,B,B,B,A,B,A,A,B,B,B,B,B,radiologist
+"PCB (Physics, Chemistry, Biology)",79.2,Science,Medical Knowledge,Medium,1136511,922717,Private,Introvert,Patient,A,A,A,B,B,B,B,B,C,B,C,C,A,B,B,A,B,B,B,radiologist
+"PCB (Physics, Chemistry, Biology)",80.1,Science,Medical Knowledge,Low,601715,905259,Private,Extrovert,Patient,B,A,B,B,B,B,B,B,A,B,C,C,B,A,B,A,B,B,B,radiologist
+"PCB (Physics, Chemistry, Biology)",78.9,Science,Medical Knowledge,Medium,805511,786231,Private,Introvert,Analytical,A,A,B,B,B,C,C,B,B,B,B,C,A,A,B,A,B,B,B,radiologist
+"PCB (Physics, Chemistry, Biology)",87.0,Science,Medical Knowledge,Medium,950000,850000,Private,Extrovert,Patient,B,B,B,B,C,B,B,B,B,A,C,B,C,A,B,B,B,C,B,gynecologist
+"PCB (Physics, Chemistry, Biology)",78.7,Science,Medical Knowledge,Medium,1179776,823846,Private,Extrovert,Creative,C,B,B,B,B,B,B,B,A,C,C,C,A,C,B,C,B,C,C,gynecologist
+"PCB (Physics, Chemistry, Biology)",99.9,Science,Medical Knowledge,Medium,570837,917743,Private,Extrovert,Collaborative,C,B,B,C,C,B,B,B,B,A,C,C,A,A,C,A,B,C,B,gynecologist
+"PCB (Physics, Chemistry, Biology)",76.7,Science,Medical Knowledge,Medium,1263314,955789,Private,Introvert,Patient,B,B,A,B,B,C,B,B,A,A,C,B,C,B,B,A,A,B,C,gynecologist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,High,654408,776667,Private,Extrovert,Analytical,B,B,A,B,B,B,C,B,B,B,C,B,C,A,B,B,C,C,B,gynecologist
+"PCB (Physics, Chemistry, Biology)",96.5,Science,Medical Knowledge,Medium,945535,933420,Private,Extrovert,Collaborative,B,B,C,A,B,C,B,B,A,C,A,B,A,B,B,B,B,B,C,gynecologist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,Medium,826115,777671,Private,Extrovert,Patient,B,A,A,B,B,B,B,B,B,C,C,C,C,A,C,A,C,B,B,gynecologist
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,Medium,964992,946478,Private,Introvert,Collaborative,B,B,A,B,B,B,B,B,B,A,C,C,A,A,C,A,B,C,C,gynecologist
+"PCB (Physics, Chemistry, Biology)",99.1,Science,Medical Knowledge,Medium,873573,959781,Private,Extrovert,Patient,C,B,A,B,B,B,B,C,B,A,C,B,A,A,A,B,C,C,B,gynecologist
+"PCB (Physics, Chemistry, Biology)",91.1,Science,Medical Knowledge,Medium,640330,882076,Government,Extrovert,Patient,B,B,A,C,B,B,B,B,A,A,C,C,C,B,C,A,B,B,C,gynecologist
+Arts/Humanities,88.0,Science,Medical Knowledge,High,1100000,900000,Private,Introvert,Patient,A,B,B,B,B,B,B,B,B,B,B,C,B,A,B,B,B,B,B,pediatrician
+Arts/Humanities,100.0,Science,Medical Knowledge,High,1240152,868510,Private,Introvert,Patient,B,A,A,B,C,B,B,B,A,A,C,C,A,A,B,A,C,B,C,pediatrician
+Arts/Humanities,96.5,Science,Medical Knowledge,High,1131419,893998,Government,Introvert,Patient,A,B,B,B,B,B,B,B,B,B,B,B,A,B,B,B,A,B,B,pediatrician
+Arts/Humanities,88.0,Science,Medical Knowledge,High,717565,864235,Both,Introvert,Analytical,A,A,B,B,C,B,B,B,A,B,C,B,B,B,B,A,B,B,B,pediatrician
+Arts/Humanities,73.6,Science,Medical Knowledge,High,1130613,1047281,Private,Extrovert,Patient,B,B,A,B,B,B,B,B,B,B,A,C,A,B,B,C,B,B,B,pediatrician
+Arts/Humanities,89.7,Science,Medical Knowledge,High,814249,895143,Private,Extrovert,Patient,A,B,B,C,B,B,B,B,B,B,A,A,B,A,B,B,B,B,B,pediatrician
+Arts/Humanities,92.0,Science,Medical Knowledge,High,1304555,759783,Both,Ambivert,Collaborative,B,C,B,B,B,B,B,B,B,A,C,C,A,A,C,B,C,C,B,pediatrician
+Arts/Humanities,92.8,Science,Medical Knowledge,Low,1496047,775416,Private,Introvert,Patient,B,B,B,B,C,B,B,B,B,B,C,B,C,B,B,B,B,B,B,pediatrician
+Arts/Humanities,86.0,Science,Medical Knowledge,High,937519,758414,Private,Introvert,Analytical,B,B,C,B,B,B,A,B,C,B,C,C,A,B,B,B,B,C,C,pediatrician
+Arts/Humanities,82.2,Science,Medical Knowledge,High,771275,773667,Private,Extrovert,Creative,A,A,B,B,B,B,B,B,A,B,C,B,B,B,B,A,B,B,B,pediatrician
+Arts/Humanities,85.0,Science,Medical Knowledge,Medium,800000,700000,Private,Ambivert,Patient,A,B,B,B,B,B,B,B,A,B,C,C,A,B,B,B,B,B,B,physiotherapist
+Arts/Humanities,75.6,Science,Medical Knowledge,Medium,902334,533646,Government,Introvert,Patient,B,B,B,B,B,B,B,B,C,B,B,C,A,B,C,B,C,B,B,physiotherapist
+Arts/Humanities,97.7,Science,Medical Knowledge,Medium,904009,892457,Private,Ambivert,Patient,B,B,B,B,B,B,B,B,A,B,B,B,A,A,B,B,B,B,B,physiotherapist
+Arts/Humanities,86.9,Science,Medical Knowledge,Low,918071,688184,Private,Extrovert,Creative,B,B,A,B,C,B,B,B,A,B,C,C,A,A,B,B,B,B,C,physiotherapist
+Arts/Humanities,87.3,Science,Medical Knowledge,Low,832800,756576,Private,Ambivert,Patient,B,B,B,B,B,B,B,B,B,B,B,B,B,A,B,A,B,B,B,physiotherapist
+Arts/Humanities,77.5,Science,Medical Knowledge,High,536327,788408,Both,Ambivert,Creative,B,B,B,B,A,B,B,B,A,B,B,B,B,A,B,A,B,B,B,physiotherapist
+Arts/Humanities,93.8,Science,Medical Knowledge,Low,881518,774907,Private,Ambivert,Patient,B,B,B,B,B,B,B,B,A,B,B,B,B,B,B,C,B,B,B,physiotherapist
+Arts/Humanities,70.4,Science,Medical Knowledge,High,429785,672353,Private,Extrovert,Patient,A,A,B,B,B,B,B,C,B,B,C,B,B,A,B,B,B,B,B,physiotherapist
+Arts/Humanities,71.3,Science,Medical Knowledge,Low,646126,500620,Private,Ambivert,Patient,A,A,B,B,B,A,B,B,A,B,C,B,A,B,B,B,B,B,B,physiotherapist
+Arts/Humanities,97.7,Science,Medical Knowledge,Medium,1038453,894073,Private,Ambivert,Patient,B,B,A,B,B,C,B,B,A,B,C,C,C,C,C,A,C,C,B,physiotherapist
+"PCB (Physics, Chemistry, Biology)",84.0,Science,Medical Knowledge,Medium,750000,650000,Private,Extrovert,Patient,B,A,B,B,B,B,B,B,B,B,B,B,A,B,B,A,B,B,B,nurse
+"PCB (Physics, Chemistry, Biology)",74.2,Science,Medical Knowledge,Low,921410,550184,Private,Extrovert,Patient,B,B,B,B,B,B,B,A,A,B,B,B,B,A,B,B,B,B,B,nurse
+"PCB (Physics, Chemistry, Biology)",70.1,Science,Medical Knowledge,Low,1090429,769838,Private,Extrovert,Patient,A,B,B,B,B,B,B,B,B,B,C,B,B,B,B,B,C,B,B,nurse
+"PCB (Physics, Chemistry, Biology)",96.8,Science,Medical Knowledge,Medium,978895,665214,Private,Ambivert,Patient,A,A,B,B,B,B,B,B,B,B,B,B,B,A,B,C,B,B,B,nurse
+"PCB (Physics, Chemistry, Biology)",98.0,Science,Medical Knowledge,Medium,554875,635491,Private,Extrovert,Patient,B,B,C,B,C,B,B,B,B,C,C,B,A,A,C,B,A,C,B,nurse
+"PCB (Physics, Chemistry, Biology)",81.4,Science,Medical Knowledge,Medium,958966,569369,Private,Extrovert,Patient,B,B,B,B,C,B,B,B,B,A,B,B,B,A,B,B,B,B,B,nurse
+"PCB (Physics, Chemistry, Biology)",80.2,Science,Medical Knowledge,Medium,1056910,700965,Private,Introvert,Patient,A,A,B,A,B,B,B,B,B,B,C,B,A,B,B,B,B,B,B,nurse
+"PCB (Physics, Chemistry, Biology)",83.9,Science,Medical Knowledge,Medium,721407,753239,Government,Extrovert,Patient,B,B,A,B,C,B,B,B,A,A,B,B,C,B,B,B,B,C,C,nurse
+"PCB (Physics, Chemistry, Biology)",99.0,Science,Medical Knowledge,Low,1121663,732332,Private,Extrovert,Patient,B,A,B,B,B,B,B,B,B,B,B,B,B,A,A,A,B,B,B,nurse
+"PCB (Physics, Chemistry, Biology)",74.9,Science,Medical Knowledge,Medium,494610,507330,Both,Extrovert,Collaborative,A,A,B,C,B,C,B,B,B,B,B,B,A,A,B,B,B,B,B,nurse
+Arts/Humanities,83.0,Science,Medical Knowledge,Medium,700000,600000,Private,Introvert,Patient,A,B,B,B,B,B,B,B,B,B,C,C,B,A,B,A,B,B,B,lab technician
+Arts/Humanities,86.1,Science,Medical Knowledge,Medium,1063769,614919,Government,Extrovert,Patient,A,C,B,B,B,B,B,B,A,B,C,B,B,A,C,C,B,B,B,lab technician
+Arts/Humanities,87.2,Science,Medical Knowledge,Medium,825951,656619,Both,Introvert,Patient,B,B,B,B,B,B,A,B,B,A,B,B,B,A,B,C,B,B,B,lab technician
+Arts/Humanities,87.2,Science,Medical Knowledge,Medium,1025003,686437,Private,Ambivert,Patient,B,B,C,B,C,B,B,B,A,B,C,C,A,A,B,A,B,C,B,lab technician
+Arts/Humanities,86.4,Science,Medical Knowledge,Medium,634633,593160,Private,Ambivert,Collaborative,A,A,C,B,A,B,B,B,A,B,B,C,B,B,B,B,B,B,B,lab technician
+Arts/Humanities,87.6,Science,Medical Knowledge,Medium,409081,606906,Private,Extrovert,Analytical,A,A,B,B,C,B,B,C,A,B,C,C,B,B,B,B,B,B,B,lab technician
+Arts/Humanities,92.8,Science,Medical Knowledge,Medium,394379,606058,Both,Introvert,Patient,B,A,C,C,B,B,B,B,B,B,B,C,C,A,B,A,B,B,B,lab technician
+Arts/Humanities,69.1,Science,Medical Knowledge,Medium,778560,491101,Both,Introvert,Collaborative,C,B,A,B,B,B,B,C,A,B,C,C,A,A,A,A,C,B,C,lab technician
+Arts/Humanities,68.1,Science,Medical Knowledge,High,607314,440505,Private,Introvert,Patient,B,B,C,B,C,B,B,B,A,A,C,C,C,A,B,B,B,B,C,lab technician
+Arts/Humanities,92.1,Science,Medical Knowledge,Medium,547058,472785,Both,Introvert,Analytical,A,A,C,B,B,B,B,B,B,B,C,B,B,B,B,C,B,B,B,lab technician
+"PCB (Physics, Chemistry, Biology)",86.0,Science,Medical Knowledge,Medium,900000,800000,Private,Extrovert,Patient,B,B,B,B,B,B,B,B,A,A,B,B,B,B,B,B,B,B,B,medical researcher
+"PCB (Physics, Chemistry, Biology)",77.7,Science,Medical Knowledge,Medium,1107412,713779,Private,Extrovert,Analytical,B,B,B,B,B,B,B,B,B,A,B,B,B,A,B,A,B,B,B,medical researcher
+"PCB (Physics, Chemistry, Biology)",74.0,Science,Medical Knowledge,High,651194,782699,Private,Extrovert,Patient,B,C,B,C,B,B,B,B,A,B,B,B,C,A,B,B,A,B,B,medical researcher
+"PCB (Physics, Chemistry, Biology)",100.0,Science,Medical Knowledge,Medium,778675,668881,Private,Introvert,Patient,A,A,B,A,B,B,B,B,A,A,B,B,C,A,B,A,B,B,B,medical researcher
+"PCB (Physics, Chemistry, Biology)",85.1,Science,Medical Knowledge,Medium,742824,643024,Private,Extrovert,Creative,C,A,B,A,B,B,C,B,A,A,B,B,B,C,B,C,B,B,A,medical researcher
+"PCB (Physics, Chemistry, Biology)",89.2,Science,Medical Knowledge,Medium,1262881,956436,Both,Extrovert,Patient,A,A,A,B,B,B,B,B,A,B,B,A,B,A,B,B,B,A,B,medical researcher
+"PCB (Physics, Chemistry, Biology)",98.9,Science,Medical Knowledge,Medium,507340,699861,Private,Extrovert,Creative,A,A,B,C,B,B,B,B,B,A,B,B,B,A,C,A,B,A,B,medical researcher
+"PCB (Physics, Chemistry, Biology)",83.2,Science,Medical Knowledge,Medium,774349,881138,Private,Extrovert,Creative,B,B,A,A,C,C,B,B,C,A,B,C,C,C,B,A,C,A,C,medical researcher
+"PCB (Physics, Chemistry, Biology)",76.3,Science,Medical Knowledge,Medium,1254755,763423,Government,Ambivert,Collaborative,B,B,B,B,B,B,B,B,A,A,B,B,C,A,B,B,C,C,C,medical researcher
+"PCB (Physics, Chemistry, Biology)",72.1,Science,Medical Knowledge,High,873896,928275,Private,Ambivert,Patient,B,B,B,B,B,B,B,B,B,B,B,B,B,A,A,B,B,B,B,medical researcher
+Arts/Humanities,82.0,Science,Medical Knowledge,Medium,650000,550000,Private,Ambivert,Patient,B,B,B,B,B,B,B,B,B,B,C,C,A,A,B,B,B,B,B,paramedic
+Arts/Humanities,67.1,Science,Medical Knowledge,Medium,749670,382188,Private,Ambivert,Patient,B,B,B,B,C,B,B,C,A,B,C,C,A,A,C,A,C,C,B,paramedic
+Arts/Humanities,85.4,Science,Medical Knowledge,Medium,768229,519709,Private,Extrovert,Patient,B,B,B,A,B,B,B,B,B,B,C,C,C,A,B,A,B,B,C,paramedic
+Arts/Humanities,75.9,Science,Medical Knowledge,Low,300000,668349,Private,Ambivert,Patient,C,A,B,B,C,C,C,B,B,B,C,C,A,A,B,A,B,A,B,paramedic
+Arts/Humanities,95.0,Science,Medical Knowledge,Medium,572845,426908,Private,Ambivert,Analytical,B,C,A,B,B,C,B,B,B,C,C,C,C,A,B,A,B,B,B,paramedic
+Arts/Humanities,87.0,Science,Medical Knowledge,Medium,915730,700469,Private,Ambivert,Creative,B,B,A,B,B,B,B,B,B,B,C,C,C,B,B,C,B,B,B,paramedic
+Arts/Humanities,73.2,Science,Medical Knowledge,Medium,583479,572118,Private,Extrovert,Analytical,A,B,A,B,C,C,B,B,B,B,C,C,C,A,B,B,B,C,B,paramedic
+Arts/Humanities,86.1,Science,Medical Knowledge,Medium,418228,565418,Private,Ambivert,Analytical,C,B,B,B,C,B,B,B,A,B,A,C,C,B,C,B,C,B,B,paramedic
+Arts/Humanities,93.2,Science,Medical Knowledge,Medium,999348,465836,Both,Introvert,Patient,B,A,B,B,A,B,B,B,B,A,C,C,C,C,C,B,C,C,C,paramedic
+Arts/Humanities,82.3,Science,Medical Knowledge,High,342720,623343,Private,Extrovert,Creative,B,B,B,A,B,B,B,B,B,B,C,A,C,B,C,B,B,C,C,paramedic
+"PCM (Physics, Chemistry, Math)",85.0,Science,Medical Knowledge,Medium,800000,700000,Private,Introvert,Patient,B,B,A,B,B,B,B,B,A,B,C,C,A,B,B,A,B,C,B,nutritionist
+"PCM (Physics, Chemistry, Math)",92.9,Science,Medical Knowledge,Medium,486918,899785,Private,Introvert,Patient,B,B,A,B,C,B,B,B,A,B,C,C,C,A,C,B,B,B,C,nutritionist
+"PCM (Physics, Chemistry, Math)",95.6,Science,Medical Knowledge,Medium,1062236,504131,Private,Introvert,Patient,B,B,A,B,B,B,B,B,A,A,C,C,A,A,B,A,C,B,B,nutritionist
+"PCM (Physics, Chemistry, Math)",72.8,Science,Medical Knowledge,Medium,1153945,749505,Both,Introvert,Patient,B,C,A,B,A,B,B,B,B,B,C,C,C,A,B,B,C,C,B,nutritionist
+"PCM (Physics, Chemistry, Math)",79.6,Science,Medical Knowledge,Medium,881307,822326,Private,Introvert,Patient,B,C,C,B,B,B,B,B,A,B,C,C,A,A,B,A,B,C,C,nutritionist
+"PCM (Physics, Chemistry, Math)",73.3,Science,Medical Knowledge,High,853863,752524,Private,Introvert,Patient,B,B,B,B,C,B,B,B,A,C,C,C,C,B,C,A,C,B,B,nutritionist
+"PCM (Physics, Chemistry, Math)",88.3,Science,Medical Knowledge,Medium,726286,743905,Private,Introvert,Analytical,A,B,A,A,C,B,B,B,A,B,C,C,C,B,C,B,B,C,B,nutritionist
+"PCM (Physics, Chemistry, Math)",95.0,Science,Medical Knowledge,Medium,691653,892389,Both,Introvert,Patient,B,C,A,A,B,A,A,B,C,B,C,C,A,A,B,B,B,C,B,nutritionist
+"PCM (Physics, Chemistry, Math)",75.8,Science,Medical Knowledge,High,736400,641523,Private,Extrovert,Patient,B,A,A,A,C,B,B,B,A,B,C,C,A,A,B,B,C,C,C,nutritionist
+"PCM (Physics, Chemistry, Math)",81.0,Science,Medical Knowledge,Medium,526281,534950,Private,Introvert,Patient,B,B,B,B,C,B,B,B,A,B,C,C,A,A,B,A,B,C,C,nutritionist
+"PCB (Physics, Chemistry, Biology)",87.0,Science,Medical Knowledge,High,1100000,900000,Private,Extrovert,Patient,A,A,B,B,B,B,B,B,B,B,B,B,A,A,B,B,B,B,B,veterinary doctor
+"PCB (Physics, Chemistry, Biology)",81.7,Science,Medical Knowledge,High,893164,777790,Private,Introvert,Analytical,A,A,B,C,B,B,A,B,B,B,B,B,B,A,B,B,B,B,B,veterinary doctor
+"PCB (Physics, Chemistry, Biology)",92.8,Science,Medical Knowledge,High,946126,962611,Private,Extrovert,Patient,A,B,A,C,B,B,A,B,B,A,C,A,C,B,B,A,B,C,C,veterinary doctor
+"PCB (Physics, Chemistry, Biology)",89.9,Science,Medical Knowledge,High,1196700,715455,Private,Extrovert,Patient,C,B,B,B,B,B,B,B,A,A,B,B,A,B,B,B,B,B,B,veterinary doctor
+"PCB (Physics, Chemistry, Biology)",90.2,Science,Medical Knowledge,High,981597,766863,Private,Extrovert,Collaborative,B,A,A,B,B,B,B,B,A,A,B,C,A,B,B,B,B,B,B,veterinary doctor
+"PCB (Physics, Chemistry, Biology)",87.2,Science,Medical Knowledge,High,1051846,806849,Private,Extrovert,Patient,A,A,A,B,B,C,B,B,B,A,B,B,B,A,B,A,B,B,B,veterinary doctor
+"PCB (Physics, Chemistry, Biology)",76.9,Science,Medical Knowledge,High,955861,757590,Government,Ambivert,Collaborative,B,A,B,C,C,B,B,B,B,B,B,B,C,B,A,A,B,B,B,veterinary doctor
+"PCB (Physics, Chemistry, Biology)",84.2,Science,Medical Knowledge,High,790060,931284,Private,Extrovert,Patient,C,A,B,B,B,C,B,B,B,A,B,B,B,B,B,B,B,B,B,veterinary doctor
+"PCB (Physics, Chemistry, Biology)",96.2,Science,Medical Knowledge,High,898608,870717,Private,Extrovert,Patient,A,A,C,B,B,B,B,B,B,B,B,B,A,A,B,A,B,B,C,veterinary doctor
+"PCB (Physics, Chemistry, Biology)",91.3,Science,Medical Knowledge,High,1274391,988734,Private,Extrovert,Patient,A,A,A,B,C,B,A,B,A,A,C,A,A,A,B,B,B,B,B,veterinary doctor
+Arts/Humanities,84.0,Science,Medical Knowledge,Medium,700000,600000,Private,Ambivert,Patient,B,B,B,B,B,B,B,B,A,B,B,C,B,B,B,B,B,B,B,occupational therapist
+Arts/Humanities,95.9,Science,Medical Knowledge,Medium,1067171,739353,Government,Ambivert,Analytical,B,B,A,A,B,A,B,B,A,C,C,C,C,C,B,A,C,C,B,occupational therapist
+Arts/Humanities,70.7,Science,Medical Knowledge,Low,966701,459041,Both,Ambivert,Patient,A,B,B,B,A,B,B,B,A,B,C,B,A,B,B,B,B,B,B,occupational therapist
+Arts/Humanities,79.6,Science,Medical Knowledge,Medium,644225,513148,Private,Ambivert,Patient,C,B,B,A,B,B,B,B,B,A,C,C,B,C,C,B,B,B,B,occupational therapist
+Arts/Humanities,79.3,Science,Medical Knowledge,High,565306,609535,Private,Introvert,Patient,B,B,B,B,B,B,B,B,A,B,C,C,A,A,B,B,A,B,B,occupational therapist
+Arts/Humanities,76.0,Science,Medical Knowledge,Medium,834759,685627,Both,Extrovert,Patient,B,A,B,B,B,B,B,B,A,A,B,C,B,A,B,A,B,C,B,occupational therapist
+Arts/Humanities,86.5,Science,Medical Knowledge,Medium,752465,695705,Private,Ambivert,Creative,A,B,B,B,C,B,B,B,A,B,C,B,A,A,B,A,B,B,B,occupational therapist
+Arts/Humanities,90.2,Science,Medical Knowledge,Medium,472284,567044,Both,Ambivert,Patient,A,A,A,A,B,B,B,B,A,B,C,C,A,A,A,B,B,C,B,occupational therapist
+Arts/Humanities,77.6,Science,Medical Knowledge,Medium,628710,642951,Private,Ambivert,Patient,A,B,B,C,B,B,B,B,B,B,B,B,B,A,B,B,B,A,B,occupational therapist
+Arts/Humanities,95.2,Science,Medical Knowledge,Medium,1047960,488869,Private,Introvert,Collaborative,A,A,B,B,B,B,A,B,A,B,C,C,B,B,B,A,B,B,C,occupational therapist
+Arts/Humanities,83.0,Science,Medical Knowledge,Medium,650000,550000,Private,Introvert,Patient,B,B,A,B,C,B,B,B,A,B,C,C,A,A,C,A,B,B,C,speech therapist
+Arts/Humanities,85.9,Science,Medical Knowledge,Low,300000,405068,Both,Introvert,Patient,B,B,B,A,C,B,B,B,A,B,C,C,A,A,B,A,C,C,C,speech therapist
+Arts/Humanities,91.1,Science,Medical Knowledge,Medium,594714,615906,Private,Introvert,Patient,B,B,B,C,C,B,B,B,B,B,A,C,C,C,B,B,C,C,A,speech therapist
+Arts/Humanities,97.5,Science,Medical Knowledge,Medium,309995,452147,Private,Introvert,Patient,B,B,A,B,C,B,B,B,B,B,C,C,A,A,C,B,C,B,C,speech therapist
+Arts/Humanities,83.4,Science,Medical Knowledge,Low,797938,515176,Private,Introvert,Patient,A,B,B,B,C,B,B,B,B,A,C,C,C,C,C,A,B,C,B,speech therapist
+Arts/Humanities,94.0,Science,Medical Knowledge,Medium,519895,740873,Private,Introvert,Patient,B,B,A,C,C,B,B,B,B,B,C,B,C,A,C,B,C,C,B,speech therapist
+Arts/Humanities,80.3,Science,Medical Knowledge,Medium,841900,610060,Government,Introvert,Analytical,A,B,B,B,B,C,B,B,B,B,C,C,C,B,A,B,C,C,A,speech therapist
+Arts/Humanities,93.9,Science,Medical Knowledge,High,493229,376449,Private,Introvert,Patient,B,B,B,B,B,B,B,B,A,B,C,C,A,A,B,A,C,B,C,speech therapist
+Arts/Humanities,71.5,Science,Medical Knowledge,Low,456028,671666,Government,Introvert,Patient,B,B,A,C,C,B,B,B,B,B,C,C,A,A,A,A,C,B,B,speech therapist
+Arts/Humanities,75.9,Science,Medical Knowledge,Low,832775,644648,Both,Ambivert,Patient,B,A,B,B,C,B,B,B,B,C,C,C,A,A,B,C,C,B,C,speech therapist
+Commerce (with Math),88.0,Business,Leadership,High,1200000,1000000,Private,Extrovert,Leadership,C,C,C,C,C,C,B,B,A,A,B,C,C,B,C,C,C,C,C,chartered accountant (ca)
+Commerce (with Math),79.5,Business,Leadership,High,997304,881633,Private,Extrovert,Leadership,C,C,A,C,C,C,B,B,C,A,B,C,A,B,C,A,C,C,C,chartered accountant (ca)
+Commerce (with Math),86.2,Business,Leadership,Medium,973474,827020,Both,Introvert,Collaborative,C,C,C,C,C,C,B,B,A,A,C,B,C,B,B,C,C,C,C,chartered accountant (ca)
+Commerce (with Math),75.7,Business,Leadership,High,1165809,1106047,Government,Ambivert,Leadership,A,C,C,C,C,B,C,B,A,A,B,B,B,A,C,C,C,C,B,chartered accountant (ca)
+Commerce (with Math),100.0,Business,Leadership,Medium,1121257,963804,Private,Extrovert,Leadership,C,C,C,C,C,C,B,B,C,A,C,B,C,B,C,C,C,C,C,chartered accountant (ca)
+Commerce (with Math),88.5,Business,Leadership,High,842542,1108546,Private,Extrovert,Creative,C,A,B,C,C,B,C,B,C,A,C,B,C,B,C,A,C,C,C,chartered accountant (ca)
+Commerce (with Math),100.0,Business,Leadership,High,1235081,1026317,Private,Extrovert,Leadership,C,C,A,C,C,C,C,B,A,A,B,C,A,B,C,C,B,C,C,chartered accountant (ca)
+Commerce (with Math),80.0,Business,Leadership,High,924916,1116175,Private,Ambivert,Leadership,C,C,B,C,C,B,A,C,A,C,C,C,A,B,C,C,C,A,C,chartered accountant (ca)
+Commerce (with Math),86.4,Business,Leadership,Low,955422,1069253,Private,Extrovert,Leadership,C,C,C,A,C,A,B,B,A,A,C,C,A,C,C,A,C,C,C,chartered accountant (ca)
+Commerce (with Math),79.7,Business,Leadership,High,1434507,1133985,Private,Extrovert,Leadership,C,C,A,C,B,C,B,B,C,A,B,C,C,B,A,B,C,C,C,chartered accountant (ca)
+Commerce (with Math),87.0,Business,Leadership,High,1100000,900000,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,A,B,C,C,A,B,C,A,C,C,C,cost accountant
+Commerce (with Math),88.5,Business,Leadership,Low,714855,823619,Private,Introvert,Analytical,C,C,A,C,C,C,B,B,A,B,C,C,A,B,C,A,C,C,C,cost accountant
+Commerce (with Math),92.4,Business,Leadership,High,1486377,703030,Private,Introvert,Leadership,C,C,A,C,C,B,B,C,A,A,C,C,A,A,B,A,C,A,C,cost accountant
+Commerce (with Math),80.0,Business,Leadership,High,1369992,794241,Private,Introvert,Analytical,A,C,C,C,B,C,C,C,C,C,C,C,C,A,C,C,C,C,C,cost accountant
+Commerce (with Math),75.4,Business,Leadership,Medium,1128628,842992,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,C,B,C,B,A,A,C,C,C,C,C,cost accountant
+Commerce (with Math),96.2,Business,Leadership,High,1204604,904996,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,C,B,C,C,C,A,C,C,C,C,A,cost accountant
+Commerce (with Math),93.7,Business,Leadership,High,1089108,979124,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,C,B,A,B,B,B,C,C,C,C,C,cost accountant
+Commerce (with Math),79.3,Business,Leadership,High,1105365,1024370,Private,Introvert,Leadership,A,C,A,C,B,C,C,B,A,B,C,C,C,B,C,A,C,C,C,cost accountant
+Commerce (with Math),100.0,Business,Leadership,High,1091022,1069346,Private,Introvert,Leadership,B,C,A,C,A,C,C,B,C,B,C,C,C,A,C,A,C,C,C,cost accountant
+Commerce (with Math),91.8,Business,Leadership,High,802202,939957,Private,Introvert,Leadership,C,C,A,B,C,A,B,C,C,C,C,B,A,A,C,C,C,C,C,cost accountant
+Arts/Humanities,86.0,Business,Leadership,Medium,900000,800000,Private,Ambivert,Leadership,C,C,C,C,C,C,C,C,C,B,C,C,A,A,C,A,C,C,C,company secretary (cs)
+Arts/Humanities,77.5,Business,Leadership,Medium,728882,943691,Private,Ambivert,Collaborative,C,C,A,C,C,C,C,B,A,B,C,C,A,B,C,A,B,A,C,company secretary (cs)
+Arts/Humanities,71.9,Business,Leadership,Medium,688421,832236,Both,Ambivert,Collaborative,C,C,C,C,B,C,C,C,A,B,C,C,A,A,C,C,C,C,C,company secretary (cs)
+Arts/Humanities,86.5,Business,Leadership,Medium,1241443,972561,Both,Introvert,Leadership,C,C,A,C,C,C,B,B,A,B,C,A,C,B,A,A,A,C,C,company secretary (cs)
+Arts/Humanities,90.9,Business,Leadership,Medium,672475,662953,Private,Extrovert,Leadership,A,C,B,C,C,C,B,C,B,B,C,C,A,B,C,A,C,C,C,company secretary (cs)
+Arts/Humanities,88.7,Business,Leadership,Medium,894571,873623,Private,Ambivert,Creative,C,C,A,C,C,A,C,C,B,B,C,C,C,A,C,C,C,C,C,company secretary (cs)
+Arts/Humanities,95.4,Business,Leadership,High,937917,932972,Private,Ambivert,Leadership,C,C,A,C,C,C,B,C,A,B,C,C,C,B,C,C,C,C,C,company secretary (cs)
+Arts/Humanities,97.1,Business,Leadership,Medium,1137525,908194,Private,Ambivert,Creative,B,C,A,A,C,C,A,C,B,B,C,C,C,C,C,A,C,C,C,company secretary (cs)
+Arts/Humanities,88.7,Business,Leadership,Medium,1056596,850318,Private,Ambivert,Creative,C,C,C,C,C,C,C,B,B,B,C,B,A,A,C,C,C,C,C,company secretary (cs)
+Arts/Humanities,75.0,Business,Leadership,Medium,658654,937331,Both,Extrovert,Leadership,C,C,C,C,C,C,B,C,C,B,C,C,C,B,C,A,C,C,C,company secretary (cs)
+Commerce (with Math),89.0,Business,Leadership,High,1300000,1100000,Private,Extrovert,Leadership,C,C,C,C,C,C,B,C,A,A,C,B,A,A,C,C,C,C,C,investment banker
+Commerce (with Math),78.7,Business,Leadership,Low,1065716,1258039,Private,Extrovert,Creative,C,C,A,C,C,C,B,B,A,A,C,B,A,B,C,C,C,C,C,investment banker
+Commerce (with Math),82.3,Business,Leadership,High,1265735,1181089,Both,Extrovert,Analytical,C,C,A,C,C,C,B,A,A,A,C,C,C,B,C,C,C,C,C,investment banker
+Commerce (with Math),81.2,Business,Leadership,High,1502867,965151,Government,Extrovert,Leadership,A,C,A,C,C,C,C,B,C,A,C,B,A,A,B,A,C,C,C,investment banker
+Commerce (with Math),100.0,Business,Leadership,Medium,1564415,1027299,Private,Extrovert,Leadership,C,C,A,A,C,C,B,B,A,A,C,B,A,A,C,C,C,C,C,investment banker
+Commerce (with Math),93.2,Business,Leadership,Low,1118542,936766,Private,Extrovert,Analytical,C,C,C,C,C,C,C,C,C,A,C,C,C,A,C,C,C,C,C,investment banker
+Commerce (with Math),83.6,Business,Leadership,High,1343756,1076905,Private,Extrovert,Leadership,A,A,A,C,C,B,C,C,A,A,B,C,A,C,C,A,C,C,C,investment banker
+Commerce (with Math),76.9,Business,Leadership,High,1307278,1006324,Private,Extrovert,Leadership,C,C,A,C,A,C,C,B,A,A,A,B,A,B,C,C,C,C,C,investment banker
+Commerce (with Math),91.6,Business,Leadership,High,1036276,988124,Private,Ambivert,Collaborative,C,C,A,C,C,C,A,C,A,A,C,B,C,A,A,A,C,B,C,investment banker
+Commerce (with Math),94.3,Business,Leadership,High,1284493,1012891,Private,Extrovert,Analytical,C,A,C,B,C,C,B,C,A,A,A,C,C,A,C,C,C,A,C,investment banker
+"PCM (Physics, Chemistry, Math)",88.0,Business,Leadership,High,1200000,1000000,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,C,B,C,C,C,A,C,A,C,C,C,financial analyst
+"PCM (Physics, Chemistry, Math)",92.1,Business,Leadership,High,1184191,832482,Government,Introvert,Leadership,C,C,A,C,C,C,C,A,A,B,C,C,C,B,C,A,C,C,C,financial analyst
+"PCM (Physics, Chemistry, Math)",77.0,Business,Leadership,High,1288509,906321,Private,Introvert,Leadership,C,C,C,C,C,C,C,B,A,B,C,C,A,A,C,C,C,C,C,financial analyst
+"PCM (Physics, Chemistry, Math)",82.8,Business,Leadership,High,879194,904778,Government,Introvert,Leadership,B,C,C,C,C,C,A,B,A,B,C,C,A,A,C,A,C,C,C,financial analyst
+"PCM (Physics, Chemistry, Math)",95.1,Business,Leadership,High,1262623,1012416,Government,Introvert,Analytical,B,C,A,C,C,C,C,B,C,B,C,C,A,A,C,A,C,C,C,financial analyst
+"PCM (Physics, Chemistry, Math)",100.0,Business,Leadership,High,1399251,1163779,Private,Introvert,Leadership,C,C,A,C,C,C,B,B,A,B,C,C,A,A,C,C,C,C,C,financial analyst
+"PCM (Physics, Chemistry, Math)",91.5,Business,Leadership,High,1533225,1001768,Private,Extrovert,Creative,C,C,C,C,C,C,C,B,C,B,C,A,A,B,C,B,C,C,C,financial analyst
+"PCM (Physics, Chemistry, Math)",92.7,Business,Leadership,High,1071651,808463,Private,Introvert,Leadership,C,C,A,C,C,C,B,A,A,C,C,C,C,A,C,A,C,C,C,financial analyst
+"PCM (Physics, Chemistry, Math)",89.3,Business,Leadership,High,845124,1178407,Private,Extrovert,Collaborative,C,C,A,C,A,C,C,B,C,B,C,C,A,C,C,A,C,C,C,financial analyst
+"PCM (Physics, Chemistry, Math)",79.6,Business,Leadership,Medium,1198073,912499,Private,Ambivert,Collaborative,C,B,A,C,C,C,C,C,B,B,C,C,C,B,A,A,C,C,B,financial analyst
+"PCM (Physics, Chemistry, Math)",87.0,Business,Leadership,High,1100000,900000,Private,Extrovert,Leadership,C,C,A,C,C,C,C,C,C,A,B,B,A,B,C,A,C,C,C,business analyst
+"PCM (Physics, Chemistry, Math)",93.2,Business,Leadership,High,763691,1073770,Both,Introvert,Leadership,C,C,A,C,C,A,C,C,A,A,C,C,A,A,C,C,C,C,C,business analyst
+"PCM (Physics, Chemistry, Math)",84.8,Business,Leadership,High,1077213,789191,Private,Extrovert,Creative,A,C,C,C,C,C,B,B,A,A,C,C,C,B,C,C,C,C,C,business analyst
+"PCM (Physics, Chemistry, Math)",96.6,Business,Leadership,High,1153862,802951,Private,Extrovert,Leadership,B,A,A,C,C,C,B,B,C,A,C,C,A,B,C,C,C,C,A,business analyst
+"PCM (Physics, Chemistry, Math)",75.2,Business,Leadership,High,885547,700493,Private,Extrovert,Leadership,A,C,C,C,C,C,C,C,C,A,C,C,A,A,C,A,C,C,C,business analyst
+"PCM (Physics, Chemistry, Math)",77.3,Business,Leadership,High,1477920,1074712,Private,Extrovert,Leadership,A,C,C,C,C,C,B,C,A,A,B,C,B,A,C,C,C,C,C,business analyst
+"PCM (Physics, Chemistry, Math)",80.3,Business,Leadership,High,1419827,864897,Private,Extrovert,Creative,C,B,A,C,C,C,C,C,C,A,C,B,C,B,C,A,C,C,C,business analyst
+"PCM (Physics, Chemistry, Math)",77.3,Business,Leadership,High,825018,742713,Private,Extrovert,Creative,C,C,A,B,C,C,C,B,A,A,C,C,A,B,C,A,C,C,C,business analyst
+"PCM (Physics, Chemistry, Math)",99.5,Business,Leadership,High,1257045,902283,Government,Extrovert,Leadership,C,C,C,C,C,C,B,B,A,A,B,C,C,A,C,A,C,C,C,business analyst
+"PCM (Physics, Chemistry, Math)",74.5,Business,Leadership,High,1126791,1092451,Private,Extrovert,Leadership,C,B,C,C,C,C,C,C,A,A,C,C,C,A,C,C,A,B,C,business analyst
+Commerce (with Math),86.0,Business,Leadership,Medium,900000,800000,Private,Ambivert,Leadership,C,C,A,C,C,C,B,B,C,B,C,C,C,A,C,C,C,C,C,economist
+Commerce (with Math),98.9,Business,Leadership,Medium,1143707,601983,Both,Ambivert,Leadership,C,C,A,C,C,C,C,C,C,C,C,C,B,B,C,C,C,C,C,economist
+Commerce (with Math),88.4,Business,Leadership,Medium,1041290,969924,Private,Introvert,Leadership,C,C,A,C,C,C,C,B,C,B,C,C,C,A,A,A,B,C,C,economist
+Commerce (with Math),83.0,Business,Leadership,High,1273281,965527,Private,Ambivert,Leadership,C,C,B,C,C,C,B,C,A,B,A,C,A,B,C,A,C,B,C,economist
+Commerce (with Math),95.6,Business,Leadership,Medium,893710,967531,Private,Ambivert,Leadership,C,B,B,C,C,C,B,B,A,B,C,C,C,B,C,A,C,C,C,economist
+Commerce (with Math),71.9,Business,Leadership,High,875562,836345,Private,Ambivert,Leadership,C,C,C,C,C,C,C,B,B,A,C,C,A,B,C,C,C,C,C,economist
+Commerce (with Math),71.0,Business,Leadership,Medium,635648,848724,Private,Ambivert,Leadership,C,C,A,C,C,C,C,B,B,B,C,C,C,A,C,A,C,C,B,economist
+Commerce (with Math),73.4,Business,Leadership,Medium,1237745,883566,Private,Extrovert,Leadership,C,B,A,B,C,C,B,B,C,B,C,A,A,A,C,C,C,C,A,economist
+Commerce (with Math),95.2,Business,Leadership,Medium,877234,974533,Private,Ambivert,Leadership,C,C,C,C,C,C,C,C,A,B,B,C,C,B,C,A,C,B,C,economist
+Commerce (with Math),86.7,Business,Leadership,Low,725580,660831,Private,Extrovert,Creative,C,C,C,A,C,A,C,B,A,B,A,C,A,B,C,C,C,C,C,economist
+"PCM (Physics, Chemistry, Math)",85.0,Business,Leadership,Medium,800000,700000,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,C,B,C,C,A,B,C,C,C,C,C,market research analyst
+"PCM (Physics, Chemistry, Math)",83.4,Business,Leadership,Medium,1062342,512795,Government,Introvert,Creative,C,C,A,C,C,C,B,B,A,B,A,C,A,A,C,C,C,C,C,market research analyst
+"PCM (Physics, Chemistry, Math)",81.1,Business,Leadership,Medium,1112168,601977,Private,Introvert,Collaborative,A,C,A,B,C,C,B,B,A,B,C,C,A,B,C,A,C,C,C,market research analyst
+"PCM (Physics, Chemistry, Math)",85.9,Business,Leadership,Medium,1086672,613629,Private,Extrovert,Leadership,C,C,A,C,C,C,B,B,A,C,C,C,A,A,C,A,C,C,A,market research analyst
+"PCM (Physics, Chemistry, Math)",86.8,Business,Leadership,Medium,877500,575660,Private,Ambivert,Leadership,C,C,C,C,C,C,B,C,A,B,C,C,C,A,C,A,C,C,C,market research analyst
+"PCM (Physics, Chemistry, Math)",78.6,Business,Leadership,High,783206,725914,Both,Introvert,Leadership,A,A,A,A,C,C,C,C,C,B,C,C,C,B,C,C,C,C,C,market research analyst
+"PCM (Physics, Chemistry, Math)",98.4,Business,Leadership,Medium,1090320,636827,Private,Ambivert,Leadership,C,C,C,C,C,C,B,C,B,B,C,C,C,C,B,A,C,C,C,market research analyst
+"PCM (Physics, Chemistry, Math)",84.1,Business,Leadership,Medium,1080940,699748,Private,Introvert,Analytical,C,C,C,C,C,C,C,B,C,B,C,C,A,A,C,A,C,A,C,market research analyst
+"PCM (Physics, Chemistry, Math)",79.1,Business,Leadership,Medium,812523,857663,Private,Ambivert,Leadership,C,C,A,C,A,C,B,C,A,B,C,B,A,B,C,C,C,C,C,market research analyst
+"PCM (Physics, Chemistry, Math)",95.9,Business,Leadership,Medium,432332,807322,Private,Introvert,Leadership,A,C,A,C,C,C,B,C,A,B,C,C,A,A,C,C,C,A,C,market research analyst
+Commerce (with Math),88.0,Business,Leadership,High,1100000,900000,Private,Extrovert,Leadership,C,C,A,C,C,C,C,C,C,A,C,B,C,B,C,C,C,C,C,risk manager
+Commerce (with Math),90.0,Business,Leadership,High,1149796,716368,Private,Extrovert,Leadership,C,C,C,C,C,C,C,B,C,A,B,B,C,B,C,A,C,C,C,risk manager
+Commerce (with Math),96.6,Business,Leadership,High,1488194,704959,Private,Extrovert,Analytical,C,C,A,A,C,A,C,C,C,A,B,B,C,A,C,C,C,C,C,risk manager
+Commerce (with Math),100.0,Business,Leadership,Medium,1459046,804145,Private,Extrovert,Creative,C,C,C,C,C,C,C,C,A,A,B,B,A,B,C,C,C,C,C,risk manager
+Commerce (with Math),98.6,Business,Leadership,High,1373397,1004749,Private,Extrovert,Analytical,C,C,C,C,A,C,B,C,A,A,B,C,A,B,A,A,C,C,A,risk manager
+Commerce (with Math),74.4,Business,Leadership,High,1348098,912517,Private,Extrovert,Leadership,C,B,C,C,C,C,B,B,A,A,A,B,A,A,C,A,C,C,C,risk manager
+Commerce (with Math),97.3,Business,Leadership,High,1352533,912343,Private,Extrovert,Creative,C,C,C,C,C,C,B,B,C,A,C,A,C,B,C,C,C,C,C,risk manager
+Commerce (with Math),92.1,Business,Leadership,High,1443124,845854,Private,Extrovert,Leadership,B,C,C,A,C,C,B,B,B,C,B,C,A,A,C,A,C,C,C,risk manager
+Commerce (with Math),79.5,Business,Leadership,High,1131839,1084813,Private,Ambivert,Leadership,C,B,C,C,C,A,C,B,C,A,B,A,A,B,C,B,C,A,C,risk manager
+Commerce (with Math),95.3,Business,Leadership,High,856584,771853,Both,Extrovert,Leadership,C,C,B,C,C,C,C,B,C,C,B,A,C,A,C,B,C,C,C,risk manager
+Arts/Humanities,87.0,Business,Leadership,High,1000000,800000,Private,Introvert,Leadership,C,C,A,C,C,C,C,C,C,B,C,C,A,A,C,A,C,C,C,stock broker
+Arts/Humanities,89.4,Business,Leadership,High,1054354,822101,Government,Ambivert,Leadership,A,C,A,C,C,C,B,B,A,B,C,C,C,A,C,A,A,C,C,stock broker
+Arts/Humanities,77.5,Business,Leadership,High,1270215,789482,Private,Introvert,Collaborative,C,C,C,C,C,C,B,B,C,C,A,C,B,A,C,C,C,B,C,stock broker
+Arts/Humanities,88.6,Business,Leadership,High,805053,782376,Private,Extrovert,Leadership,C,C,A,C,C,C,B,B,C,B,C,C,A,B,A,C,C,A,C,stock broker
+Arts/Humanities,88.2,Business,Leadership,High,1292715,934590,Private,Introvert,Leadership,C,C,C,A,C,C,C,B,C,B,C,C,C,C,C,C,C,C,C,stock broker
+Arts/Humanities,75.8,Business,Leadership,High,771435,612902,Private,Ambivert,Analytical,C,B,C,C,A,C,C,A,C,B,C,C,A,A,C,A,C,C,C,stock broker
+Arts/Humanities,72.8,Business,Leadership,High,652903,794047,Private,Introvert,Creative,C,C,B,C,C,C,B,B,C,C,C,C,C,A,C,A,C,C,C,stock broker
+Arts/Humanities,94.8,Business,Leadership,Low,1139740,899226,Both,Ambivert,Leadership,C,C,A,C,C,C,B,C,A,B,C,C,C,A,B,A,C,C,B,stock broker
+Arts/Humanities,95.2,Business,Leadership,High,875473,625732,Private,Ambivert,Analytical,B,C,C,C,C,B,C,B,A,A,C,A,C,B,C,A,C,C,C,stock broker
+Arts/Humanities,91.0,Business,Leadership,High,627535,832389,Private,Extrovert,Collaborative,C,C,A,C,C,C,B,C,A,B,C,C,A,B,C,A,C,C,C,stock broker
+Arts/Humanities,86.0,Business,Leadership,Medium,850000,750000,Private,Ambivert,Leadership,C,C,C,C,C,C,B,C,C,B,C,C,A,B,C,C,C,C,C,insurance advisor
+Arts/Humanities,83.1,Business,Leadership,Medium,1056467,746304,Private,Ambivert,Leadership,B,C,A,C,C,C,C,B,A,B,C,C,C,B,C,A,C,C,C,insurance advisor
+Arts/Humanities,82.3,Business,Leadership,Low,615682,732763,Private,Ambivert,Creative,C,C,C,C,C,C,B,B,A,B,C,C,A,B,C,A,C,C,C,insurance advisor
+Arts/Humanities,79.7,Business,Leadership,Medium,1246239,572641,Private,Extrovert,Leadership,C,C,A,B,C,C,B,C,B,C,C,C,C,A,C,C,C,C,C,insurance advisor
+Arts/Humanities,89.8,Business,Leadership,Medium,1124800,880731,Private,Ambivert,Leadership,C,B,C,C,C,C,C,C,B,B,C,C,A,B,A,A,C,C,C,insurance advisor
+Arts/Humanities,82.8,Business,Leadership,High,470897,911923,Private,Ambivert,Leadership,C,B,A,C,C,C,B,C,C,A,C,C,A,A,C,B,C,C,C,insurance advisor
+Arts/Humanities,94.3,Business,Leadership,High,592132,917222,Private,Ambivert,Leadership,C,A,A,C,C,C,B,B,A,B,A,C,A,A,C,A,C,C,C,insurance advisor
+Arts/Humanities,80.9,Business,Leadership,Medium,760458,830851,Government,Ambivert,Leadership,B,C,C,B,C,C,C,C,A,B,C,C,C,B,C,C,C,C,C,insurance advisor
+Arts/Humanities,87.3,Business,Leadership,Medium,906729,851843,Private,Ambivert,Analytical,C,C,C,C,C,A,C,C,C,A,C,C,A,A,C,B,B,C,C,insurance advisor
+Arts/Humanities,100.0,Business,Leadership,Medium,766909,757855,Private,Ambivert,Collaborative,C,C,C,C,C,C,B,C,C,B,C,C,C,A,C,A,C,C,C,insurance advisor
+"PCM (Physics, Chemistry, Math)",85.0,Business,Leadership,Medium,800000,700000,Private,Extrovert,Leadership,C,C,C,C,C,C,C,B,C,A,B,C,A,A,C,A,C,C,C,auditor
+"PCM (Physics, Chemistry, Math)",95.1,Business,Leadership,Medium,628792,799883,Private,Extrovert,Leadership,C,C,A,A,C,C,C,B,C,A,B,B,C,B,C,C,C,C,C,auditor
+"PCM (Physics, Chemistry, Math)",95.4,Business,Leadership,Medium,403526,542498,Private,Extrovert,Leadership,C,C,A,C,C,B,C,B,A,C,A,B,A,A,C,A,C,C,C,auditor
+"PCM (Physics, Chemistry, Math)",84.5,Business,Leadership,Low,636302,862591,Private,Extrovert,Collaborative,C,C,B,C,C,B,C,A,A,A,B,C,C,B,C,C,C,C,C,auditor
+"PCM (Physics, Chemistry, Math)",99.5,Business,Leadership,Medium,1194349,605028,Private,Extrovert,Analytical,C,C,C,C,C,A,C,C,A,A,C,C,A,B,C,C,C,C,C,auditor
+"PCM (Physics, Chemistry, Math)",91.3,Business,Leadership,Medium,1060383,723552,Both,Extrovert,Analytical,C,C,A,C,C,C,B,C,B,A,C,C,C,B,A,C,C,C,C,auditor
+"PCM (Physics, Chemistry, Math)",95.5,Business,Leadership,Medium,401696,528296,Both,Extrovert,Collaborative,A,C,C,B,C,C,B,B,A,B,A,C,A,B,C,A,C,C,C,auditor
+"PCM (Physics, Chemistry, Math)",82.0,Business,Leadership,Medium,811281,629585,Private,Introvert,Leadership,A,C,C,B,C,C,C,B,A,A,C,B,B,B,C,A,C,C,C,auditor
+"PCM (Physics, Chemistry, Math)",96.7,Business,Leadership,Medium,1157127,659367,Private,Extrovert,Leadership,C,C,C,C,C,C,C,B,C,A,B,B,C,A,C,C,C,C,C,auditor
+"PCM (Physics, Chemistry, Math)",81.6,Business,Leadership,Medium,1039063,604740,Private,Extrovert,Leadership,C,C,A,C,C,C,B,C,C,A,B,C,B,B,C,A,C,C,A,auditor
+Arts/Humanities,88.0,Business,Leadership,High,1100000,900000,Private,Introvert,Leadership,C,C,A,C,C,C,B,C,A,B,C,C,A,B,C,C,C,C,C,tax consultant
+Arts/Humanities,74.8,Business,Leadership,Medium,1037332,760596,Private,Extrovert,Collaborative,C,C,C,C,A,C,B,B,B,B,C,C,A,A,C,C,C,C,C,tax consultant
+Arts/Humanities,94.5,Business,Leadership,Low,718915,905009,Private,Introvert,Creative,B,C,C,C,C,C,B,B,C,B,C,C,C,A,C,A,C,C,C,tax consultant
+Arts/Humanities,85.9,Business,Leadership,High,1149938,1048840,Private,Introvert,Leadership,A,B,A,B,C,A,C,B,C,B,B,C,C,B,C,A,B,C,C,tax consultant
+Arts/Humanities,91.4,Business,Leadership,Medium,707666,930093,Private,Introvert,Collaborative,C,C,A,C,A,C,C,B,C,B,B,C,C,B,A,C,C,C,C,tax consultant
+Arts/Humanities,94.7,Business,Leadership,High,766247,1008741,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,A,A,C,C,C,B,C,C,C,C,C,tax consultant
+Arts/Humanities,91.6,Business,Leadership,Medium,1030734,1073333,Private,Introvert,Leadership,C,C,C,C,C,C,C,A,C,B,A,C,A,A,C,A,C,C,C,tax consultant
+Arts/Humanities,80.6,Business,Leadership,High,1067208,888827,Private,Introvert,Collaborative,B,C,A,C,C,B,C,C,C,B,C,C,A,B,A,A,C,C,C,tax consultant
+Arts/Humanities,77.4,Business,Leadership,High,1302692,937775,Private,Extrovert,Leadership,B,C,A,C,C,A,C,B,C,B,C,C,B,A,C,A,C,C,C,tax consultant
+Arts/Humanities,83.2,Business,Leadership,High,1233428,972726,Private,Extrovert,Leadership,C,C,A,C,C,C,B,B,C,B,C,C,A,A,C,A,C,C,C,tax consultant
+Arts/Humanities,87.0,Business,Leadership,High,1000000,800000,Private,Extrovert,Leadership,C,C,A,C,C,C,C,B,A,A,B,C,A,A,C,C,C,C,C,actuary
+Arts/Humanities,98.3,Business,Leadership,High,1244188,940851,Private,Introvert,Leadership,C,C,A,B,C,C,B,A,C,B,A,C,A,A,C,A,C,B,C,actuary
+Arts/Humanities,72.9,Business,Leadership,High,880211,716877,Private,Extrovert,Leadership,C,B,A,C,C,C,C,B,C,A,B,B,C,B,C,A,C,C,C,actuary
+Arts/Humanities,91.2,Business,Leadership,High,1088415,944708,Private,Extrovert,Collaborative,C,C,A,C,A,C,B,B,A,A,C,B,A,B,C,A,C,C,C,actuary
+Arts/Humanities,98.2,Business,Leadership,High,1043567,792883,Private,Ambivert,Leadership,B,C,C,C,C,C,B,C,C,A,C,B,A,A,C,C,C,B,C,actuary
+Arts/Humanities,79.4,Business,Leadership,Medium,734930,720156,Private,Extrovert,Collaborative,A,C,A,C,C,C,C,B,C,A,B,B,C,A,C,C,C,C,C,actuary
+Arts/Humanities,84.3,Business,Leadership,High,863276,713534,Private,Extrovert,Leadership,C,A,A,A,C,C,C,B,C,A,C,C,A,B,C,C,C,C,B,actuary
+Arts/Humanities,84.4,Business,Leadership,Low,647522,767445,Private,Extrovert,Analytical,A,C,A,C,C,C,B,C,A,A,B,B,C,B,A,C,B,C,C,actuary
+Arts/Humanities,72.1,Business,Leadership,High,681150,690742,Private,Introvert,Leadership,C,A,A,C,A,C,B,B,C,A,B,A,C,A,A,A,C,C,C,actuary
+Arts/Humanities,73.6,Business,Leadership,High,1060503,601645,Private,Extrovert,Leadership,C,A,A,B,C,C,C,B,B,A,C,C,A,A,C,C,A,C,B,actuary
+Arts/Humanities,89.0,Business,Leadership,High,1200000,1000000,Private,Ambivert,Leadership,C,C,A,C,C,C,B,C,C,B,C,C,A,A,C,C,C,C,C,management consultant
+Arts/Humanities,92.1,Business,Leadership,High,857495,880749,Private,Extrovert,Analytical,B,C,C,C,C,C,B,A,C,B,C,C,C,B,C,A,C,C,C,management consultant
+Arts/Humanities,77.9,Business,Leadership,High,1480271,1134410,Private,Extrovert,Leadership,A,C,C,C,C,C,B,A,B,B,C,C,A,B,C,A,C,B,B,management consultant
+Arts/Humanities,76.9,Business,Leadership,Medium,1496953,998810,Private,Ambivert,Leadership,C,C,A,A,C,C,B,C,A,B,B,C,C,A,A,C,C,C,C,management consultant
+Arts/Humanities,91.5,Business,Leadership,High,1595131,855246,Private,Ambivert,Leadership,C,C,A,C,C,C,B,B,C,B,B,C,C,A,C,C,C,C,C,management consultant
+Arts/Humanities,80.2,Business,Leadership,High,1173949,953590,Private,Extrovert,Leadership,C,A,A,C,C,C,C,C,C,B,C,C,C,A,C,A,C,C,C,management consultant
+Arts/Humanities,87.2,Business,Leadership,High,1219624,851032,Private,Ambivert,Leadership,C,C,C,C,C,B,C,C,A,B,A,C,C,A,B,C,C,C,C,management consultant
+Arts/Humanities,78.1,Business,Leadership,Medium,1240114,865786,Both,Extrovert,Leadership,C,A,C,C,C,C,B,C,A,B,C,C,A,A,C,A,C,C,C,management consultant
+Arts/Humanities,87.5,Business,Leadership,Medium,1299190,1072731,Private,Ambivert,Collaborative,B,C,C,C,C,C,C,A,C,C,C,C,A,A,C,A,C,C,C,management consultant
+Arts/Humanities,78.1,Business,Leadership,High,949684,875188,Private,Ambivert,Leadership,C,C,C,C,C,C,B,A,A,B,C,C,C,A,C,A,C,C,C,management consultant
+Commerce (w/o Math),86.0,Business,Leadership,Medium,900000,800000,Private,Introvert,Leadership,C,C,C,C,C,C,B,B,C,B,C,C,A,A,C,C,C,C,C,human resource (hr) manager
+Commerce (w/o Math),98.5,Business,Leadership,Medium,785956,940913,Private,Introvert,Leadership,C,A,C,C,A,C,C,C,A,B,C,C,A,B,C,A,A,C,C,human resource (hr) manager
+Commerce (w/o Math),100.0,Business,Leadership,Low,796188,672220,Private,Introvert,Creative,C,C,A,C,C,B,B,C,A,B,C,C,C,C,C,B,C,A,C,human resource (hr) manager
+Commerce (w/o Math),86.4,Business,Leadership,Medium,1195155,860320,Private,Introvert,Leadership,C,C,A,B,C,A,C,B,A,B,C,C,C,B,C,C,C,A,C,human resource (hr) manager
+Commerce (w/o Math),86.9,Business,Leadership,Medium,1132316,630993,Private,Ambivert,Leadership,A,B,C,C,C,C,C,B,A,B,C,C,A,C,C,C,C,C,C,human resource (hr) manager
+Commerce (w/o Math),71.6,Business,Leadership,Medium,907189,965290,Private,Introvert,Leadership,A,C,C,C,B,C,A,B,C,A,C,C,A,B,C,A,C,C,C,human resource (hr) manager
+Commerce (w/o Math),95.0,Business,Leadership,Medium,686432,950984,Private,Introvert,Analytical,C,A,A,C,C,C,C,B,A,B,C,C,C,B,B,A,C,C,C,human resource (hr) manager
+Commerce (w/o Math),83.1,Business,Leadership,Medium,823096,623597,Private,Introvert,Leadership,C,C,C,C,C,A,A,C,A,B,C,C,C,B,C,C,C,C,A,human resource (hr) manager
+Commerce (w/o Math),90.6,Business,Leadership,Medium,1038472,881869,Government,Introvert,Analytical,C,C,C,A,C,C,A,C,C,B,C,C,A,A,C,A,C,C,C,human resource (hr) manager
+Commerce (w/o Math),100.0,Business,Leadership,Medium,1137279,735208,Private,Introvert,Leadership,C,A,C,C,C,C,C,C,A,A,C,C,C,A,C,A,C,C,C,human resource (hr) manager
+Commerce (w/o Math),87.0,Business,Leadership,Medium,950000,850000,Private,Extrovert,Leadership,C,C,A,C,C,C,C,C,C,A,C,B,A,B,C,C,C,C,C,marketing manager
+Commerce (w/o Math),100.0,Business,Leadership,Medium,817987,700583,Both,Extrovert,Analytical,A,C,C,A,C,B,B,C,A,A,B,B,C,B,C,A,C,C,C,marketing manager
+Commerce (w/o Math),87.2,Business,Leadership,Medium,1140794,716875,Private,Ambivert,Leadership,C,C,A,B,C,C,B,A,A,B,B,B,A,B,C,C,C,C,C,marketing manager
+Commerce (w/o Math),83.8,Business,Leadership,Low,1013185,693594,Government,Extrovert,Leadership,C,C,C,A,C,C,B,C,C,B,C,C,A,B,C,A,C,C,C,marketing manager
+Commerce (w/o Math),97.9,Business,Leadership,Low,1097510,737901,Private,Extrovert,Leadership,C,C,A,C,C,C,C,C,A,A,B,C,A,B,C,C,C,C,C,marketing manager
+Commerce (w/o Math),86.0,Business,Leadership,Medium,671452,971600,Private,Extrovert,Leadership,C,A,C,C,B,C,C,B,C,A,B,B,B,C,C,C,C,C,C,marketing manager
+Commerce (w/o Math),91.9,Business,Leadership,Medium,1017212,1045879,Private,Extrovert,Leadership,A,C,A,C,C,C,C,C,C,A,C,B,C,B,C,C,C,C,C,marketing manager
+Commerce (w/o Math),77.8,Business,Leadership,Medium,953485,783074,Private,Extrovert,Leadership,B,C,A,C,C,C,C,B,A,A,C,B,A,B,C,A,C,C,C,marketing manager
+Commerce (w/o Math),88.8,Business,Leadership,Medium,1012423,809151,Private,Extrovert,Leadership,C,A,A,C,B,A,B,B,C,A,A,B,C,B,C,B,C,B,C,marketing manager
+Commerce (w/o Math),73.9,Business,Leadership,Low,1098884,1012378,Private,Extrovert,Leadership,C,C,C,C,A,C,A,C,C,A,C,C,C,B,C,A,C,B,C,marketing manager
+Commerce (w/o Math),85.0,Business,Communication,Medium,800000,700000,Private,Ambivert,Leadership,C,C,C,C,C,C,C,C,C,B,C,C,A,A,C,A,C,C,C,sales executive
+Commerce (w/o Math),98.0,Business,Communication,Medium,635267,660964,Government,Ambivert,Collaborative,C,C,A,C,C,C,C,B,C,B,C,C,B,B,C,A,C,C,C,sales executive
+Commerce (w/o Math),88.8,Business,Communication,Medium,1132646,711573,Both,Ambivert,Leadership,C,C,A,C,C,C,B,C,A,B,C,C,A,B,C,A,C,C,A,sales executive
+Commerce (w/o Math),82.6,Business,Communication,Medium,437191,840168,Private,Introvert,Leadership,B,C,B,C,C,C,C,B,C,C,C,C,C,A,C,C,C,C,C,sales executive
+Commerce (w/o Math),81.1,Business,Communication,Medium,773808,667233,Private,Ambivert,Analytical,C,C,C,C,C,C,B,B,A,B,C,C,A,A,C,C,C,C,C,sales executive
+Commerce (w/o Math),99.3,Business,Communication,Low,518734,803866,Private,Extrovert,Leadership,B,C,A,B,C,A,B,C,C,B,C,A,C,A,C,A,C,C,C,sales executive
+Commerce (w/o Math),76.5,Business,Communication,High,624778,549694,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,A,B,C,C,C,A,C,C,C,C,C,sales executive
+Commerce (w/o Math),88.8,Business,Communication,Medium,1147203,660254,Private,Ambivert,Leadership,C,C,A,C,C,C,C,C,A,B,C,C,C,A,C,A,C,C,C,sales executive
+Commerce (w/o Math),99.0,Business,Communication,Medium,489608,579514,Private,Ambivert,Leadership,C,C,C,C,C,C,C,C,C,A,C,C,A,B,C,B,C,C,C,sales executive
+Commerce (w/o Math),96.3,Business,Communication,Medium,1062549,740399,Private,Ambivert,Creative,C,B,C,A,C,A,C,C,A,B,C,C,A,A,C,C,C,C,A,sales executive
+"PCM (Physics, Chemistry, Math)",86.0,Business,Communication,Medium,850000,750000,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,C,B,C,C,C,A,C,A,C,C,C,digital marketing specialist
+"PCM (Physics, Chemistry, Math)",88.0,Business,Communication,Medium,721641,925756,Private,Introvert,Leadership,C,C,A,C,C,C,B,C,C,B,C,C,C,B,C,A,C,C,C,digital marketing specialist
+"PCM (Physics, Chemistry, Math)",76.0,Business,Communication,Medium,1084606,875368,Private,Introvert,Analytical,C,C,C,C,C,C,C,C,A,B,C,C,A,A,C,C,C,C,C,digital marketing specialist
+"PCM (Physics, Chemistry, Math)",74.4,Business,Communication,Medium,663658,887475,Private,Introvert,Analytical,C,C,A,C,C,B,C,B,A,B,C,B,A,B,C,C,C,C,C,digital marketing specialist
+"PCM (Physics, Chemistry, Math)",75.9,Business,Communication,Medium,1249183,573102,Private,Ambivert,Leadership,A,C,A,C,C,C,B,B,A,B,C,C,A,C,C,A,B,C,B,digital marketing specialist
+"PCM (Physics, Chemistry, Math)",82.3,Business,Communication,Medium,629421,828928,Private,Introvert,Analytical,C,B,C,C,C,C,C,C,A,A,C,C,B,A,C,A,A,C,C,digital marketing specialist
+"PCM (Physics, Chemistry, Math)",91.4,Business,Communication,Medium,503407,836486,Private,Introvert,Leadership,C,C,A,C,B,C,C,B,C,B,C,C,C,A,A,A,C,C,C,digital marketing specialist
+"PCM (Physics, Chemistry, Math)",81.5,Business,Communication,Low,854873,708965,Private,Introvert,Analytical,C,A,C,C,C,C,C,C,A,B,A,C,B,B,C,A,C,C,C,digital marketing specialist
+"PCM (Physics, Chemistry, Math)",82.8,Business,Communication,Medium,681710,769933,Private,Introvert,Leadership,A,B,A,C,C,C,A,C,C,B,C,B,C,B,C,A,A,C,C,digital marketing specialist
+"PCM (Physics, Chemistry, Math)",81.0,Business,Communication,Low,532846,706652,Private,Extrovert,Creative,C,B,A,C,C,C,B,B,C,C,C,C,A,B,C,C,C,C,C,digital marketing specialist
+Commerce (w/o Math),88.0,Business,Leadership,High,1100000,900000,Private,Extrovert,Leadership,C,C,C,C,C,C,B,C,C,A,B,B,A,A,C,A,C,C,C,supply chain manager
+Commerce (w/o Math),99.0,Business,Leadership,High,833698,789740,Private,Ambivert,Leadership,C,C,A,C,C,C,B,C,C,A,B,B,A,A,C,C,A,C,A,supply chain manager
+Commerce (w/o Math),79.8,Business,Leadership,High,1420469,903552,Private,Extrovert,Leadership,C,A,C,A,C,B,C,C,C,A,B,B,A,A,C,C,A,C,C,supply chain manager
+Commerce (w/o Math),76.7,Business,Leadership,High,1173826,943874,Private,Ambivert,Leadership,C,A,A,A,A,C,B,C,B,A,B,B,A,C,C,B,A,C,C,supply chain manager
+Commerce (w/o Math),90.0,Business,Leadership,High,1178194,828311,Private,Extrovert,Leadership,C,C,C,C,C,C,C,B,C,A,C,C,C,A,C,C,C,C,C,supply chain manager
+Commerce (w/o Math),88.1,Business,Leadership,High,784204,1082066,Private,Introvert,Leadership,A,C,A,A,A,C,C,C,C,A,B,B,A,A,C,A,B,C,A,supply chain manager
+Commerce (w/o Math),88.1,Business,Leadership,Medium,726991,746947,Private,Extrovert,Leadership,C,C,A,A,A,C,C,C,C,A,B,B,A,A,C,A,A,C,C,supply chain manager
+Commerce (w/o Math),88.2,Business,Leadership,High,766625,890380,Both,Extrovert,Collaborative,C,A,C,C,A,C,C,C,A,A,B,B,A,B,C,A,A,A,A,supply chain manager
+Commerce (w/o Math),88.9,Business,Leadership,Medium,1291080,1009404,Private,Introvert,Leadership,C,C,A,C,A,C,A,C,C,A,C,B,A,C,B,C,A,C,A,supply chain manager
+Commerce (w/o Math),84.3,Business,Leadership,Medium,1484771,960173,Private,Extrovert,Collaborative,C,A,C,C,A,C,B,C,C,A,B,C,A,A,C,C,A,A,C,supply chain manager
+Arts/Humanities,87.0,Business,Leadership,High,1000000,800000,Private,Introvert,Leadership,C,C,C,C,C,C,B,B,A,B,C,C,C,A,C,C,C,C,C,entrepreneur / startup founder
+Arts/Humanities,73.6,Business,Leadership,High,1161948,617068,Private,Introvert,Leadership,C,C,C,C,C,C,B,A,C,C,C,C,A,B,C,C,C,B,C,entrepreneur / startup founder
+Arts/Humanities,96.8,Business,Leadership,High,1036330,990464,Private,Extrovert,Leadership,C,C,C,B,C,A,B,B,A,B,C,C,A,A,C,A,C,C,C,entrepreneur / startup founder
+Arts/Humanities,72.7,Business,Leadership,High,728436,690098,Private,Extrovert,Creative,C,C,C,C,C,C,C,A,A,B,B,C,C,B,C,C,C,C,C,entrepreneur / startup founder
+Arts/Humanities,98.8,Business,Leadership,Medium,742311,916929,Private,Introvert,Leadership,C,C,A,C,C,C,C,C,C,B,C,C,C,A,C,C,C,C,C,entrepreneur / startup founder
+Arts/Humanities,83.2,Business,Leadership,High,993171,631911,Private,Introvert,Leadership,C,C,A,C,C,A,B,B,A,B,C,C,A,B,C,A,C,C,C,entrepreneur / startup founder
+Arts/Humanities,93.5,Business,Leadership,High,739900,905431,Private,Introvert,Leadership,C,C,A,A,C,C,C,B,A,B,C,A,A,B,C,A,C,C,C,entrepreneur / startup founder
+Arts/Humanities,91.4,Business,Leadership,Medium,1295970,812726,Private,Introvert,Leadership,C,C,A,C,C,C,B,B,C,B,C,B,A,B,C,A,A,C,C,entrepreneur / startup founder
+Arts/Humanities,98.0,Business,Leadership,Low,641047,811968,Private,Introvert,Analytical,C,C,C,A,C,C,C,B,A,B,C,C,A,A,C,A,C,C,C,entrepreneur / startup founder
+Arts/Humanities,72.2,Business,Leadership,High,1120193,952684,Private,Ambivert,Creative,C,C,B,C,C,C,B,C,A,A,C,C,C,A,C,C,C,A,C,entrepreneur / startup founder
+Commerce (w/o Math),89.0,Business,Leadership,High,1200000,1000000,Private,Ambivert,Leadership,C,C,C,C,C,C,C,C,C,B,C,C,A,A,C,A,C,C,C,business development manager
+Commerce (w/o Math),92.4,Business,Leadership,High,1120463,847791,Private,Ambivert,Leadership,C,C,C,C,C,C,B,C,A,B,B,C,A,B,C,A,C,B,C,business development manager
+Commerce (w/o Math),99.2,Business,Leadership,High,1358061,1007310,Government,Ambivert,Leadership,C,C,C,A,C,C,B,B,B,B,C,C,C,B,C,A,C,C,C,business development manager
+Commerce (w/o Math),86.9,Business,Leadership,Medium,846689,858875,Private,Ambivert,Leadership,C,C,A,C,C,B,B,C,C,B,C,C,C,A,B,C,C,C,A,business development manager
+Commerce (w/o Math),98.2,Business,Leadership,High,1276945,984693,Private,Ambivert,Leadership,C,A,C,C,C,C,B,C,C,B,C,C,A,B,C,A,C,C,C,business development manager
+Commerce (w/o Math),74.1,Business,Leadership,High,845912,1091961,Private,Ambivert,Leadership,B,C,C,C,C,C,C,A,A,B,C,C,A,B,C,A,C,C,C,business development manager
+Commerce (w/o Math),83.2,Business,Leadership,High,1350217,1135891,Private,Ambivert,Collaborative,C,B,C,B,C,C,B,C,A,A,C,B,C,B,C,C,A,C,C,business development manager
+Commerce (w/o Math),82.8,Business,Leadership,High,1277160,1100392,Private,Ambivert,Analytical,C,C,A,C,C,B,B,B,C,B,C,C,C,B,A,A,C,C,C,business development manager
+Commerce (w/o Math),92.6,Business,Leadership,High,1304506,1159705,Private,Ambivert,Leadership,C,C,C,C,B,C,C,C,C,B,C,C,C,A,C,C,C,C,C,business development manager
+Commerce (w/o Math),77.9,Business,Leadership,High,1092592,1100852,Private,Ambivert,Analytical,C,C,C,C,C,C,C,B,A,B,C,C,A,A,C,A,C,A,C,business development manager
+Commerce (w/o Math),86.0,Business,Leadership,Medium,900000,800000,Private,Extrovert,Leadership,C,C,C,C,C,C,C,B,A,A,B,C,A,A,C,C,C,C,C,project manager
+Commerce (w/o Math),88.7,Business,Leadership,Medium,1042451,735461,Private,Introvert,Analytical,C,C,C,C,C,A,A,B,C,B,B,C,C,A,C,C,C,C,C,project manager
+Commerce (w/o Math),75.4,Business,Leadership,Medium,1000691,674488,Private,Extrovert,Leadership,C,C,A,C,C,C,C,B,A,A,C,B,A,A,C,C,C,C,C,project manager
+Commerce (w/o Math),82.4,Business,Leadership,Medium,1275914,835641,Private,Extrovert,Leadership,B,C,A,C,C,C,C,C,A,C,C,B,A,A,C,A,A,C,C,project manager
+Commerce (w/o Math),86.2,Business,Leadership,Medium,1046711,696520,Private,Extrovert,Leadership,C,C,A,C,C,C,C,B,A,A,B,C,C,B,C,A,C,C,C,project manager
+Commerce (w/o Math),92.8,Business,Leadership,Low,1027698,720030,Private,Extrovert,Leadership,B,B,C,C,C,C,C,B,C,A,B,C,A,B,C,C,C,C,C,project manager
+Commerce (w/o Math),75.9,Business,Leadership,Medium,1145377,710273,Private,Ambivert,Leadership,C,C,A,C,B,A,B,C,C,A,C,C,A,B,C,C,C,C,C,project manager
+Commerce (w/o Math),93.6,Business,Leadership,Medium,1013281,912107,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,A,B,C,C,A,B,C,A,C,C,C,project manager
+Commerce (w/o Math),75.7,Business,Leadership,Medium,770609,951071,Government,Extrovert,Leadership,C,C,A,C,C,C,A,C,C,A,C,C,C,B,C,C,C,C,C,project manager
+Commerce (w/o Math),88.9,Business,Leadership,Medium,959535,951818,Government,Extrovert,Leadership,C,C,A,A,C,A,C,B,A,A,B,B,C,B,A,C,C,C,C,project manager
+Commerce (w/o Math),87.0,Business,Leadership,Medium,950000,850000,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,A,B,C,C,A,A,C,A,C,C,C,e-commerce manager
+Commerce (w/o Math),94.8,Business,Leadership,Medium,840432,847031,Private,Introvert,Collaborative,C,C,C,B,C,A,B,C,C,C,C,A,A,B,C,A,C,C,C,e-commerce manager
+Commerce (w/o Math),100.0,Business,Leadership,High,912786,998398,Private,Introvert,Leadership,C,C,C,C,C,C,C,C,A,B,C,C,C,B,C,C,C,B,C,e-commerce manager
+Commerce (w/o Math),85.6,Business,Leadership,Medium,845691,935755,Private,Introvert,Leadership,C,B,C,C,C,C,B,B,C,B,C,C,A,A,C,A,C,C,C,e-commerce manager
+Commerce (w/o Math),85.8,Business,Leadership,High,1107968,894016,Private,Introvert,Leadership,C,C,A,C,C,C,B,B,A,C,C,C,C,A,A,A,C,C,C,e-commerce manager
+Commerce (w/o Math),95.1,Business,Leadership,Low,1042033,711217,Private,Introvert,Leadership,C,C,A,C,C,C,C,B,A,B,C,C,C,B,C,C,C,A,C,e-commerce manager
+Commerce (w/o Math),73.9,Business,Leadership,Medium,634609,683216,Private,Introvert,Leadership,C,A,C,C,C,C,B,B,C,B,C,C,A,C,C,A,C,C,C,e-commerce manager
+Commerce (w/o Math),96.5,Business,Leadership,Medium,570676,907716,Private,Introvert,Leadership,C,C,A,C,C,C,C,C,A,B,A,C,A,A,B,A,C,C,C,e-commerce manager
+Commerce (w/o Math),92.8,Business,Leadership,Medium,1335944,868002,Government,Introvert,Collaborative,B,C,C,A,C,C,B,B,A,B,C,C,A,B,B,A,C,C,C,e-commerce manager
+Commerce (w/o Math),75.8,Business,Leadership,Medium,1068146,902658,Private,Ambivert,Leadership,C,C,C,C,C,C,B,B,A,B,C,C,C,A,C,A,C,C,C,e-commerce manager
+Arts/Humanities,85.0,Business,Communication,Medium,800000,700000,Private,Ambivert,Leadership,C,C,C,C,C,C,B,C,A,B,C,C,A,B,C,C,C,C,C,real estate agent
+Arts/Humanities,87.5,Business,Communication,Medium,502890,653332,Private,Introvert,Creative,C,C,C,C,C,B,B,C,C,B,C,C,C,B,B,A,C,C,C,real estate agent
+Arts/Humanities,86.2,Business,Communication,Medium,573329,554390,Private,Ambivert,Leadership,C,C,C,C,A,C,B,B,C,B,C,C,A,A,C,C,C,C,C,real estate agent
+Arts/Humanities,79.8,Business,Communication,Medium,1128555,892700,Private,Ambivert,Collaborative,C,C,C,C,C,C,C,B,B,B,C,C,A,B,C,C,A,C,C,real estate agent
+Arts/Humanities,90.8,Business,Communication,Medium,504327,547724,Both,Ambivert,Leadership,A,C,A,C,B,C,C,C,C,B,C,C,C,C,C,A,C,C,B,real estate agent
+Arts/Humanities,92.7,Business,Communication,Medium,1067748,577123,Private,Ambivert,Creative,C,C,A,C,C,C,B,B,C,C,C,C,A,B,B,A,C,C,C,real estate agent
+Arts/Humanities,75.1,Business,Communication,High,1014870,611062,Private,Ambivert,Leadership,C,C,C,C,C,C,C,B,A,B,C,C,A,A,C,A,C,C,C,real estate agent
+Arts/Humanities,78.6,Business,Communication,Medium,547408,770267,Private,Ambivert,Collaborative,C,C,A,C,C,A,C,C,C,B,C,C,C,A,C,C,C,C,C,real estate agent
+Arts/Humanities,78.7,Business,Communication,Medium,644334,684243,Private,Extrovert,Collaborative,C,C,A,A,C,C,B,A,C,A,C,C,C,A,C,C,C,C,C,real estate agent
+Arts/Humanities,73.6,Business,Communication,Medium,1183914,785491,Private,Introvert,Collaborative,A,C,C,A,C,C,C,C,C,B,C,C,A,B,C,C,C,C,C,real estate agent
+Arts/Humanities,84.0,Business,Communication,Medium,750000,650000,Private,Extrovert,Leadership,C,C,A,C,C,C,C,C,C,A,C,B,A,A,C,A,C,C,C,logistics coordinator
+Arts/Humanities,71.5,Business,Communication,High,539325,513643,Private,Extrovert,Leadership,C,C,C,C,C,C,B,B,C,A,A,C,A,B,C,C,C,B,C,logistics coordinator
+Arts/Humanities,90.2,Business,Communication,Medium,537674,555241,Private,Extrovert,Leadership,C,C,C,A,C,C,B,B,C,A,C,C,C,A,C,A,C,B,A,logistics coordinator
+Arts/Humanities,86.3,Business,Communication,Medium,558265,705304,Private,Extrovert,Collaborative,C,C,A,C,B,C,B,B,C,C,B,B,C,A,C,C,C,C,C,logistics coordinator
+Arts/Humanities,74.6,Business,Communication,Medium,1094516,807269,Private,Extrovert,Creative,A,C,C,C,C,C,B,B,C,A,B,C,A,A,C,C,C,C,B,logistics coordinator
+Arts/Humanities,69.6,Business,Communication,Medium,628030,558783,Private,Extrovert,Leadership,C,C,C,C,C,C,B,B,C,A,B,B,C,B,C,C,C,C,C,logistics coordinator
+Arts/Humanities,88.9,Business,Communication,Medium,1079487,663999,Private,Extrovert,Leadership,C,C,C,C,C,C,B,B,C,A,B,B,C,A,C,A,C,C,C,logistics coordinator
+Arts/Humanities,83.0,Business,Communication,Medium,874719,587004,Both,Extrovert,Collaborative,C,C,B,C,C,C,A,B,C,B,C,A,C,B,C,C,C,C,C,logistics coordinator
+Arts/Humanities,95.4,Business,Communication,Medium,437835,747831,Private,Extrovert,Leadership,C,C,A,A,C,C,C,C,A,A,C,C,C,A,C,A,C,C,C,logistics coordinator
+Arts/Humanities,72.3,Business,Communication,Medium,1073643,569604,Both,Introvert,Collaborative,C,C,C,C,C,B,B,A,A,B,B,B,C,A,C,C,C,A,C,logistics coordinator
+"PCM (Physics, Chemistry, Math)",86.0,Business,Communication,Medium,850000,750000,Private,Introvert,Leadership,A,A,A,C,A,C,C,C,C,B,C,B,A,A,C,C,A,C,C,fitness trainer
+"PCM (Physics, Chemistry, Math)",77.3,Business,Communication,Medium,507538,927248,Private,Ambivert,Collaborative,C,B,C,C,A,C,B,C,C,B,B,C,A,B,A,A,A,C,A,fitness trainer
+"PCM (Physics, Chemistry, Math)",75.7,Business,Communication,Medium,734067,800373,Private,Introvert,Leadership,A,C,A,C,C,A,C,B,C,B,A,C,C,B,C,C,C,C,C,fitness trainer
+"PCM (Physics, Chemistry, Math)",91.6,Business,Communication,Medium,1154130,772398,Both,Introvert,Leadership,C,C,C,C,C,C,B,B,B,B,C,C,B,B,C,A,C,C,C,fitness trainer
+"PCM (Physics, Chemistry, Math)",75.2,Business,Communication,Medium,932691,744651,Private,Ambivert,Collaborative,C,C,C,C,C,B,C,B,A,B,C,C,A,B,C,A,C,C,C,fitness trainer
+"PCM (Physics, Chemistry, Math)",79.4,Business,Communication,Medium,754245,945135,Private,Introvert,Analytical,C,C,A,C,C,C,C,A,A,B,C,C,A,A,C,C,C,C,C,fitness trainer
+"PCM (Physics, Chemistry, Math)",75.4,Business,Communication,Medium,948615,558955,Private,Introvert,Leadership,C,A,A,A,C,B,B,C,C,B,C,C,A,A,C,C,A,C,C,fitness trainer
+"PCM (Physics, Chemistry, Math)",94.8,Business,Communication,High,1238395,880860,Private,Introvert,Analytical,A,B,A,C,C,A,B,C,C,B,B,C,A,C,C,C,A,C,C,fitness trainer
+"PCM (Physics, Chemistry, Math)",89.0,Business,Communication,Low,1132810,706337,Both,Introvert,Leadership,A,A,A,C,A,A,C,C,C,C,B,C,A,A,C,C,A,C,C,fitness trainer
+"PCM (Physics, Chemistry, Math)",85.2,Business,Communication,Medium,1042989,874397,Private,Introvert,Leadership,C,C,C,A,C,A,A,C,C,B,C,C,C,B,C,A,C,C,C,fitness trainer
+Arts/Humanities,85.0,Business,Communication,Medium,800000,700000,Private,Ambivert,Leadership,C,C,A,C,C,C,C,B,C,B,C,C,A,B,C,C,C,C,C,yoga instructor
+Arts/Humanities,85.2,Business,Communication,High,507952,626035,Private,Introvert,Leadership,B,B,C,C,A,A,C,C,C,B,C,C,B,B,C,A,C,C,C,yoga instructor
+Arts/Humanities,71.0,Business,Communication,Medium,782890,670931,Private,Ambivert,Leadership,C,C,C,C,C,C,C,C,C,B,C,C,C,A,C,C,C,C,A,yoga instructor
+Arts/Humanities,93.8,Business,Communication,Medium,789999,843665,Private,Extrovert,Leadership,C,C,C,C,C,C,C,C,C,B,C,C,C,B,C,C,C,C,C,yoga instructor
+Arts/Humanities,71.0,Business,Communication,Medium,1063746,775501,Private,Ambivert,Leadership,A,C,C,C,C,C,B,C,A,B,C,C,C,B,C,C,C,C,C,yoga instructor
+Arts/Humanities,86.4,Business,Communication,Medium,1156479,652912,Private,Ambivert,Leadership,C,C,C,C,C,C,B,B,C,B,C,B,C,A,C,C,C,C,C,yoga instructor
+Arts/Humanities,90.0,Business,Communication,Medium,1087179,681437,Private,Ambivert,Leadership,C,C,C,B,C,C,C,C,C,C,C,C,C,A,A,C,C,C,C,yoga instructor
+Arts/Humanities,77.2,Business,Communication,High,423936,550994,Government,Ambivert,Leadership,C,C,A,A,C,C,C,C,A,B,C,B,C,B,C,A,A,C,C,yoga instructor
+Arts/Humanities,85.0,Business,Communication,Low,857720,541859,Private,Ambivert,Collaborative,C,C,A,C,B,C,B,B,C,C,C,C,A,A,C,A,C,C,C,yoga instructor
+Arts/Humanities,99.8,Business,Communication,Medium,601592,852488,Government,Ambivert,Leadership,B,C,B,A,C,C,C,B,A,B,C,C,A,B,B,A,A,C,C,yoga instructor
+"PCM (Physics, Chemistry, Math)",88.0,Engineering,Technical Skills,High,1100000,900000,Private,Extrovert,Analytical,A,A,A,A,C,A,B,B,A,A,C,B,A,A,A,A,A,C,C,aviation pilot
+"PCM (Physics, Chemistry, Math)",99.8,Engineering,Technical Skills,High,1394358,787764,Private,Ambivert,Analytical,A,A,A,A,C,C,A,B,A,A,C,B,C,B,A,A,A,A,A,aviation pilot
+"PCM (Physics, Chemistry, Math)",87.1,Engineering,Technical Skills,Medium,1105815,714415,Private,Extrovert,Collaborative,A,A,A,A,C,B,A,B,A,A,C,C,C,A,C,A,C,C,C,aviation pilot
+"PCM (Physics, Chemistry, Math)",73.6,Engineering,Technical Skills,High,928976,820559,Private,Extrovert,Analytical,B,A,A,A,A,A,A,A,A,C,B,B,C,A,A,A,A,C,A,aviation pilot
+"PCM (Physics, Chemistry, Math)",100.0,Engineering,Technical Skills,High,1285732,840044,Private,Extrovert,Collaborative,A,A,A,A,C,A,A,A,A,B,B,B,B,B,A,B,C,C,C,aviation pilot
+"PCM (Physics, Chemistry, Math)",77.8,Engineering,Technical Skills,High,807240,1058775,Private,Extrovert,Analytical,A,A,A,A,A,A,C,A,A,A,C,C,A,A,C,A,A,A,A,aviation pilot
+"PCM (Physics, Chemistry, Math)",73.7,Engineering,Technical Skills,High,1341075,1020557,Private,Extrovert,Analytical,C,A,A,A,C,A,B,C,A,A,C,B,C,A,C,A,A,A,B,aviation pilot
+"PCM (Physics, Chemistry, Math)",87.7,Engineering,Technical Skills,High,1272571,1058923,Private,Extrovert,Analytical,B,A,A,C,C,A,A,B,A,C,B,C,A,B,C,A,A,B,C,aviation pilot
+"PCM (Physics, Chemistry, Math)",95.4,Engineering,Technical Skills,High,1087191,847325,Private,Introvert,Analytical,A,A,B,A,A,A,A,B,A,A,B,B,A,A,A,C,A,A,A,aviation pilot
+"PCM (Physics, Chemistry, Math)",97.1,Engineering,Technical Skills,High,1258016,1044300,Private,Extrovert,Analytical,A,A,A,B,A,A,A,A,A,A,B,B,C,A,A,A,A,A,A,aviation pilot
+Commerce (with Math),87.0,Business,Communication,High,1000000,800000,Private,Introvert,Leadership,C,A,A,C,A,C,B,C,C,B,B,C,A,A,C,A,C,C,A,cabin crew / air hostess
+Commerce (with Math),82.6,Business,Communication,Low,1165978,606764,Private,Introvert,Leadership,C,C,C,C,C,A,C,C,A,B,C,C,C,A,C,C,C,C,C,cabin crew / air hostess
+Commerce (with Math),78.8,Business,Communication,High,1135830,697053,Private,Introvert,Leadership,C,A,C,A,C,C,B,C,C,B,C,C,A,C,C,C,C,C,C,cabin crew / air hostess
+Commerce (with Math),75.6,Business,Communication,High,1009827,606712,Private,Introvert,Analytical,C,C,C,A,C,C,B,B,A,B,C,C,A,A,C,B,C,C,C,cabin crew / air hostess
+Commerce (with Math),89.8,Business,Communication,High,1129413,761720,Government,Introvert,Leadership,C,C,A,B,C,C,C,C,A,B,C,C,C,B,C,C,C,C,B,cabin crew / air hostess
+Commerce (with Math),94.1,Business,Communication,High,1123928,749257,Private,Ambivert,Leadership,C,C,C,C,C,C,B,C,C,B,C,C,C,B,C,C,C,C,C,cabin crew / air hostess
+Commerce (with Math),86.9,Business,Communication,High,651103,884162,Private,Introvert,Leadership,C,A,A,C,C,C,B,C,A,B,C,C,C,B,C,C,C,C,C,cabin crew / air hostess
+Commerce (with Math),81.2,Business,Communication,High,1261541,919534,Private,Introvert,Collaborative,C,C,C,C,C,C,C,C,C,B,C,C,A,B,C,C,C,C,C,cabin crew / air hostess
+Commerce (with Math),91.6,Business,Communication,High,1313545,991340,Private,Introvert,Leadership,C,C,C,C,A,C,B,C,A,B,A,A,A,A,C,A,C,B,A,cabin crew / air hostess
+Commerce (with Math),100.0,Business,Communication,High,1183012,893505,Private,Extrovert,Leadership,C,C,C,A,B,C,B,C,C,B,A,B,C,A,C,C,A,C,C,cabin crew / air hostess
+Arts/Humanities,86.0,Arts,Creativity,Medium,900000,800000,Private,Ambivert,Creative,B,B,D,D,B,D,D,D,D,B,A,C,C,A,D,D,B,B,A,journalist
+Arts/Humanities,93.5,Arts,Creativity,Medium,1272460,810909,Private,Ambivert,Creative,B,B,D,B,D,B,D,C,D,B,C,B,A,A,B,C,B,C,D,journalist
+Arts/Humanities,81.4,Arts,Creativity,Medium,847770,699689,Private,Introvert,Creative,D,D,D,D,D,D,D,D,D,B,A,C,A,B,B,C,B,D,A,journalist
+Arts/Humanities,85.9,Arts,Creativity,Medium,706548,868816,Private,Ambivert,Creative,B,B,C,D,B,D,A,C,D,B,C,B,C,A,D,B,B,B,A,journalist
+Arts/Humanities,84.8,Arts,Creativity,Medium,1085071,943704,Private,Extrovert,Collaborative,D,D,D,B,D,D,C,D,C,B,C,C,C,B,A,D,D,C,D,journalist
+Arts/Humanities,88.9,Arts,Creativity,Medium,695036,686990,Private,Ambivert,Creative,A,A,B,D,D,D,A,B,A,B,C,C,A,B,D,A,D,C,D,journalist
+Arts/Humanities,75.7,Arts,Creativity,High,874861,857131,Government,Ambivert,Creative,D,D,C,B,A,B,D,B,C,B,C,A,A,A,B,C,B,B,A,journalist
+Arts/Humanities,85.1,Arts,Creativity,Medium,620948,722733,Private,Ambivert,Creative,D,C,A,D,D,C,B,D,D,B,C,C,A,A,D,D,D,D,D,journalist
+Arts/Humanities,98.9,Arts,Creativity,Medium,830317,940480,Private,Extrovert,Creative,D,B,D,D,D,B,C,D,D,A,A,C,A,B,D,C,D,D,B,journalist
+Arts/Humanities,80.5,Arts,Creativity,Medium,551245,747756,Government,Ambivert,Creative,D,D,D,A,B,B,A,B,A,B,C,C,C,A,D,D,B,D,D,journalist
+"PCM (Physics, Chemistry, Math)",87.0,Arts,Creativity,Medium,950000,850000,Private,Extrovert,Creative,D,D,A,D,D,D,D,B,D,A,C,C,C,A,C,A,D,C,D,editor
+"PCM (Physics, Chemistry, Math)",94.9,Arts,Creativity,Low,1181821,1030988,Both,Extrovert,Creative,D,D,A,D,C,C,B,A,A,A,B,C,A,B,C,D,C,D,C,editor
+"PCM (Physics, Chemistry, Math)",77.1,Arts,Creativity,Medium,667351,803373,Private,Extrovert,Collaborative,D,D,D,D,D,D,B,B,D,A,B,B,C,B,A,C,D,D,C,editor
+"PCM (Physics, Chemistry, Math)",98.2,Arts,Creativity,Medium,1089380,687611,Government,Extrovert,Collaborative,D,D,D,A,D,D,B,D,A,A,A,B,B,B,B,A,A,D,D,editor
+"PCM (Physics, Chemistry, Math)",97.4,Arts,Creativity,Medium,827260,900713,Private,Extrovert,Creative,C,D,D,D,C,B,B,B,B,C,C,C,A,A,D,A,C,D,B,editor
+"PCM (Physics, Chemistry, Math)",72.1,Arts,Creativity,Medium,921739,890948,Both,Introvert,Analytical,D,D,A,D,D,D,D,B,D,A,A,C,C,C,C,D,D,D,C,editor
+"PCM (Physics, Chemistry, Math)",81.1,Arts,Creativity,Medium,556290,712041,Both,Extrovert,Collaborative,C,D,B,C,C,D,B,D,C,A,B,B,B,A,C,A,D,C,B,editor
+"PCM (Physics, Chemistry, Math)",94.3,Arts,Creativity,Low,695603,742317,Government,Introvert,Collaborative,D,C,A,D,C,D,D,B,D,A,B,C,C,A,D,D,C,C,D,editor
+"PCM (Physics, Chemistry, Math)",99.1,Arts,Creativity,Medium,1147883,918760,Private,Extrovert,Creative,D,D,D,D,D,D,B,B,D,A,C,C,A,B,C,A,C,B,D,editor
+"PCM (Physics, Chemistry, Math)",83.8,Arts,Creativity,Medium,1265990,916151,Private,Extrovert,Creative,D,D,A,D,D,D,D,B,A,A,B,B,A,B,C,D,C,A,B,editor
+"PCM (Physics, Chemistry, Math)",85.0,Arts,Creativity,Medium,800000,700000,Private,Introvert,Creative,D,D,C,D,D,B,D,B,D,B,A,C,A,B,B,D,D,D,A,content writer
+"PCM (Physics, Chemistry, Math)",93.9,Arts,Creativity,Medium,708192,888034,Private,Introvert,Analytical,B,D,A,B,D,D,C,B,D,B,C,A,C,C,D,C,B,B,A,content writer
+"PCM (Physics, Chemistry, Math)",72.0,Arts,Creativity,Medium,572502,526151,Private,Introvert,Creative,D,D,C,C,D,D,C,B,D,B,C,B,A,A,B,C,B,B,A,content writer
+"PCM (Physics, Chemistry, Math)",99.1,Arts,Creativity,Medium,902249,782227,Private,Introvert,Creative,D,D,D,C,D,D,C,D,D,C,C,C,C,A,D,D,D,B,D,content writer
+"PCM (Physics, Chemistry, Math)",97.1,Arts,Creativity,Medium,1076612,813982,Private,Introvert,Creative,D,D,C,D,B,D,C,B,C,B,C,B,A,B,D,A,B,B,B,content writer
+"PCM (Physics, Chemistry, Math)",73.1,Arts,Creativity,Medium,452335,895894,Private,Introvert,Analytical,D,B,D,B,C,B,C,D,C,B,C,C,C,A,D,C,B,B,C,content writer
+"PCM (Physics, Chemistry, Math)",98.3,Arts,Creativity,Medium,1146655,613099,Private,Introvert,Creative,D,B,D,B,B,C,D,B,A,C,C,B,B,B,D,D,D,B,A,content writer
+"PCM (Physics, Chemistry, Math)",82.3,Arts,Creativity,Medium,613518,585794,Private,Extrovert,Analytical,D,D,C,B,D,B,D,D,C,B,A,B,A,B,B,C,A,D,A,content writer
+"PCM (Physics, Chemistry, Math)",95.1,Arts,Creativity,Medium,416630,528296,Private,Ambivert,Creative,B,B,D,B,D,D,D,B,C,B,A,B,C,A,B,C,B,D,C,content writer
+"PCM (Physics, Chemistry, Math)",85.4,Arts,Creativity,Medium,554575,858690,Both,Introvert,Creative,A,C,A,D,C,D,D,B,A,B,C,C,A,A,C,A,A,C,A,content writer
+"PCM (Physics, Chemistry, Math)",86.0,Arts,Creativity,Medium,850000,750000,Private,Ambivert,Creative,D,B,C,B,D,D,D,D,D,B,C,C,C,A,B,D,D,D,D,copywriter
+"PCM (Physics, Chemistry, Math)",89.6,Arts,Creativity,Medium,1196816,621301,Private,Ambivert,Creative,D,D,A,D,C,D,B,D,A,B,C,C,C,B,C,C,C,D,C,copywriter
+"PCM (Physics, Chemistry, Math)",78.6,Arts,Creativity,Medium,524337,609244,Private,Ambivert,Creative,D,B,A,B,D,D,B,B,D,B,C,C,C,B,B,A,D,D,C,copywriter
+"PCM (Physics, Chemistry, Math)",92.1,Arts,Creativity,High,1063741,579450,Private,Introvert,Creative,D,D,D,B,B,B,D,B,D,B,A,B,C,B,D,C,D,D,A,copywriter
+"PCM (Physics, Chemistry, Math)",80.6,Arts,Creativity,Medium,1118295,669765,Private,Extrovert,Collaborative,D,D,C,D,C,B,B,B,A,B,C,C,C,A,C,A,C,C,B,copywriter
+"PCM (Physics, Chemistry, Math)",92.8,Arts,Creativity,Medium,751740,830419,Private,Ambivert,Analytical,D,B,C,A,C,D,B,B,A,B,C,C,A,A,C,A,C,D,C,copywriter
+"PCM (Physics, Chemistry, Math)",77.7,Arts,Creativity,Medium,578020,564187,Private,Ambivert,Creative,B,B,C,A,B,B,D,D,A,B,A,B,C,A,D,D,B,D,D,copywriter
+"PCM (Physics, Chemistry, Math)",94.6,Arts,Creativity,High,885042,878294,Private,Ambivert,Creative,D,A,B,D,C,D,C,D,D,B,C,C,A,A,C,A,C,C,D,copywriter
+"PCM (Physics, Chemistry, Math)",75.4,Arts,Creativity,Medium,887960,762676,Both,Ambivert,Creative,B,D,A,B,C,D,B,D,D,B,C,C,C,A,C,A,C,D,C,copywriter
+"PCM (Physics, Chemistry, Math)",97.6,Arts,Creativity,Medium,856905,933754,Private,Ambivert,Creative,D,B,D,C,B,A,D,B,D,B,A,B,C,B,D,C,B,B,D,copywriter
+Arts/Humanities,88.0,Arts,Creativity,High,1100000,900000,Private,Introvert,Creative,D,D,D,D,B,D,C,B,D,B,A,C,A,B,B,C,D,D,A,graphic designer
+Arts/Humanities,83.4,Arts,Creativity,High,1303720,999211,Private,Introvert,Creative,C,D,D,C,A,D,C,B,D,C,A,B,C,A,D,C,B,D,A,graphic designer
+Arts/Humanities,73.6,Arts,Creativity,Low,901252,1041571,Private,Ambivert,Creative,B,B,C,B,D,A,B,D,D,B,A,C,C,A,D,D,D,D,D,graphic designer
+Arts/Humanities,99.7,Arts,Creativity,High,1146886,955835,Private,Introvert,Creative,B,D,C,D,A,C,C,B,C,B,A,B,A,A,D,D,B,B,A,graphic designer
+Arts/Humanities,92.2,Arts,Creativity,High,1065616,940049,Private,Ambivert,Analytical,B,D,C,B,C,D,D,D,C,B,A,C,A,A,D,A,D,D,B,graphic designer
+Arts/Humanities,89.4,Arts,Creativity,High,975274,965400,Private,Introvert,Creative,D,C,C,B,D,D,D,B,C,B,A,C,B,A,C,C,B,B,A,graphic designer
+Arts/Humanities,97.3,Arts,Creativity,Medium,751791,745085,Private,Introvert,Collaborative,D,B,A,D,D,D,D,D,D,B,C,C,C,B,B,D,A,C,C,graphic designer
+Arts/Humanities,98.4,Arts,Creativity,High,765393,877479,Private,Introvert,Creative,B,B,C,B,D,C,D,B,D,B,A,C,C,B,D,B,D,C,A,graphic designer
+Arts/Humanities,75.5,Arts,Creativity,Low,1257589,788924,Private,Introvert,Collaborative,D,D,B,D,D,D,D,B,A,C,C,B,A,A,B,D,D,B,D,graphic designer
+Arts/Humanities,83.8,Arts,Creativity,High,1251844,781792,Private,Introvert,Analytical,D,D,D,B,B,B,D,B,D,B,C,B,A,B,D,D,B,B,A,graphic designer
+Arts/Humanities,87.0,Arts,Creativity,High,1000000,800000,Private,Extrovert,Creative,D,D,D,B,B,D,C,B,C,B,B,B,A,A,B,D,D,D,A,animator
+Arts/Humanities,93.0,Arts,Creativity,High,653083,832557,Private,Extrovert,Creative,B,D,D,B,B,D,A,A,C,A,A,B,A,A,B,D,D,B,A,animator
+Arts/Humanities,86.2,Arts,Creativity,High,1131128,894833,Private,Extrovert,Creative,D,D,D,D,D,D,B,B,A,A,B,B,A,B,D,A,D,A,A,animator
+Arts/Humanities,78.6,Arts,Creativity,Low,1285722,988171,Private,Extrovert,Creative,B,D,B,D,C,D,B,C,A,C,B,B,C,A,D,A,D,D,D,animator
+Arts/Humanities,82.8,Arts,Creativity,High,645888,989247,Private,Ambivert,Creative,B,D,A,D,D,D,D,D,A,A,B,C,C,A,C,D,A,B,C,animator
+Arts/Humanities,94.3,Arts,Creativity,High,1347250,961253,Private,Extrovert,Collaborative,D,C,D,D,C,C,D,A,A,A,B,C,C,A,C,A,C,D,D,animator
+Arts/Humanities,94.9,Arts,Creativity,High,1090001,636246,Private,Extrovert,Analytical,B,B,C,B,B,B,C,D,C,A,A,B,A,B,C,C,D,D,D,animator
+Arts/Humanities,100.0,Arts,Creativity,High,1294571,817069,Private,Extrovert,Creative,A,D,C,D,B,D,B,B,C,C,A,A,A,A,D,A,D,C,A,animator
+Arts/Humanities,81.0,Arts,Creativity,High,1174756,813507,Private,Extrovert,Collaborative,D,D,A,D,B,C,D,C,D,A,B,C,A,A,D,A,D,D,C,animator
+Arts/Humanities,80.9,Arts,Creativity,High,1128633,611670,Both,Introvert,Creative,D,D,A,D,D,D,B,D,B,A,B,B,C,B,C,A,D,C,C,animator
+Arts/Humanities,89.0,Arts,Creativity,High,1200000,1000000,Private,Ambivert,Creative,D,D,C,B,D,D,C,B,D,B,C,C,C,A,B,C,B,B,A,fashion designer
+Arts/Humanities,100.0,Arts,Creativity,High,1107377,1142814,Private,Ambivert,Creative,B,D,C,A,D,D,C,D,C,B,A,C,C,B,B,D,D,C,B,fashion designer
+Arts/Humanities,100.0,Arts,Creativity,High,863579,1143267,Both,Ambivert,Collaborative,D,B,C,A,A,B,D,B,C,B,B,C,C,B,B,C,D,C,A,fashion designer
+Arts/Humanities,100.0,Arts,Creativity,High,1560191,1112385,Private,Ambivert,Creative,B,D,D,C,D,B,A,B,D,B,A,B,C,A,B,D,D,D,B,fashion designer
+Arts/Humanities,78.8,Arts,Creativity,High,1447271,991868,Private,Ambivert,Creative,B,B,C,D,B,B,B,B,D,B,A,C,C,B,B,D,A,B,A,fashion designer
+Arts/Humanities,75.9,Arts,Creativity,High,1563885,932055,Private,Introvert,Creative,D,D,D,D,C,D,B,C,D,C,C,C,C,C,B,C,C,C,D,fashion designer
+Arts/Humanities,97.7,Arts,Creativity,High,946503,1033986,Both,Ambivert,Analytical,D,D,B,B,D,D,D,B,C,B,B,C,C,B,B,C,D,B,A,fashion designer
+Arts/Humanities,99.9,Arts,Creativity,Medium,1227226,983231,Private,Ambivert,Collaborative,B,B,C,B,B,C,A,D,D,B,A,B,B,A,C,C,B,D,D,fashion designer
+Arts/Humanities,78.9,Arts,Creativity,High,1362152,1109843,Private,Introvert,Creative,D,D,C,B,D,B,C,A,C,B,A,B,A,B,C,B,D,B,D,fashion designer
+Arts/Humanities,96.0,Arts,Creativity,High,1359558,882504,Private,Ambivert,Collaborative,D,D,D,D,B,A,C,C,C,A,C,C,C,B,D,C,D,B,D,fashion designer
+Arts/Humanities,86.0,Arts,Creativity,Medium,900000,800000,Private,Introvert,Creative,D,B,C,B,D,D,D,D,D,B,C,B,A,B,D,C,B,D,D,interior designer
+Arts/Humanities,94.4,Arts,Creativity,Medium,575034,777181,Private,Ambivert,Creative,D,D,B,D,C,B,C,D,A,B,C,B,C,C,C,C,B,D,D,interior designer
+Arts/Humanities,76.7,Arts,Creativity,Medium,1021889,909833,Private,Introvert,Collaborative,B,D,C,B,B,D,D,D,D,B,A,C,C,B,B,C,D,D,B,interior designer
+Arts/Humanities,75.9,Arts,Creativity,Medium,1093552,802776,Both,Introvert,Analytical,D,D,B,D,B,B,C,B,D,B,C,C,C,A,D,D,D,D,A,interior designer
+Arts/Humanities,83.1,Arts,Creativity,Medium,589973,893108,Private,Extrovert,Analytical,B,D,C,C,B,D,C,D,C,B,C,B,C,A,B,A,D,D,D,interior designer
+Arts/Humanities,93.6,Arts,Creativity,Medium,831710,653074,Private,Introvert,Creative,B,C,D,D,B,D,D,D,C,B,C,B,A,C,D,D,D,B,B,interior designer
+Arts/Humanities,87.4,Arts,Creativity,Medium,809795,770090,Both,Introvert,Creative,D,D,D,C,D,D,D,B,A,B,C,C,A,A,D,A,C,C,D,interior designer
+Arts/Humanities,73.6,Arts,Creativity,Medium,804724,838714,Both,Extrovert,Creative,B,D,C,D,B,D,C,B,D,B,C,B,A,B,D,D,D,B,A,interior designer
+Arts/Humanities,81.6,Arts,Creativity,Medium,763080,826610,Government,Extrovert,Creative,D,D,D,D,C,D,C,B,D,A,C,C,C,A,D,A,B,C,C,interior designer
+Arts/Humanities,86.9,Arts,Creativity,Medium,519859,665965,Government,Introvert,Creative,D,A,D,B,D,B,C,D,C,A,A,B,C,A,D,D,D,D,A,interior designer
+Arts/Humanities,87.0,Arts,Creativity,Medium,950000,850000,Private,Extrovert,Creative,D,B,C,B,D,B,C,D,D,B,B,B,C,B,D,D,D,D,A,photographer
+Arts/Humanities,99.7,Arts,Creativity,Medium,593659,679715,Private,Introvert,Creative,B,B,C,D,D,B,D,D,D,A,A,B,A,A,D,C,D,B,A,photographer
+Arts/Humanities,94.9,Arts,Creativity,Medium,1169047,1008736,Private,Extrovert,Creative,B,D,D,D,C,A,B,B,A,A,C,C,A,B,D,B,C,C,A,photographer
+Arts/Humanities,85.3,Arts,Creativity,Medium,736900,758270,Government,Ambivert,Creative,B,D,B,D,D,C,C,D,C,A,A,B,C,B,B,C,B,B,B,photographer
+Arts/Humanities,98.4,Arts,Creativity,Medium,586770,684864,Private,Ambivert,Creative,B,D,C,D,D,D,C,D,C,B,A,B,C,B,D,D,B,D,A,photographer
+Arts/Humanities,79.1,Arts,Creativity,Medium,1192222,853442,Private,Extrovert,Collaborative,D,B,A,B,B,B,A,D,D,B,B,A,A,B,B,C,A,B,D,photographer
+Arts/Humanities,97.2,Arts,Creativity,Medium,855817,748341,Both,Extrovert,Collaborative,D,D,C,B,B,A,C,D,B,A,B,B,A,B,B,D,B,B,A,photographer
+Arts/Humanities,82.4,Arts,Creativity,Medium,625988,1000112,Private,Ambivert,Creative,D,B,C,D,D,D,D,D,C,B,A,B,C,A,B,D,D,D,D,photographer
+Arts/Humanities,87.0,Arts,Creativity,Medium,881016,781252,Private,Extrovert,Creative,B,A,C,D,A,B,B,D,D,B,A,B,A,B,B,D,D,D,D,photographer
+Arts/Humanities,93.9,Arts,Creativity,Medium,771427,704981,Private,Extrovert,Analytical,A,D,D,D,C,B,D,B,A,B,C,C,A,A,C,B,D,D,C,photographer
+Arts/Humanities,85.0,Arts,Creativity,Medium,800000,700000,Private,Ambivert,Creative,D,D,A,D,C,D,B,B,A,B,C,C,C,A,C,A,C,C,C,film director
+Arts/Humanities,93.0,Arts,Creativity,Medium,804255,817938,Private,Ambivert,Analytical,D,D,A,D,B,D,B,B,A,B,C,B,C,A,D,A,D,D,C,film director
+Arts/Humanities,83.8,Arts,Creativity,Medium,799159,865685,Private,Extrovert,Creative,D,D,D,A,D,D,D,B,D,B,C,C,C,B,A,D,D,B,D,film director
+Arts/Humanities,84.6,Arts,Creativity,Medium,878454,872472,Private,Ambivert,Creative,D,C,A,D,D,D,B,D,A,B,A,C,A,A,C,D,D,C,C,film director
+Arts/Humanities,95.3,Arts,Creativity,High,935187,614649,Private,Ambivert,Collaborative,D,D,A,D,C,B,B,B,A,B,C,C,C,A,D,D,C,C,C,film director
+Arts/Humanities,95.6,Arts,Creativity,Medium,926366,569575,Private,Ambivert,Creative,D,D,A,A,C,A,B,B,D,A,C,C,C,B,B,A,D,C,C,film director
+Arts/Humanities,71.7,Arts,Creativity,Medium,749796,828725,Private,Ambivert,Analytical,D,B,D,D,D,D,B,A,A,B,C,C,C,A,C,A,D,C,B,film director
+Arts/Humanities,76.9,Arts,Creativity,Medium,847596,581239,Private,Ambivert,Creative,D,A,A,D,C,A,D,D,B,A,C,C,A,B,C,A,B,D,C,film director
+Arts/Humanities,81.1,Arts,Creativity,Medium,745053,520902,Private,Extrovert,Creative,B,D,D,A,D,D,B,D,D,C,C,B,A,A,C,A,C,C,D,film director
+Arts/Humanities,81.9,Arts,Creativity,Medium,818340,703194,Both,Ambivert,Creative,D,D,D,C,B,A,B,D,D,B,C,C,B,B,C,C,C,C,D,film director
+Arts/Humanities,88.0,Arts,Creativity,High,1100000,900000,Private,Introvert,Creative,D,D,A,D,C,D,B,B,D,B,C,C,C,A,C,D,C,D,D,actor
+Arts/Humanities,90.3,Arts,Creativity,High,1444424,822042,Private,Introvert,Creative,D,C,D,D,C,D,C,C,A,B,B,C,C,A,C,A,B,C,C,actor
+Arts/Humanities,94.6,Arts,Creativity,High,992566,1099669,Government,Introvert,Collaborative,C,D,A,D,D,D,D,D,A,B,C,C,C,A,D,A,D,D,C,actor
+Arts/Humanities,75.0,Arts,Creativity,High,1254851,980259,Private,Introvert,Creative,B,D,A,A,C,D,B,A,A,B,C,C,A,B,D,C,C,D,C,actor
+Arts/Humanities,100.0,Arts,Creativity,High,983580,984819,Private,Ambivert,Creative,D,D,D,A,C,D,D,B,D,C,C,C,C,B,B,D,C,C,C,actor
+Arts/Humanities,81.2,Arts,Creativity,High,1359243,1066945,Private,Ambivert,Collaborative,D,D,A,C,B,D,B,B,A,B,C,C,C,B,C,A,D,C,C,actor
+Arts/Humanities,83.7,Arts,Creativity,High,978750,724908,Private,Introvert,Collaborative,D,D,D,D,D,D,D,B,D,B,A,C,C,A,A,D,D,C,C,actor
+Arts/Humanities,90.6,Arts,Creativity,Medium,934706,842124,Private,Introvert,Analytical,D,D,D,A,C,D,B,B,D,B,C,C,A,A,C,D,C,D,C,actor
+Arts/Humanities,74.0,Arts,Creativity,Low,1083998,795006,Private,Introvert,Analytical,B,B,A,D,D,D,B,B,B,B,C,B,A,A,D,A,D,C,C,actor
+Arts/Humanities,99.0,Arts,Creativity,High,749799,1028280,Private,Introvert,Analytical,D,D,B,D,C,D,B,B,D,C,C,C,C,A,A,A,C,C,C,actor
+Arts/Humanities,87.0,Arts,Creativity,High,1000000,800000,Private,Extrovert,Creative,D,D,D,D,D,D,D,D,D,A,C,C,C,B,D,D,C,D,D,musician
+Arts/Humanities,92.2,Arts,Creativity,High,858383,875964,Private,Extrovert,Creative,A,D,A,B,D,A,D,B,B,B,B,B,B,B,C,A,D,C,C,musician
+Arts/Humanities,86.4,Arts,Creativity,High,1092169,735794,Private,Extrovert,Creative,D,B,A,B,D,D,B,D,A,A,C,B,A,A,D,A,C,C,D,musician
+Arts/Humanities,83.6,Arts,Creativity,High,1179834,878950,Private,Extrovert,Creative,D,C,A,D,C,D,D,D,A,A,B,B,C,B,B,D,D,C,D,musician
+Arts/Humanities,77.7,Arts,Creativity,High,742193,792776,Private,Extrovert,Analytical,C,D,D,D,C,D,B,D,D,A,B,C,C,A,D,A,D,B,C,musician
+Arts/Humanities,76.0,Arts,Creativity,High,615101,991163,Private,Extrovert,Creative,D,A,A,D,C,D,B,C,D,A,B,C,A,B,B,A,C,C,C,musician
+Arts/Humanities,98.3,Arts,Creativity,High,1307848,875027,Private,Introvert,Creative,D,B,A,A,C,D,D,B,A,A,B,C,C,B,D,A,A,C,D,musician
+Arts/Humanities,88.7,Arts,Creativity,High,1003777,754459,Private,Extrovert,Creative,D,D,A,A,C,D,B,D,A,A,C,C,C,A,C,A,B,A,D,musician
+Arts/Humanities,100.0,Arts,Creativity,High,1011427,912548,Private,Extrovert,Creative,D,D,A,C,C,D,B,B,A,A,C,C,A,B,D,A,D,C,D,musician
+Arts/Humanities,99.0,Arts,Creativity,Low,1281146,730554,Private,Extrovert,Creative,D,B,A,D,C,D,B,D,A,A,C,A,A,A,C,D,C,D,C,musician
+Arts/Humanities,86.0,Arts,Creativity,Medium,900000,800000,Private,Ambivert,Creative,D,D,D,D,C,D,B,D,D,B,C,C,A,B,D,D,D,C,C,dancer
+Arts/Humanities,77.9,Arts,Creativity,Medium,834205,983979,Government,Ambivert,Creative,C,D,D,D,C,B,B,D,A,B,C,C,A,A,D,D,D,C,C,dancer
+Arts/Humanities,72.6,Arts,Creativity,Medium,1036025,893830,Private,Ambivert,Creative,D,C,D,C,B,A,B,D,A,C,C,C,C,C,D,A,C,C,C,dancer
+Arts/Humanities,74.5,Arts,Creativity,High,640734,905928,Private,Introvert,Creative,D,D,A,D,D,D,B,D,B,C,C,C,A,A,C,D,C,D,D,dancer
+Arts/Humanities,91.3,Arts,Creativity,Medium,554341,601547,Both,Ambivert,Creative,D,C,A,D,C,D,D,D,A,A,C,C,C,A,D,D,D,D,C,dancer
+Arts/Humanities,77.1,Arts,Creativity,Medium,847149,942987,Private,Ambivert,Collaborative,D,D,D,B,C,D,B,B,A,A,C,C,A,A,C,D,C,C,C,dancer
+Arts/Humanities,72.3,Arts,Creativity,Medium,1069337,732901,Private,Ambivert,Creative,C,C,D,D,D,D,B,B,D,B,C,A,A,B,C,A,D,C,C,dancer
+Arts/Humanities,81.6,Arts,Creativity,High,867891,991986,Private,Ambivert,Creative,D,D,C,D,B,D,B,D,D,A,B,C,C,A,C,C,C,C,A,dancer
+Arts/Humanities,87.2,Arts,Creativity,Medium,503195,729409,Private,Ambivert,Creative,D,A,A,D,C,B,D,A,A,C,C,C,C,B,D,A,C,C,C,dancer
+Arts/Humanities,79.7,Arts,Creativity,Medium,1024840,834860,Private,Ambivert,Creative,B,D,A,D,C,C,D,B,A,B,C,C,A,B,B,A,C,C,C,dancer
+"PCM (Physics, Chemistry, Math)",88.0,Arts,Creativity,High,1100000,900000,Private,Introvert,Creative,B,B,D,D,B,D,D,B,C,B,A,B,C,A,D,C,D,B,A,scriptwriter
+"PCM (Physics, Chemistry, Math)",77.1,Arts,Creativity,High,1314856,826022,Private,Ambivert,Collaborative,D,D,C,D,D,B,D,D,D,B,A,B,A,B,D,D,B,B,D,scriptwriter
+"PCM (Physics, Chemistry, Math)",87.1,Arts,Creativity,High,724730,856639,Private,Introvert,Creative,D,B,D,D,D,D,C,D,D,B,C,B,C,B,D,B,D,B,D,scriptwriter
+"PCM (Physics, Chemistry, Math)",86.1,Arts,Creativity,High,779633,757358,Private,Introvert,Creative,C,D,C,D,B,B,C,D,C,B,C,B,C,B,B,C,A,D,D,scriptwriter
+"PCM (Physics, Chemistry, Math)",85.5,Arts,Creativity,High,926996,867102,Private,Introvert,Creative,B,C,C,B,D,A,C,B,C,A,C,C,C,B,D,C,B,D,A,scriptwriter
+"PCM (Physics, Chemistry, Math)",81.9,Arts,Creativity,High,1366857,704808,Private,Introvert,Creative,B,A,A,A,A,D,A,B,A,A,C,A,A,A,D,A,D,D,C,scriptwriter
+"PCM (Physics, Chemistry, Math)",84.2,Arts,Creativity,High,1424235,768540,Private,Introvert,Creative,B,B,C,D,B,D,C,B,B,B,A,B,A,A,A,B,D,B,D,scriptwriter
+"PCM (Physics, Chemistry, Math)",73.2,Arts,Creativity,High,1290797,1064067,Private,Introvert,Creative,D,D,A,A,D,D,D,A,D,A,C,A,C,B,C,D,C,C,C,scriptwriter
+"PCM (Physics, Chemistry, Math)",86.7,Arts,Creativity,High,756345,772969,Private,Introvert,Creative,B,B,C,B,B,B,D,B,C,B,C,C,A,A,D,A,C,B,A,scriptwriter
+"PCM (Physics, Chemistry, Math)",91.9,Arts,Creativity,Medium,999391,1038048,Private,Introvert,Creative,B,B,C,B,D,D,C,D,D,B,A,B,A,B,A,B,D,B,D,scriptwriter
+Commerce (w/o Math),87.0,Arts,Creativity,High,1000000,800000,Private,Extrovert,Creative,D,D,D,D,D,D,D,D,A,A,B,C,A,A,C,A,D,C,D,social media manager
+Commerce (w/o Math),95.9,Arts,Creativity,High,842757,923222,Both,Extrovert,Creative,D,D,A,C,A,D,B,D,D,A,B,C,A,A,C,D,C,C,C,social media manager
+Commerce (w/o Math),81.1,Arts,Creativity,High,1104070,753602,Private,Extrovert,Creative,D,D,D,A,B,D,B,D,D,A,B,B,A,B,C,C,C,C,C,social media manager
+Commerce (w/o Math),72.9,Arts,Creativity,Low,771647,909494,Private,Ambivert,Creative,A,D,D,D,C,D,B,B,D,A,A,B,A,B,D,D,B,D,C,social media manager
+Commerce (w/o Math),96.7,Arts,Creativity,High,1331633,809993,Private,Extrovert,Creative,D,D,A,D,C,C,B,B,A,A,B,C,A,A,C,A,D,B,D,social media manager
+Commerce (w/o Math),77.9,Arts,Creativity,High,744032,816325,Private,Extrovert,Creative,D,D,A,C,C,B,D,D,A,A,B,C,C,B,C,B,C,C,D,social media manager
+Commerce (w/o Math),97.7,Arts,Creativity,High,756879,791926,Government,Introvert,Creative,B,C,A,B,B,C,B,B,A,B,A,C,C,A,C,D,D,C,A,social media manager
+Commerce (w/o Math),95.6,Arts,Creativity,High,882627,863953,Private,Extrovert,Creative,D,D,D,D,C,C,D,B,D,A,C,B,C,B,C,D,D,D,D,social media manager
+Commerce (w/o Math),75.8,Arts,Creativity,High,636466,637673,Private,Extrovert,Collaborative,D,A,D,D,B,D,D,B,D,A,B,B,A,C,C,D,A,D,D,social media manager
+Commerce (w/o Math),84.7,Arts,Creativity,High,1220565,943040,Private,Extrovert,Creative,C,B,C,D,D,D,B,B,D,A,B,B,A,A,C,D,C,D,B,social media manager
+Commerce (w/o Math),86.0,Arts,Creativity,Medium,900000,800000,Private,Ambivert,Creative,D,B,D,B,C,D,B,B,A,B,B,C,A,B,B,B,D,B,D,public relations (pr) officer
+Commerce (w/o Math),100.0,Arts,Creativity,Medium,584041,718529,Government,Ambivert,Creative,A,B,A,B,C,B,B,D,A,B,C,C,B,A,D,A,B,D,D,public relations (pr) officer
+Commerce (w/o Math),94.7,Arts,Creativity,High,758081,761360,Private,Ambivert,Creative,D,A,D,B,D,D,D,D,C,B,B,B,A,A,B,B,B,D,B,public relations (pr) officer
+Commerce (w/o Math),93.0,Arts,Creativity,Medium,1068766,731851,Government,Extrovert,Collaborative,B,C,D,B,D,D,D,C,D,B,C,B,A,B,B,D,B,B,B,public relations (pr) officer
+Commerce (w/o Math),75.0,Arts,Creativity,Medium,1061895,665057,Private,Ambivert,Creative,B,B,A,B,D,B,B,A,D,C,B,C,B,B,B,B,B,D,D,public relations (pr) officer
+Commerce (w/o Math),90.8,Arts,Creativity,Medium,533028,944318,Government,Ambivert,Creative,B,D,D,D,A,B,B,C,D,B,B,C,A,A,B,A,B,B,B,public relations (pr) officer
+Commerce (w/o Math),88.4,Arts,Creativity,Medium,1296355,844991,Private,Ambivert,Creative,B,D,D,D,D,A,D,D,D,B,C,A,A,B,D,D,A,D,B,public relations (pr) officer
+Commerce (w/o Math),84.8,Arts,Creativity,Medium,1294335,974262,Private,Ambivert,Creative,D,C,A,D,D,D,B,B,D,B,C,B,A,B,D,D,D,C,C,public relations (pr) officer
+Commerce (w/o Math),74.1,Arts,Creativity,Medium,793921,880631,Government,Ambivert,Creative,B,B,D,D,C,B,D,D,D,B,B,A,C,A,B,D,B,D,D,public relations (pr) officer
+Commerce (w/o Math),74.0,Arts,Creativity,Low,1096015,886175,Private,Ambivert,Creative,D,D,A,B,C,D,D,B,A,B,A,C,A,B,C,A,C,C,A,public relations (pr) officer
+Commerce (w/o Math),88.0,Arts,Creativity,High,1100000,900000,Private,Introvert,Creative,D,D,A,D,C,D,B,D,D,B,C,C,A,A,D,A,C,C,D,event manager
+Commerce (w/o Math),82.1,Arts,Creativity,High,1119934,999541,Private,Extrovert,Creative,B,D,A,A,D,D,B,D,D,B,C,C,C,A,C,A,D,C,D,event manager
+Commerce (w/o Math),100.0,Arts,Creativity,High,1123732,944715,Private,Introvert,Collaborative,B,A,D,D,B,D,D,D,D,B,C,C,A,A,C,A,D,C,D,event manager
+Commerce (w/o Math),94.3,Arts,Creativity,High,771647,1026177,Private,Introvert,Creative,D,D,A,D,D,D,B,B,A,B,C,C,C,A,A,D,C,B,C,event manager
+Commerce (w/o Math),77.9,Arts,Creativity,High,872659,1009421,Private,Introvert,Creative,D,C,A,D,C,D,B,B,A,B,C,C,A,A,D,D,A,C,C,event manager
+Commerce (w/o Math),84.2,Arts,Creativity,High,1079641,881539,Private,Introvert,Creative,D,D,D,D,C,D,B,B,D,B,C,C,C,B,C,A,D,B,C,event manager
+Commerce (w/o Math),83.3,Arts,Creativity,High,879414,1009801,Private,Introvert,Creative,A,D,D,A,D,B,D,B,C,B,B,C,A,A,A,A,D,C,D,event manager
+Commerce (w/o Math),82.8,Arts,Creativity,Low,940796,774292,Private,Introvert,Creative,B,A,D,B,C,C,D,D,D,B,C,C,C,B,C,A,C,C,D,event manager
+Commerce (w/o Math),85.6,Arts,Creativity,High,826213,819726,Private,Introvert,Creative,D,D,A,D,D,A,D,B,A,B,C,B,B,A,C,A,D,C,A,event manager
+Commerce (w/o Math),77.4,Arts,Creativity,High,1098349,1026448,Private,Introvert,Creative,D,D,A,C,C,D,B,D,C,B,C,C,C,B,D,A,C,A,C,event manager
+Arts/Humanities,87.0,Arts,Creativity,High,1000000,800000,Private,Extrovert,Creative,D,D,D,D,C,D,B,B,D,A,B,C,C,A,D,D,C,D,C,advertising executive
+Arts/Humanities,90.9,Arts,Creativity,High,1232659,784100,Private,Introvert,Creative,D,B,D,D,C,D,A,B,D,C,C,B,C,B,C,D,C,D,A,advertising executive
+Arts/Humanities,72.0,Arts,Creativity,High,1169479,664726,Both,Extrovert,Creative,D,C,D,D,C,D,A,B,C,A,C,A,C,A,D,B,C,C,D,advertising executive
+Arts/Humanities,96.0,Arts,Creativity,High,1279813,723983,Private,Extrovert,Creative,D,D,A,D,D,C,B,B,A,A,C,C,A,B,C,D,C,C,B,advertising executive
+Arts/Humanities,92.4,Arts,Creativity,High,855966,634531,Private,Extrovert,Creative,D,D,A,D,D,D,D,D,D,A,C,B,A,B,B,A,C,D,C,advertising executive
+Arts/Humanities,77.0,Arts,Creativity,High,878554,628464,Both,Extrovert,Creative,D,B,A,D,D,A,B,D,A,A,C,C,C,B,C,A,C,C,C,advertising executive
+Arts/Humanities,94.8,Arts,Creativity,High,833054,731535,Private,Extrovert,Collaborative,D,D,C,D,A,D,B,D,C,A,C,A,A,B,D,D,C,D,D,advertising executive
+Arts/Humanities,96.7,Arts,Creativity,High,1385305,738101,Private,Ambivert,Collaborative,D,D,D,D,C,D,D,B,A,A,B,B,A,B,C,D,C,D,C,advertising executive
+Arts/Humanities,77.8,Arts,Creativity,High,1061057,749317,Government,Extrovert,Creative,D,D,C,D,D,D,B,D,A,C,C,C,C,A,C,D,C,D,C,advertising executive
+Arts/Humanities,93.8,Arts,Creativity,Medium,813807,614101,Both,Ambivert,Analytical,A,D,D,D,C,D,D,D,D,A,B,C,A,A,D,B,D,C,D,advertising executive
+Commerce (w/o Math),92.0,Business,Leadership,High,1400000,1200000,Government,Introvert,Leadership,C,C,A,B,C,C,B,C,C,B,B,B,B,B,D,D,D,B,B,ias officer
+Commerce (w/o Math),88.0,Business,Leadership,Medium,1484276,1349649,Government,Introvert,Leadership,B,B,A,C,C,B,B,C,A,B,B,B,B,A,D,B,B,B,D,ias officer
+Commerce (w/o Math),92.4,Business,Leadership,High,1229890,1282330,Government,Introvert,Leadership,C,C,A,C,C,B,B,C,C,A,C,B,A,A,D,B,D,D,D,ias officer
+Commerce (w/o Math),89.7,Business,Leadership,High,1405764,1381700,Government,Extrovert,Creative,B,B,A,B,C,B,A,C,A,B,C,B,A,A,B,D,D,B,B,ias officer
+Commerce (w/o Math),100.0,Business,Leadership,High,1125340,1023765,Government,Introvert,Creative,B,C,B,C,C,A,B,C,A,B,B,C,B,B,D,B,D,D,B,ias officer
+Commerce (w/o Math),100.0,Business,Leadership,High,1004706,1272446,Government,Introvert,Leadership,B,C,A,C,B,B,B,B,A,B,C,C,B,B,B,D,B,C,B,ias officer
+Commerce (w/o Math),100.0,Business,Leadership,High,1486340,1078902,Government,Introvert,Leadership,C,C,C,C,C,C,C,C,B,B,B,B,B,B,A,A,D,D,B,ias officer
+Commerce (w/o Math),94.9,Business,Leadership,High,1436832,1263304,Government,Introvert,Leadership,C,B,C,C,C,B,C,B,C,B,C,C,B,B,D,D,D,D,C,ias officer
+Commerce (w/o Math),95.1,Business,Leadership,Low,1660882,1070922,Government,Introvert,Leadership,C,B,C,C,C,C,C,B,C,B,B,B,B,B,B,D,D,B,B,ias officer
+Commerce (w/o Math),95.7,Business,Leadership,High,1701737,1114160,Government,Introvert,Leadership,C,C,A,C,C,C,C,A,C,B,B,C,C,B,D,D,D,D,B,ias officer
+Commerce (w/o Math),91.0,Business,Leadership,High,1300000,1100000,Government,Extrovert,Leadership,B,C,C,C,C,B,B,C,C,A,B,B,B,A,D,B,B,D,D,ips officer
+Commerce (w/o Math),100.0,Business,Leadership,Medium,1121930,934420,Private,Extrovert,Leadership,B,C,A,B,C,B,C,B,A,B,B,A,A,A,B,D,B,D,B,ips officer
+Commerce (w/o Math),89.2,Business,Leadership,Low,1394220,936120,Government,Ambivert,Leadership,C,C,C,C,C,B,B,C,C,A,B,B,B,A,D,B,B,B,B,ips officer
+Commerce (w/o Math),95.4,Business,Leadership,High,1592921,953162,Government,Extrovert,Leadership,A,B,C,C,C,B,C,C,C,B,B,B,B,A,B,B,D,B,B,ips officer
+Commerce (w/o Math),100.0,Business,Leadership,High,1473314,991848,Private,Extrovert,Collaborative,C,B,B,C,C,C,B,C,C,B,B,B,B,B,D,B,B,B,B,ips officer
+Commerce (w/o Math),78.5,Business,Leadership,High,1121578,1218742,Government,Extrovert,Creative,B,C,C,A,C,C,C,B,A,A,B,B,B,B,B,A,D,C,B,ips officer
+Commerce (w/o Math),100.0,Business,Leadership,Low,1599289,956908,Government,Extrovert,Leadership,B,B,A,C,C,C,C,C,A,A,A,B,B,B,B,D,B,C,B,ips officer
+Commerce (w/o Math),91.9,Business,Leadership,High,1476145,1067591,Government,Extrovert,Leadership,B,B,A,B,C,B,C,C,C,A,B,C,B,A,A,D,B,D,C,ips officer
+Commerce (w/o Math),83.6,Business,Leadership,Low,1376255,1116921,Government,Extrovert,Leadership,C,B,C,C,C,C,C,C,C,B,B,B,A,B,B,B,D,B,B,ips officer
+Commerce (w/o Math),99.1,Business,Leadership,High,1166852,1019160,Government,Extrovert,Collaborative,C,C,C,C,A,A,B,C,A,B,B,B,A,B,B,B,D,B,D,ips officer
+Commerce (w/o Math),90.0,Business,Leadership,High,1200000,1000000,Government,Ambivert,Leadership,B,C,C,C,C,B,B,B,A,B,B,C,A,A,B,B,B,D,D,ifs officer (foreign service)
+Commerce (w/o Math),98.4,Business,Leadership,High,872256,1168895,Government,Introvert,Leadership,B,B,C,C,C,C,C,C,A,B,C,B,A,A,D,B,D,D,B,ifs officer (foreign service)
+Commerce (w/o Math),85.1,Business,Leadership,Medium,1336129,1082180,Government,Ambivert,Leadership,A,C,A,C,C,C,B,C,C,B,C,C,B,C,D,D,B,B,D,ifs officer (foreign service)
+Commerce (w/o Math),98.6,Business,Leadership,High,885923,932373,Government,Ambivert,Leadership,C,C,C,B,C,A,B,A,A,B,B,B,A,A,A,B,B,A,B,ifs officer (foreign service)
+Commerce (w/o Math),76.9,Business,Leadership,Low,969005,1007595,Government,Ambivert,Analytical,C,C,C,B,C,B,B,B,C,A,B,C,B,A,D,D,D,D,B,ifs officer (foreign service)
+Commerce (w/o Math),78.0,Business,Leadership,High,975123,1003881,Government,Extrovert,Leadership,C,B,C,B,C,C,C,B,C,B,C,B,A,A,B,B,B,B,B,ifs officer (foreign service)
+Commerce (w/o Math),88.7,Business,Leadership,High,1360724,906306,Government,Introvert,Collaborative,C,B,A,B,C,C,B,B,C,B,C,C,B,A,D,D,B,B,B,ifs officer (foreign service)
+Commerce (w/o Math),84.7,Business,Leadership,High,805527,1046099,Government,Ambivert,Collaborative,B,B,A,B,C,C,B,B,C,B,C,B,A,B,B,A,C,B,D,ifs officer (foreign service)
+Commerce (w/o Math),96.0,Business,Leadership,High,802713,1041653,Government,Ambivert,Leadership,C,C,A,C,C,B,B,C,C,B,C,C,C,A,B,D,C,D,C,ifs officer (foreign service)
+Commerce (w/o Math),89.9,Business,Leadership,Low,1333769,1047615,Government,Ambivert,Leadership,B,C,A,C,C,B,A,B,A,B,B,C,A,A,B,D,C,D,C,ifs officer (foreign service)
+Commerce (w/o Math),89.0,Business,Leadership,High,1100000,900000,Government,Introvert,Leadership,B,C,C,C,C,C,B,B,A,B,C,B,A,B,D,D,D,D,B,irs officer (revenue service)
+Commerce (w/o Math),79.9,Business,Leadership,High,791553,1025286,Government,Introvert,Analytical,B,C,A,C,C,A,B,B,C,B,B,C,B,B,D,D,D,C,C,irs officer (revenue service)
+Commerce (w/o Math),96.4,Business,Leadership,Medium,792989,856438,Government,Introvert,Leadership,C,B,A,B,C,B,B,B,A,B,B,B,A,B,B,A,D,B,B,irs officer (revenue service)
+Commerce (w/o Math),77.2,Business,Leadership,High,966057,1065978,Government,Ambivert,Leadership,C,C,C,C,B,C,C,B,A,B,C,C,A,B,D,A,C,C,D,irs officer (revenue service)
+Commerce (w/o Math),89.6,Business,Leadership,High,814432,857840,Government,Introvert,Creative,B,C,A,C,C,C,C,C,A,B,B,C,B,A,B,D,B,A,D,irs officer (revenue service)
+Commerce (w/o Math),87.0,Business,Leadership,High,1105758,716918,Private,Introvert,Leadership,C,B,C,B,C,B,B,B,C,B,B,B,A,C,B,D,D,D,B,irs officer (revenue service)
+Commerce (w/o Math),81.5,Business,Leadership,Low,717678,864625,Private,Introvert,Collaborative,C,B,C,C,C,C,B,B,A,B,B,C,B,A,B,D,D,B,B,irs officer (revenue service)
+Commerce (w/o Math),90.7,Business,Leadership,Low,919405,973260,Government,Introvert,Analytical,C,B,C,B,C,B,B,B,C,B,C,C,A,B,B,D,D,A,B,irs officer (revenue service)
+Commerce (w/o Math),98.0,Business,Leadership,High,823538,1060034,Government,Ambivert,Leadership,B,B,C,B,C,B,B,C,B,B,B,B,B,A,B,D,A,B,B,irs officer (revenue service)
+Commerce (w/o Math),76.3,Business,Leadership,High,738148,766028,Government,Introvert,Leadership,A,C,A,C,C,C,B,B,A,B,C,C,B,B,C,C,D,D,C,irs officer (revenue service)
+Commerce (w/o Math),88.0,Business,Leadership,High,1000000,800000,Government,Extrovert,Leadership,B,B,A,C,C,C,C,C,C,A,B,B,A,A,D,D,B,B,D,state pcs officer
+Commerce (w/o Math),97.7,Business,Leadership,High,1341302,607218,Both,Introvert,Collaborative,B,C,A,C,B,B,B,B,A,C,B,B,A,B,D,D,D,B,B,state pcs officer
+Commerce (w/o Math),76.2,Business,Leadership,High,957904,926206,Government,Introvert,Leadership,C,B,A,B,C,C,C,B,A,B,B,B,B,B,B,B,B,D,D,state pcs officer
+Commerce (w/o Math),83.6,Business,Leadership,High,947637,911361,Private,Extrovert,Leadership,B,C,C,C,C,B,C,B,C,B,B,B,C,B,B,D,D,B,D,state pcs officer
+Commerce (w/o Math),81.3,Business,Leadership,High,1375452,658903,Government,Extrovert,Analytical,C,C,C,C,C,B,B,B,C,B,B,B,C,C,B,B,D,B,D,state pcs officer
+Commerce (w/o Math),85.0,Business,Leadership,High,933698,725008,Government,Extrovert,Leadership,C,C,C,C,A,B,B,C,C,A,B,C,A,A,D,C,C,C,C,state pcs officer
+Commerce (w/o Math),94.8,Business,Leadership,Low,798745,936589,Government,Extrovert,Analytical,C,C,A,A,C,C,B,B,C,A,B,C,A,A,C,B,C,A,C,state pcs officer
+Commerce (w/o Math),95.6,Business,Leadership,High,1117211,888657,Government,Extrovert,Leadership,B,C,A,B,C,C,C,C,C,B,B,B,A,B,D,B,D,A,B,state pcs officer
+Commerce (w/o Math),93.3,Business,Leadership,High,1365819,833980,Government,Extrovert,Leadership,C,C,C,A,C,C,C,B,C,A,B,B,A,A,B,B,B,B,B,state pcs officer
+Commerce (w/o Math),100.0,Business,Leadership,High,946668,795329,Private,Extrovert,Analytical,C,B,A,B,C,C,C,B,A,A,B,B,A,A,D,C,D,B,D,state pcs officer
+Arts/Humanities,87.0,Business,Leadership,Medium,900000,800000,Government,Ambivert,Leadership,B,B,A,B,C,C,C,B,C,B,B,B,A,B,D,B,B,D,D,collector / district magistrate
+Arts/Humanities,97.9,Business,Leadership,Medium,670650,817254,Government,Ambivert,Leadership,C,B,C,C,C,C,C,A,A,B,C,C,A,B,C,A,D,C,A,collector / district magistrate
+Arts/Humanities,74.9,Business,Leadership,Medium,1191800,659308,Government,Ambivert,Leadership,B,B,C,C,C,B,B,B,C,B,C,B,A,A,D,D,D,D,C,collector / district magistrate
+Arts/Humanities,94.8,Business,Leadership,Medium,934742,723271,Government,Introvert,Leadership,C,C,C,A,C,C,C,C,B,B,C,C,C,B,C,D,D,C,D,collector / district magistrate
+Arts/Humanities,87.8,Business,Leadership,Medium,903109,831763,Government,Ambivert,Creative,B,C,C,C,C,C,B,C,C,C,C,C,A,C,C,A,D,D,D,collector / district magistrate
+Arts/Humanities,100.0,Business,Leadership,High,504834,939262,Government,Ambivert,Analytical,C,C,B,C,C,C,C,C,A,B,C,C,C,B,D,C,D,D,A,collector / district magistrate
+Arts/Humanities,88.3,Business,Leadership,Medium,1072830,763251,Government,Ambivert,Leadership,B,C,A,C,C,C,B,C,A,B,C,A,A,A,C,D,B,B,B,collector / district magistrate
+Arts/Humanities,97.6,Business,Leadership,Medium,1014991,832506,Government,Ambivert,Creative,A,A,C,C,C,B,C,A,C,B,B,B,A,A,B,B,B,B,B,collector / district magistrate
+Arts/Humanities,86.1,Business,Leadership,Medium,580055,601425,Government,Ambivert,Leadership,C,C,C,C,C,C,B,C,B,A,C,C,C,A,D,A,D,D,A,collector / district magistrate
+Arts/Humanities,81.5,Business,Leadership,Medium,1296779,680702,Government,Ambivert,Analytical,A,C,C,C,C,B,C,B,C,B,C,C,C,A,C,D,D,D,C,collector / district magistrate
+Commerce (w/o Math),90.0,Business,Leadership,High,1200000,1000000,Government,Extrovert,Leadership,B,B,C,B,C,B,C,C,A,A,B,B,A,A,B,D,D,D,D,defense officer (army
+Commerce (w/o Math),100.0,Business,Leadership,High,1034575,1140460,Government,Extrovert,Leadership,B,C,A,C,C,C,C,C,C,B,B,B,A,B,D,B,B,A,D,defense officer (army
+Commerce (w/o Math),75.5,Business,Leadership,High,1245975,905960,Private,Extrovert,Leadership,C,B,B,C,C,B,B,B,C,A,B,B,A,A,B,B,B,D,B,defense officer (army
+Commerce (w/o Math),78.3,Business,Leadership,High,1107082,916039,Government,Extrovert,Analytical,B,C,C,C,C,B,B,C,C,A,B,A,B,A,B,B,D,B,B,defense officer (army
+Commerce (w/o Math),96.3,Business,Leadership,High,946383,954383,Government,Extrovert,Leadership,C,C,C,C,A,C,B,B,C,A,C,A,B,A,D,A,D,C,D,defense officer (army
+Commerce (w/o Math),78.7,Business,Leadership,High,1323581,913097,Government,Extrovert,Collaborative,C,C,A,C,C,C,B,B,C,A,C,B,C,B,C,A,D,D,C,defense officer (army
+Commerce (w/o Math),90.2,Business,Leadership,High,1072760,1161066,Government,Extrovert,Leadership,C,C,B,C,C,B,C,C,C,A,C,C,C,A,C,A,D,C,A,defense officer (army
+Commerce (w/o Math),83.6,Business,Leadership,High,1223492,1029548,Both,Extrovert,Leadership,B,A,C,C,B,C,C,C,C,B,B,B,B,B,B,D,D,D,B,defense officer (army
+Commerce (w/o Math),84.9,Business,Leadership,High,1088579,1138971,Government,Introvert,Leadership,C,C,A,B,C,B,C,C,C,B,C,B,B,B,B,A,B,B,D,defense officer (army
+Commerce (w/o Math),98.6,Business,Leadership,High,1412691,955615,Government,Extrovert,Leadership,C,C,A,C,C,C,A,A,C,A,A,C,C,B,C,A,C,C,C,defense officer (army
+Arts/Humanities,91.0,Science,Research Skills,High,1300000,1100000,Government,Introvert,Analytical,B,B,A,B,B,B,B,B,B,B,C,C,C,B,B,A,B,B,B,scientist (drdo/isro/csir)
+Arts/Humanities,98.2,Science,Research Skills,Medium,1265921,929545,Government,Extrovert,Creative,B,B,A,B,A,B,B,B,B,B,C,C,C,B,B,A,B,B,C,scientist (drdo/isro/csir)
+Arts/Humanities,100.0,Science,Research Skills,Low,1592040,1174637,Private,Introvert,Analytical,A,C,B,C,B,B,B,B,B,B,C,C,A,A,C,B,A,B,B,scientist (drdo/isro/csir)
+Arts/Humanities,82.8,Science,Research Skills,High,1655305,918767,Government,Ambivert,Creative,B,B,B,B,B,B,B,B,A,C,C,C,C,B,B,B,C,C,A,scientist (drdo/isro/csir)
+Arts/Humanities,93.1,Science,Research Skills,High,1066271,1290534,Government,Introvert,Creative,A,B,B,B,B,A,A,B,A,A,A,B,C,B,C,A,C,C,C,scientist (drdo/isro/csir)
+Arts/Humanities,81.4,Science,Research Skills,High,1669685,1029582,Government,Introvert,Analytical,B,B,A,B,A,B,B,B,A,B,C,C,A,A,B,B,A,C,C,scientist (drdo/isro/csir)
+Arts/Humanities,89.1,Science,Research Skills,High,1311787,1223405,Government,Introvert,Analytical,B,B,A,B,C,B,B,B,B,B,C,C,C,A,C,B,C,B,B,scientist (drdo/isro/csir)
+Arts/Humanities,85.7,Science,Research Skills,High,1282259,1178394,Both,Introvert,Analytical,B,B,B,B,B,B,C,B,B,B,C,C,A,A,B,B,C,C,C,scientist (drdo/isro/csir)
+Arts/Humanities,91.1,Science,Research Skills,Low,1636536,1276105,Government,Introvert,Analytical,B,B,B,B,C,B,B,B,B,B,C,C,A,B,C,B,C,B,B,scientist (drdo/isro/csir)
+Arts/Humanities,100.0,Science,Research Skills,High,1337056,937515,Government,Introvert,Analytical,B,B,B,B,B,B,B,B,B,B,C,C,C,B,C,A,C,C,B,scientist (drdo/isro/csir)
+Arts/Humanities,85.0,Science,Communication,Medium,800000,700000,Government,Ambivert,Patient,B,B,A,B,B,B,B,B,A,B,C,C,A,B,B,B,B,B,B,teacher (government schools)
+Arts/Humanities,90.5,Science,Communication,Medium,1168723,521653,Both,Ambivert,Patient,B,B,A,B,A,B,B,B,B,B,C,A,A,B,B,B,B,B,B,teacher (government schools)
+Arts/Humanities,85.6,Science,Communication,Medium,1106789,584247,Private,Introvert,Analytical,A,B,B,B,C,B,B,B,A,B,C,B,A,A,B,A,B,B,B,teacher (government schools)
+Arts/Humanities,90.7,Science,Communication,Medium,640843,512990,Government,Ambivert,Patient,B,B,B,B,C,B,B,B,B,B,C,C,A,A,B,A,C,C,B,teacher (government schools)
+Arts/Humanities,81.5,Science,Communication,Medium,599789,775375,Government,Ambivert,Patient,B,B,B,B,C,B,B,B,A,B,C,C,C,A,B,B,C,C,B,teacher (government schools)
+Arts/Humanities,73.6,Science,Communication,Medium,511868,593803,Government,Ambivert,Creative,B,B,A,B,C,B,B,C,B,B,B,B,A,B,B,B,B,B,B,teacher (government schools)
+Arts/Humanities,78.1,Science,Communication,Medium,1102431,641928,Both,Ambivert,Analytical,B,B,B,C,B,B,B,B,B,B,C,B,B,A,A,A,B,B,B,teacher (government schools)
+Arts/Humanities,98.7,Science,Communication,Low,954914,874344,Government,Ambivert,Analytical,B,B,A,B,B,B,B,B,A,B,C,C,A,B,B,C,B,B,B,teacher (government schools)
+Arts/Humanities,95.6,Science,Communication,Medium,961171,887940,Government,Ambivert,Analytical,B,B,B,B,B,B,B,B,A,A,C,C,A,B,C,B,B,B,A,teacher (government schools)
+Arts/Humanities,78.5,Science,Communication,Medium,424442,565304,Government,Ambivert,Patient,B,B,B,B,B,B,B,A,A,B,C,C,A,A,A,A,B,A,C,teacher (government schools)
+"PCM (Physics, Chemistry, Math)",88.0,Science,Research Skills,High,1100000,900000,Government,Introvert,Analytical,B,B,A,B,B,B,B,B,A,B,B,C,A,B,B,B,B,B,B,professor (government colleges/universities)
+"PCM (Physics, Chemistry, Math)",77.3,Science,Research Skills,High,1139396,1089533,Private,Introvert,Analytical,B,B,B,B,C,B,B,B,B,B,C,A,A,B,B,B,C,B,B,professor (government colleges/universities)
+"PCM (Physics, Chemistry, Math)",85.1,Science,Research Skills,High,1313551,1094832,Government,Introvert,Analytical,B,B,A,B,B,B,B,B,C,C,A,C,A,A,B,B,B,C,C,professor (government colleges/universities)
+"PCM (Physics, Chemistry, Math)",93.3,Science,Research Skills,High,774044,994423,Government,Extrovert,Analytical,B,B,A,B,C,B,B,B,A,B,C,C,C,A,C,A,B,C,C,professor (government colleges/universities)
+"PCM (Physics, Chemistry, Math)",90.3,Science,Research Skills,Low,920389,774927,Government,Introvert,Analytical,B,B,A,B,B,B,B,B,A,B,B,B,B,B,B,B,A,B,B,professor (government colleges/universities)
+"PCM (Physics, Chemistry, Math)",88.0,Science,Research Skills,High,1142743,878329,Government,Introvert,Analytical,B,B,A,B,C,B,B,B,A,B,C,C,A,A,C,B,B,B,B,professor (government colleges/universities)
+"PCM (Physics, Chemistry, Math)",76.1,Science,Research Skills,High,1203690,1058881,Government,Introvert,Collaborative,B,A,B,B,C,B,B,B,A,B,C,C,C,B,C,B,C,C,C,professor (government colleges/universities)
+"PCM (Physics, Chemistry, Math)",96.9,Science,Research Skills,High,840266,1069425,Government,Introvert,Analytical,B,B,B,B,C,B,B,B,B,B,C,C,B,A,B,B,B,B,B,professor (government colleges/universities)
+"PCM (Physics, Chemistry, Math)",98.9,Science,Research Skills,High,1398823,749649,Government,Introvert,Analytical,B,B,A,B,B,B,B,B,A,B,C,C,A,A,B,A,B,C,C,professor (government colleges/universities)
+"PCM (Physics, Chemistry, Math)",100.0,Science,Research Skills,High,1377126,1042907,Government,Ambivert,Analytical,B,B,B,B,B,B,B,B,A,C,C,C,A,B,C,A,C,C,A,professor (government colleges/universities)
+Commerce (w/o Math),86.0,Business,Communication,Medium,850000,750000,Government,Extrovert,Leadership,A,C,A,A,C,C,C,C,C,A,B,B,A,A,C,C,C,C,C,railway officer
+Commerce (w/o Math),95.1,Business,Communication,Low,1070582,698718,Government,Extrovert,Leadership,C,C,A,C,C,B,B,B,A,C,B,B,A,C,C,A,C,C,A,railway officer
+Commerce (w/o Math),83.1,Business,Communication,Medium,638855,647919,Government,Extrovert,Analytical,A,B,A,C,C,C,C,A,C,A,B,B,A,C,A,C,A,C,A,railway officer
+Commerce (w/o Math),71.7,Business,Communication,Low,734258,884794,Private,Extrovert,Leadership,C,C,A,B,C,C,B,C,A,A,C,B,A,B,B,A,C,C,C,railway officer
+Commerce (w/o Math),95.1,Business,Communication,Medium,467730,801350,Government,Extrovert,Leadership,C,C,C,C,C,B,C,C,C,B,C,B,B,B,B,A,C,B,C,railway officer
+Commerce (w/o Math),83.0,Business,Communication,Medium,607845,666449,Government,Introvert,Leadership,B,C,C,A,C,C,B,C,A,B,B,B,A,A,C,B,C,C,A,railway officer
+Commerce (w/o Math),77.0,Business,Communication,Medium,1094428,885612,Private,Extrovert,Creative,C,C,C,C,C,C,B,B,A,C,C,B,C,B,C,A,C,C,C,railway officer
+Commerce (w/o Math),76.9,Business,Communication,Medium,543589,925691,Government,Ambivert,Creative,A,C,A,C,C,C,B,B,A,A,B,B,A,A,C,C,C,C,A,railway officer
+Commerce (w/o Math),83.8,Business,Communication,High,1188410,913184,Government,Extrovert,Creative,A,C,C,C,C,C,C,B,C,A,C,B,A,B,C,A,C,C,C,railway officer
+Commerce (w/o Math),81.3,Business,Communication,Medium,661895,788888,Government,Introvert,Analytical,A,A,A,C,C,C,B,C,C,A,B,B,A,B,C,C,C,B,A,railway officer
+Commerce (w/o Math),87.0,Business,Communication,Medium,900000,800000,Government,Introvert,Leadership,C,C,A,C,C,B,C,C,C,B,C,B,A,B,B,B,B,B,C,public sector bank officer (po
+Commerce (w/o Math),89.7,Business,Communication,Medium,1171914,835705,Government,Ambivert,Leadership,C,C,C,C,C,C,B,B,B,B,C,B,B,A,C,A,C,C,C,public sector bank officer (po
+Commerce (w/o Math),75.0,Business,Communication,Medium,1180921,940931,Government,Extrovert,Leadership,C,A,A,C,C,C,C,C,C,B,C,C,C,B,B,A,C,C,A,public sector bank officer (po
+Commerce (w/o Math),79.9,Business,Communication,Medium,988733,700313,Both,Extrovert,Analytical,C,C,B,B,B,B,C,B,A,B,B,B,A,B,C,C,C,C,B,public sector bank officer (po
+Commerce (w/o Math),100.0,Business,Communication,Medium,588454,874270,Both,Introvert,Creative,C,C,A,C,C,B,B,A,A,B,C,C,C,B,C,C,C,C,C,public sector bank officer (po
+Commerce (w/o Math),100.0,Business,Communication,Low,617443,691084,Both,Introvert,Creative,A,C,A,C,C,C,B,B,C,B,B,C,A,B,C,C,C,C,C,public sector bank officer (po
+Commerce (w/o Math),76.7,Business,Communication,Low,738800,959007,Government,Introvert,Leadership,B,A,C,C,C,B,C,C,C,B,B,C,A,A,C,C,B,B,B,public sector bank officer (po
+Commerce (w/o Math),94.4,Business,Communication,Medium,832494,997939,Government,Introvert,Leadership,C,C,C,C,B,C,C,C,A,B,C,C,B,B,C,C,C,B,B,public sector bank officer (po
+Commerce (w/o Math),100.0,Business,Communication,Medium,1156929,882793,Both,Introvert,Leadership,C,B,C,B,C,C,C,B,C,B,B,A,B,B,B,C,B,C,B,public sector bank officer (po
+Commerce (w/o Math),88.5,Business,Communication,Medium,599816,681190,Government,Introvert,Leadership,A,B,A,C,C,C,C,C,A,B,C,C,A,A,C,A,C,C,B,public sector bank officer (po
+Commerce (w/o Math),89.0,Business,Leadership,High,1200000,1000000,Government,Extrovert,Leadership,C,B,A,B,C,B,B,C,C,B,B,B,B,B,B,C,B,B,C,rbi officer
+Commerce (w/o Math),98.1,Business,Leadership,High,1313063,947824,Government,Ambivert,Leadership,B,B,A,B,C,C,B,B,A,C,B,B,B,A,C,C,B,C,C,rbi officer
+Commerce (w/o Math),97.9,Business,Leadership,Low,1109886,1198935,Government,Ambivert,Leadership,C,C,A,B,C,A,B,C,A,A,B,B,C,A,C,C,C,C,C,rbi officer
+Commerce (w/o Math),89.7,Business,Leadership,Low,960821,1126257,Both,Extrovert,Leadership,A,A,A,C,A,B,B,B,C,B,B,B,B,A,B,B,B,C,B,rbi officer
+Commerce (w/o Math),76.6,Business,Leadership,Medium,1039050,932065,Government,Extrovert,Collaborative,C,C,C,B,C,C,B,B,A,A,B,B,A,B,B,C,B,B,B,rbi officer
+Commerce (w/o Math),100.0,Business,Leadership,High,1419300,1132296,Government,Extrovert,Leadership,B,C,C,B,C,C,B,B,A,B,C,B,A,B,C,C,B,C,C,rbi officer
+Commerce (w/o Math),100.0,Business,Leadership,High,1329921,1032747,Both,Extrovert,Leadership,C,B,A,B,C,C,B,C,C,C,A,B,A,A,C,B,C,B,A,rbi officer
+Commerce (w/o Math),95.4,Business,Leadership,High,1335665,1180822,Government,Introvert,Leadership,C,B,A,C,A,B,C,C,C,A,A,B,A,A,C,C,C,B,C,rbi officer
+Commerce (w/o Math),89.9,Business,Leadership,High,878887,835218,Government,Ambivert,Creative,B,C,C,B,C,B,C,B,C,A,C,B,B,B,C,C,C,C,B,rbi officer
+Commerce (w/o Math),82.6,Business,Leadership,High,1590357,815166,Government,Extrovert,Leadership,A,B,C,B,C,B,B,B,C,A,B,B,B,B,C,C,C,B,B,rbi officer
+Commerce (w/o Math),88.0,Business,Leadership,High,1100000,900000,Government,Introvert,Leadership,C,C,A,C,C,C,C,B,C,B,C,C,A,A,C,C,C,C,C,psu manager (bhel
+Commerce (w/o Math),92.2,Business,Leadership,High,1395696,1032144,Government,Introvert,Leadership,C,C,C,C,C,C,C,C,C,B,C,C,A,B,C,C,C,C,C,psu manager (bhel
+Commerce (w/o Math),91.7,Business,Leadership,High,935975,926297,Government,Introvert,Leadership,C,A,A,C,C,C,C,B,C,B,C,C,A,B,C,A,C,C,C,psu manager (bhel
+Commerce (w/o Math),74.7,Business,Leadership,High,1283241,742151,Government,Ambivert,Creative,A,A,C,C,C,C,B,B,C,B,C,A,B,B,C,C,C,C,C,psu manager (bhel
+Commerce (w/o Math),90.1,Business,Leadership,High,954017,757147,Both,Extrovert,Leadership,C,C,A,C,C,C,B,B,A,B,C,C,A,A,C,A,C,C,C,psu manager (bhel
+Commerce (w/o Math),79.9,Business,Leadership,High,1404188,702460,Government,Extrovert,Leadership,C,C,C,C,C,C,B,C,C,B,B,C,B,A,C,C,C,C,C,psu manager (bhel
+Commerce (w/o Math),73.4,Business,Leadership,Medium,1269700,955129,Both,Introvert,Collaborative,C,B,A,C,C,C,B,B,A,B,C,C,C,B,B,C,C,C,C,psu manager (bhel
+Commerce (w/o Math),73.5,Business,Leadership,High,1026921,867351,Both,Introvert,Analytical,C,C,C,C,C,A,B,B,C,B,C,C,A,A,C,A,A,C,B,psu manager (bhel
+Commerce (w/o Math),88.0,Business,Leadership,High,1425320,726167,Both,Introvert,Leadership,B,C,C,A,C,C,A,C,C,C,C,A,C,A,C,A,B,C,C,psu manager (bhel
+Commerce (w/o Math),96.2,Business,Leadership,High,1421949,798696,Government,Introvert,Creative,C,C,A,C,C,C,C,C,C,B,C,C,C,B,C,C,C,C,C,psu manager (bhel
+Commerce (w/o Math),87.0,Science,Research Skills,Medium,950000,850000,Government,Ambivert,Analytical,B,B,B,B,B,B,B,B,A,B,C,C,A,B,B,B,B,B,B,indian forest service officer
+Commerce (w/o Math),93.9,Science,Research Skills,Low,577460,939719,Private,Ambivert,Creative,B,A,B,C,B,B,B,B,A,B,C,C,C,A,B,C,C,C,B,indian forest service officer
+Commerce (w/o Math),86.4,Science,Research Skills,Medium,1313619,819848,Government,Ambivert,Creative,B,B,A,C,B,B,B,B,A,B,C,C,A,A,B,B,B,B,A,indian forest service officer
+Commerce (w/o Math),88.6,Science,Research Skills,Medium,1295765,947398,Government,Ambivert,Analytical,B,B,B,B,A,B,B,B,B,C,C,B,B,A,B,B,B,C,B,indian forest service officer
+Commerce (w/o Math),80.4,Science,Research Skills,Medium,1148904,725117,Private,Ambivert,Collaborative,B,B,B,B,C,B,B,B,A,B,C,B,A,B,B,B,B,B,B,indian forest service officer
+Commerce (w/o Math),97.3,Science,Research Skills,Medium,761224,818384,Government,Ambivert,Collaborative,B,B,B,C,B,B,B,B,B,B,C,C,C,A,B,C,C,C,B,indian forest service officer
+Commerce (w/o Math),99.6,Science,Research Skills,Medium,984203,652986,Government,Extrovert,Creative,B,B,B,B,B,B,B,B,A,B,C,B,C,B,B,B,B,B,C,indian forest service officer
+Commerce (w/o Math),96.6,Science,Research Skills,Medium,1116911,688565,Government,Ambivert,Collaborative,B,B,B,B,B,B,B,B,B,B,C,C,A,C,B,B,B,B,B,indian forest service officer
+Commerce (w/o Math),85.0,Science,Research Skills,Medium,620084,874186,Government,Ambivert,Creative,B,B,A,B,C,B,B,B,B,B,C,B,A,C,B,B,B,B,B,indian forest service officer
+Commerce (w/o Math),88.5,Science,Research Skills,Medium,1070198,832356,Both,Ambivert,Analytical,A,B,B,B,C,A,B,B,B,B,B,C,A,B,B,B,B,B,B,indian forest service officer
+Law,86.0,Business,Communication,Medium,900000,800000,Government,Extrovert,Leadership,B,C,A,C,C,B,C,B,C,A,B,B,A,B,C,C,B,B,B,government lawyer / judge
+Law,83.1,Business,Communication,Low,554927,771471,Government,Ambivert,Collaborative,C,B,C,B,C,A,B,C,C,A,B,B,A,A,A,C,B,C,C,government lawyer / judge
+Law,88.3,Business,Communication,Medium,999928,941648,Government,Extrovert,Leadership,C,C,A,C,C,C,C,B,A,A,B,B,A,A,C,A,C,C,C,government lawyer / judge
+Law,94.3,Business,Communication,Medium,732500,856422,Government,Extrovert,Collaborative,C,C,B,C,C,B,A,B,A,B,B,B,A,B,B,C,B,C,B,government lawyer / judge
+Law,98.6,Business,Communication,Medium,824467,912527,Private,Extrovert,Analytical,B,B,C,B,C,C,C,B,A,B,B,B,B,B,B,C,C,C,C,government lawyer / judge
+Law,97.0,Business,Communication,Medium,1054771,785859,Government,Introvert,Leadership,C,B,A,C,C,B,C,C,C,B,B,B,A,B,C,B,B,C,B,government lawyer / judge
+Law,89.0,Business,Communication,Medium,779320,791117,Government,Extrovert,Leadership,B,A,C,B,B,A,C,C,C,A,B,B,B,A,B,A,C,B,A,government lawyer / judge
+Law,74.3,Business,Communication,Medium,1126616,992647,Government,Extrovert,Leadership,B,C,A,C,C,C,C,B,C,B,B,B,B,A,B,C,C,B,B,government lawyer / judge
+Law,94.3,Business,Communication,Medium,638532,691708,Government,Extrovert,Leadership,C,C,C,C,C,C,C,C,A,A,B,C,A,B,C,A,C,C,C,government lawyer / judge
+Law,80.7,Business,Communication,Medium,1219379,719751,Government,Ambivert,Analytical,B,B,C,B,C,C,B,B,C,B,B,A,A,A,C,B,B,C,C,government lawyer / judge
+Commerce (w/o Math),85.0,Business,Communication,Medium,800000,700000,Government,Ambivert,Leadership,C,B,A,C,C,B,C,C,A,B,B,C,B,A,B,B,C,C,B,indian postal service officer
+Commerce (w/o Math),77.6,Business,Communication,Medium,1193534,795809,Government,Ambivert,Leadership,C,B,B,C,C,C,B,C,A,B,C,C,A,A,C,B,B,B,B,indian postal service officer
+Commerce (w/o Math),89.1,Business,Communication,Medium,1032002,716130,Private,Ambivert,Leadership,B,B,A,C,C,C,B,B,B,B,B,B,B,A,B,B,B,B,C,indian postal service officer
+Commerce (w/o Math),74.2,Business,Communication,Medium,977044,779564,Government,Ambivert,Leadership,B,B,A,C,A,B,C,C,C,B,C,B,A,A,C,B,B,A,C,indian postal service officer
+Commerce (w/o Math),73.1,Business,Communication,Medium,951583,725394,Government,Introvert,Leadership,C,B,A,B,C,C,B,B,C,B,C,C,B,B,B,B,A,C,B,indian postal service officer
+Commerce (w/o Math),78.2,Business,Communication,Medium,986597,813731,Private,Extrovert,Leadership,B,B,C,C,C,C,C,C,A,B,C,C,B,A,C,B,C,B,B,indian postal service officer
+Commerce (w/o Math),75.7,Business,Communication,Medium,717394,710516,Government,Extrovert,Leadership,C,C,C,C,C,C,B,B,A,B,C,C,C,B,C,C,C,B,C,indian postal service officer
+Commerce (w/o Math),91.3,Business,Communication,Medium,1076137,899776,Government,Ambivert,Creative,A,B,A,B,B,C,B,C,C,B,B,C,B,A,B,C,B,C,A,indian postal service officer
+Commerce (w/o Math),90.7,Business,Communication,Medium,867856,672686,Government,Extrovert,Leadership,C,C,A,B,C,A,C,B,C,B,C,C,A,A,C,A,B,B,B,indian postal service officer
+Commerce (w/o Math),91.4,Business,Communication,Medium,1193535,644001,Government,Ambivert,Leadership,C,B,C,C,C,C,C,B,C,B,B,B,A,A,B,B,C,B,B,indian postal service officer
+Commerce (w/o Math),87.0,Business,Communication,Medium,950000,850000,Government,Introvert,Leadership,C,C,C,C,C,C,B,C,C,B,C,C,B,A,C,B,B,B,B,customs officer
+Commerce (w/o Math),91.8,Business,Communication,Medium,605680,938790,Government,Introvert,Creative,B,C,C,A,A,B,B,B,A,B,C,C,B,B,A,B,B,B,C,customs officer
+Commerce (w/o Math),93.0,Business,Communication,High,1213861,876494,Government,Ambivert,Creative,C,B,C,C,C,B,C,B,A,B,C,B,A,A,B,B,B,C,C,customs officer
+Commerce (w/o Math),98.1,Business,Communication,Medium,1333076,895900,Government,Extrovert,Leadership,C,B,C,C,C,C,B,B,B,B,C,C,B,A,C,A,C,C,C,customs officer
+Commerce (w/o Math),93.8,Business,Communication,Medium,765688,1004668,Government,Introvert,Leadership,B,B,A,B,C,A,B,C,C,B,A,C,B,A,C,B,C,B,B,customs officer
+Commerce (w/o Math),83.7,Business,Communication,Medium,1107560,762595,Government,Introvert,Creative,C,C,C,B,B,C,C,A,A,B,C,B,A,B,C,C,B,A,B,customs officer
+Commerce (w/o Math),96.3,Business,Communication,Medium,684516,849139,Government,Introvert,Analytical,B,A,A,A,C,C,B,B,C,B,A,C,B,A,C,B,B,A,C,customs officer
+Commerce (w/o Math),90.9,Business,Communication,Low,581899,925249,Government,Introvert,Leadership,C,C,C,B,C,C,C,A,C,C,B,C,A,B,B,B,C,B,C,customs officer
+Commerce (w/o Math),90.7,Business,Communication,Medium,569723,896734,Government,Ambivert,Leadership,B,B,A,B,C,B,A,B,A,B,C,B,A,A,B,B,C,C,B,customs officer
+Commerce (w/o Math),97.5,Business,Communication,High,1006937,761835,Government,Ambivert,Leadership,B,C,A,A,C,C,C,C,A,B,C,C,C,B,C,C,A,C,A,customs officer

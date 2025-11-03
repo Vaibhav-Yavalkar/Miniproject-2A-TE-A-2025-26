@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Profile for 10th Quiz - PATHFINDER</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .profile-form-container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #374151;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+        }
+        
+        .btn-submit {
+            width: 100%;
+            padding: 12px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .btn-submit:hover {
+            background: #1d4ed8;
+        }
+        
+        .info-box {
+            background: #f0f9ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #2563eb;
+        }
+        
+        .required {
+            color: #ef4444;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="{{ url_for('home') }}" class="nav-brand">PATHFINDER</a>
+            <div class="nav-links">
+                <a href="{{ url_for('home') }}" class="nav-link">Home</a>
+                <a href="{{ url_for('profile') }}" class="nav-link">Profile</a>
+                <a href="{{ url_for('logout') }}" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="profile-form-container">
+        <h1 style="text-align: center; color: #1e293b; margin-bottom: 10px;">Complete Your Profile</h1>
+        <p style="text-align: center; color: #64748b; margin-bottom: 20px;">
+            We need some basic information for personalized career recommendations
+        </p>
+
+        <div class="info-box">
+            <strong>Quick Setup!</strong><br>
+            For the 10th grade quiz, we only need your 10th percentage and basic interests/skills.
+        </div>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <form method="POST" action="{{ url_for('save_quiz_profile', quiz_type='after_10th') }}">
+            <div class="form-group">
+                <label for="tenth_percent">10th Grade Percentage <span class="required">*</span></label>
+                <input type="number" id="tenth_percent" name="tenth_percent" 
+                       min="0" max="100" step="0.01" 
+                       placeholder="e.g., 85.5"
+                       value="{{ user.tenth_percent if user.tenth_percent else '' }}" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="interests">Your Interests <span class="required">*</span></label>
+                <input type="text" id="interests" name="interests" 
+                       placeholder="e.g., Technology, Science, Arts, Sports" 
+                       value="{{ user.interests if user.interests else '' }}" required>
+                <small style="color: #6b7280;">Separate multiple interests with commas</small>
+            </div>
+            
+            <div class="form-group">
+                <label for="skills">Your Skills <span class="required">*</span></label>
+                <input type="text" id="skills" name="skills" 
+                       placeholder="e.g., Drawing, Coding, Communication, Problem Solving" 
+                       value="{{ user.skills if user.skills else '' }}" required>
+                <small style="color: #6b7280;">Separate multiple skills with commas</small>
+            </div>
+
+            <button type="submit" class="btn-submit">Save & Continue to Quiz</button>
+        </form>
+    </div>
+</body>
+</html>

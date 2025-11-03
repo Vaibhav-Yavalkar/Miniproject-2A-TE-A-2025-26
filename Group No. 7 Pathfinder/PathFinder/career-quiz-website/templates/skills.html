@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PATHFINDER - Skills Development</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">PATHFINDER</h1>
+            <div class="nav-menu">
+                <a href="{{ url_for('home') }}" class="nav-link">Home</a>
+                <a href="{{ url_for('profile') }}" class="nav-link">Profile</a>
+                <a href="{{ url_for('logout') }}" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Skills Development for {{ career_name }}</h1>
+        <p class="skills-subtitle">Build the skills you need to succeed in your chosen career path</p>
+        
+        <div class="skills-tabs">
+            <button class="tab-btn active" onclick="showTab('basic')">Basic Skills Required</button>
+            <button class="tab-btn" onclick="showTab('advanced')">Advanced Skills</button>
+            <button class="tab-btn" onclick="showTab('sources')">Learning Sources</button>
+        </div>
+
+        <div id="tab-basic" class="tab-content active">
+            <h2>Basic Skills Required</h2>
+            <p>These are the essential skills from job market insights that are required for success in {{ career_name }}:</p>
+            <div class="skills-grid">
+                {% for skill in skills_data.basic_skills %}
+                <div class="skill-card basic-skill">
+                    <div class="skill-icon">🎯</div>
+                    <h3>{{ skill }}</h3>
+                    <p>Essential skill from job market analysis</p>
+                    <div class="skill-priority">High Priority</div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div id="tab-advanced" class="tab-content">
+            <h2>Advanced Skills</h2>
+            <p>These specialized skills will help you excel and advance in {{ career_name }}:</p>
+            <div class="skills-grid">
+                {% if skills_data.recommended_skills %}
+                    {% for skill in skills_data.recommended_skills %}
+                    <div class="skill-card advanced-skill">
+                        <div class="skill-icon">🚀</div>
+                        <h3>{{ skill }}</h3>
+                        <p>Advanced skill for career growth</p>
+                        <div class="skill-priority">Medium Priority</div>
+                    </div>
+                    {% endfor %}
+                {% else %}
+                    <div class="no-skills-message">
+                        <p>Focus on mastering the basic skills first. Advanced skills will be recommended as you progress in your career.</p>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+
+        <div id="tab-sources" class="tab-content">
+            <h2>Learning Resources</h2>
+            <p>Curated learning resources to develop these skills:</p>
+            
+            <div class="sources-section">
+                <h3>🆓 Free Resources</h3>
+                <div class="sources-grid">
+                    {% for source in skills_data.sources.free %}
+                    <div class="source-card free">
+                        <div class="source-icon">📚</div>
+                        <h4>{{ source }}</h4>
+                        <p>Free online learning platform</p>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <div class="sources-section">
+                <h3>💰 Paid Resources</h3>
+                <div class="sources-grid">
+                    {% for source in skills_data.sources.paid %}
+                    <div class="source-card paid">
+                        <div class="source-icon">🎓</div>
+                        <h4>{{ source }}</h4>
+                        <p>Premium learning platform</p>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <a href="{{ url_for('home') }}" class="secondary-btn">Back to Home</a>
+            <a href="{{ url_for('profile') }}" class="start-btn">View Profile</a>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Remove active class from all tab buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Show selected tab content
+            document.getElementById('tab-' + tabName).classList.add('active');
+            
+            // Add active class to clicked button
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>

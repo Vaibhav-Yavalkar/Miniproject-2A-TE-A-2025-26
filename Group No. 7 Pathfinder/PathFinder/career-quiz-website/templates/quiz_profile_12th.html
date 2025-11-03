@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Profile for 12th Quiz - PATHFINDER</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .profile-form-container {
+            max-width: 700px;
+            margin: 50px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .form-section {
+            margin-bottom: 30px;
+        }
+        
+        .form-section h3 {
+            color: #2563eb;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #374151;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+        }
+        
+        .btn-submit {
+            width: 100%;
+            padding: 12px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .btn-submit:hover {
+            background: #1d4ed8;
+        }
+        
+        .info-box {
+            background: #f0f9ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #2563eb;
+        }
+        
+        .required {
+            color: #ef4444;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="{{ url_for('home') }}" class="nav-brand">PATHFINDER</a>
+            <div class="nav-links">
+                <a href="{{ url_for('home') }}" class="nav-link">Home</a>
+                <a href="{{ url_for('profile') }}" class="nav-link">Profile</a>
+                <a href="{{ url_for('logout') }}" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="profile-form-container">
+        <h1 style="text-align: center; color: #1e293b; margin-bottom: 10px;">Complete Your Profile</h1>
+        <p style="text-align: center; color: #64748b; margin-bottom: 20px;">
+            We need some additional information for personalized 12th grade career recommendations
+        </p>
+
+        <div class="info-box">
+            <strong>Why do we need this?</strong><br>
+            This information helps us provide accurate career recommendations tailored to your academic background, financial situation, and career preferences.
+        </div>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <form method="POST" action="{{ url_for('save_quiz_profile', quiz_type='after_12th') }}">
+            <!-- Academic Information -->
+            <div class="form-section">
+                <h3>Academic Information</h3>
+                
+                <div class="form-group">
+                    <label for="tenth_percent">10th Grade Percentage <span class="required">*</span></label>
+                    <input type="number" id="tenth_percent" name="tenth_percent" 
+                           min="0" max="100" step="0.01" 
+                           value="{{ user.tenth_percent if user.tenth_percent else '' }}" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="twelfth_percent">12th Grade Percentage <span class="required">*</span></label>
+                    <input type="number" id="twelfth_percent" name="twelfth_percent" 
+                           min="0" max="100" step="0.01" 
+                           value="{{ user.twelfth_percent if user.twelfth_percent else '' }}" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="stream">Stream in 12th <span class="required">*</span></label>
+                    <select id="stream" name="stream" required>
+                        <option value="">Select your stream</option>
+                        <option value="PCM (Physics, Chemistry, Math)" {{ 'selected' if user.stream == 'PCM (Physics, Chemistry, Math)' else '' }}>PCM (Physics, Chemistry, Math)</option>
+                        <option value="PCB (Physics, Chemistry, Biology)" {{ 'selected' if user.stream == 'PCB (Physics, Chemistry, Biology)' else '' }}>PCB (Physics, Chemistry, Biology)</option>
+                        <option value="Commerce (with Math)" {{ 'selected' if user.stream == 'Commerce (with Math)' else '' }}>Commerce (with Math)</option>
+                        <option value="Commerce (w/o Math)" {{ 'selected' if user.stream == 'Commerce (w/o Math)' else '' }}>Commerce (without Math)</option>
+                        <option value="Arts/Humanities" {{ 'selected' if user.stream == 'Arts/Humanities' else '' }}>Arts/Humanities</option>
+                        <option value="Law" {{ 'selected' if user.stream == 'Law' else '' }}>Law</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Interests & Skills -->
+            <div class="form-section">
+                <h3>Interests & Skills</h3>
+                
+                <div class="form-group">
+                    <label for="interests">Your Interests <span class="required">*</span></label>
+                    <input type="text" id="interests" name="interests" 
+                           placeholder="e.g., Technology, Science, Business, Arts" 
+                           value="{{ user.interests if user.interests else '' }}" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="skills">Your Skills <span class="required">*</span></label>
+                    <input type="text" id="skills" name="skills" 
+                           placeholder="e.g., Programming, Communication, Problem Solving" 
+                           value="{{ user.skills if user.skills else '' }}" required>
+                </div>
+            </div>
+
+            <!-- Career Preferences -->
+            <div class="form-section">
+                <h3>Career Preferences</h3>
+                
+                <div class="form-group">
+                    <label for="affordability">Education Affordability <span class="required">*</span></label>
+                    <select id="affordability" name="affordability" required>
+                        <option value="">Select affordability</option>
+                        <option value="Low" {{ 'selected' if user.affordability == 'Low' else '' }}>Low (Need scholarships/loans)</option>
+                        <option value="Medium" {{ 'selected' if user.affordability == 'Medium' else '' }}>Medium (Can afford moderate fees)</option>
+                        <option value="High" {{ 'selected' if user.affordability == 'High' else '' }}>High (Can afford premium education)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="family_income">Annual Family Income (in Rupees) <span class="required">*</span></label>
+                    <input type="number" id="family_income" name="family_income" 
+                           placeholder="e.g., 500000" 
+                           value="{{ user.family_income if user.family_income else '' }}" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="salary_expectation">Expected Starting Salary (in Rupees) <span class="required">*</span></label>
+                    <input type="number" id="salary_expectation" name="salary_expectation" 
+                           placeholder="e.g., 400000" 
+                           value="{{ user.salary_expectation if user.salary_expectation else '' }}" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="job_sector">Preferred Job Sector <span class="required">*</span></label>
+                    <select id="job_sector" name="job_sector" required>
+                        <option value="">Select job sector</option>
+                        <option value="Private" {{ 'selected' if user.job_sector == 'Private' else '' }}>Private Sector</option>
+                        <option value="Government" {{ 'selected' if user.job_sector == 'Government' else '' }}>Government Sector</option>
+                        <option value="Both" {{ 'selected' if user.job_sector == 'Both' else '' }}>Open to Both</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Personality & Work Style -->
+            <div class="form-section">
+                <h3>Personality & Work Style</h3>
+                
+                <div class="form-group">
+                    <label for="personality">Your Personality Type <span class="required">*</span></label>
+                    <select id="personality" name="personality" required>
+                        <option value="">Select personality type</option>
+                        <option value="Introvert" {{ 'selected' if user.personality == 'Introvert' else '' }}>Introvert (Prefer working alone)</option>
+                        <option value="Extrovert" {{ 'selected' if user.personality == 'Extrovert' else '' }}>Extrovert (Enjoy social interaction)</option>
+                        <option value="Ambivert" {{ 'selected' if user.personality == 'Ambivert' else '' }}>Ambivert (Balance of both)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="work_style">Preferred Work Style <span class="required">*</span></label>
+                    <select id="work_style" name="work_style" required>
+                        <option value="">Select work style</option>
+                        <option value="Analytical" {{ 'selected' if user.work_style == 'Analytical' else '' }}>Analytical (Data-driven, logical)</option>
+                        <option value="Creative" {{ 'selected' if user.work_style == 'Creative' else '' }}>Creative (Innovative, artistic)</option>
+                        <option value="Collaborative" {{ 'selected' if user.work_style == 'Collaborative' else '' }}>Collaborative (Team-oriented)</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-submit">Save & Continue to Quiz</button>
+        </form>
+    </div>
+</body>
+</html>

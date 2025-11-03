@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PATHFINDER Quiz - {{ quiz_type.replace('_', ' ').title() }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">PATHFINDER</h1>
+            <div class="nav-menu">
+                <a href="{{ url_for('home') }}" class="nav-link">Home</a>
+                <a href="{{ url_for('profile') }}" class="nav-link">Profile</a>
+                <a href="{{ url_for('logout') }}" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <div style="font-size: 3rem; margin-bottom: 1rem;">📝</div>
+            <h1>Career Guidance Quiz - {{ quiz_type.replace('_', ' ').title() }}</h1>
+            {% if quiz_type == 'after_10th' %}
+            <p class="quiz-description" style="color: var(--text-secondary); font-size: 1.1rem; max-width: 600px; margin: 1rem auto;">Answer all 8 questions to get personalized career recommendations based on your multiple intelligence assessment</p>
+            {% else %}
+            <p class="quiz-description" style="color: var(--text-secondary); font-size: 1.1rem; max-width: 600px; margin: 1rem auto;">Answer all 20 questions to get personalized career recommendations tailored to your interests and abilities</p>
+            {% endif %}
+            <div style="background: var(--bg-secondary); padding: 1rem; border-radius: var(--radius-lg); margin: 2rem auto; max-width: 400px;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="color: var(--text-secondary);">Progress:</span>
+                    <span id="progress-text" style="color: var(--primary-color); font-weight: 600;">0/{{ quiz_questions|length }}</span>
+                </div>
+                <div style="background: var(--bg-tertiary); height: 8px; border-radius: 4px; margin-top: 0.5rem; overflow: hidden;">
+                    <div id="progress-bar" style="background: linear-gradient(90deg, var(--primary-color), var(--success-color)); height: 100%; width: 0%; transition: width 0.3s ease;"></div>
+                </div>
+            </div>
+        </div>
+        
+        <form id="quizForm" method="post" action="/results">
+            <input type="hidden" name="quiz_type" value="{{ quiz_type }}">
+            
+            {% set current_section = "" %}
+            {% for q in quiz_questions %}
+            {% set qidx = loop.index0 %}
+            
+            {% if q.section != current_section %}
+                {% set current_section = q.section %}
+                <div class="section-header">
+                    <h2>{{ q.section.replace('_', ' ').title() }}</h2>
+                </div>
+            {% endif %}
+            
+            <div class="question" style="background: var(--bg-primary); padding: 2rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); margin-bottom: 2rem; border-left: 4px solid var(--primary-color);">
+                <h3 style="color: var(--primary-color); margin-bottom: 1.5rem; font-size: 1.2rem;">Q{{ loop.index }}. {{ q['q'] }}</h3>
+                <div class="options" style="display: grid; gap: 0.75rem;">
+                    {% for opt in q['options'] %}
+                    <label style="display: flex; align-items: center; padding: 1rem; background: var(--bg-secondary); border-radius: var(--radius-lg); cursor: pointer; transition: all 0.3s ease; border: 2px solid transparent;">
+                        <input type="radio" name="q{{ qidx }}" value="{{ opt[0] }}" required style="margin-right: 1rem; accent-color: var(--primary-color);"> 
+                        <span style="color: var(--text-primary);">{{ opt }}</span>
+                    </label>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endfor %}
+            
+            <div class="quiz-actions">
+                <button id="submitBtn" type="submit" class="start-btn">Submit Quiz</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="/static/script.js"></script>
+    <script src="/static/chatbot.js"></script>
+    <script>
+        // Enhanced quiz functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('quizForm');
+            const progressBar = document.getElementById('progress-bar');
+            const progressText = document.getElementById('progress-text');
+            const totalQuestions = document.querySelectorAll('.question').length;
+            
+            // Add hover effects to option labels
+            document.querySelectorAll('.options label').forEach(label => {
+                label.addEventListener('mouseenter', function() {
+                    this.style.borderColor = 'var(--primary-color)';
+                    this.style.transform = 'translateX(5px)';
+                    this.style.boxShadow = 'var(--shadow-md)';
+                });
+                
+                label.addEventListener('mouseleave', function() {
+                    if (!this.querySelector('input').checked) {
+                        this.style.borderColor = 'transparent';
+                        this.style.transform = 'translateX(0)';
+                        this.style.boxShadow = 'none';
+                    }
+                });
+            });
+            
+            // Update progress when options are selected
+            function updateProgress() {
+                const answeredQuestions = document.querySelectorAll('input[type="radio"]:checked').length;
+                const percentage = (answeredQuestions / totalQuestions) * 100;
+                
+                progressBar.style.width = percentage + '%';
+                progressText.textContent = `${answeredQuestions}/${totalQuestions}`;
+                
+                // Change color based on progress
+                if (percentage === 100) {
+                    progressBar.style.background = 'var(--success-color)';
+                } else if (percentage >= 50) {
+                    progressBar.style.background = 'linear-gradient(90deg, var(--primary-color), var(--accent-color))';
+                } else {
+                    progressBar.style.background = 'var(--primary-color)';
+                }
+            }
+            
+            // Add event listeners to all radio buttons
+            document.querySelectorAll('input[type="radio"]').forEach(radio => {
+                radio.addEventListener('change', function() {
+                    // Update the selected option styling
+                    const label = this.closest('label');
+                    const allLabelsInGroup = label.closest('.options').querySelectorAll('label');
+                    
+                    allLabelsInGroup.forEach(l => {
+                        l.style.borderColor = 'transparent';
+                        l.style.background = 'var(--bg-secondary)';
+                        l.style.transform = 'translateX(0)';
+                        l.style.boxShadow = 'none';
+                    });
+                    
+                    label.style.borderColor = 'var(--success-color)';
+                    label.style.background = 'rgba(16, 185, 129, 0.1)';
+                    label.style.transform = 'translateX(5px)';
+                    label.style.boxShadow = 'var(--shadow-md)';
+                    
+                    updateProgress();
+                    
+                    // Add a small celebration effect when question is answered
+                    label.style.animation = 'pulse 0.3s ease-in-out';
+                    setTimeout(() => {
+                        label.style.animation = '';
+                    }, 300);
+                });
+            });
+            
+            // Form validation with better UX
+            form.addEventListener('submit', function(e) {
+                const answeredQuestions = document.querySelectorAll('input[type="radio"]:checked').length;
+                
+                if (answeredQuestions < totalQuestions) {
+                    e.preventDefault();
+                    
+                    // Find first unanswered question and scroll to it
+                    const questions = document.querySelectorAll('.question');
+                    for (let i = 0; i < questions.length; i++) {
+                        const question = questions[i];
+                        const hasAnswer = question.querySelector('input[type="radio"]:checked');
+                        if (!hasAnswer) {
+                            question.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                            question.style.animation = 'shake 0.5s ease-in-out';
+                            setTimeout(() => {
+                                question.style.animation = '';
+                            }, 500);
+                            break;
+                        }
+                    }
+                    
+                    // Show a more user-friendly message
+                    const remaining = totalQuestions - answeredQuestions;
+                    alert(`Please answer ${remaining} more question${remaining > 1 ? 's' : ''} to complete the quiz.`);
+                } else {
+                    // Add loading state to submit button
+                    const submitBtn = document.getElementById('submitBtn');
+                    submitBtn.textContent = 'Processing...';
+                    submitBtn.disabled = true;
+                    submitBtn.style.opacity = '0.7';
+                }
+            });
+            
+            // Initialize progress
+            updateProgress();
+        });
+        
+        // Add CSS animations
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes shake {
+                0%, 100% { transform: translateX(0); }
+                25% { transform: translateX(-5px); }
+                75% { transform: translateX(5px); }
+            }
+            
+            @keyframes pulse {
+                0% { transform: scale(1); }
+                50% { transform: scale(1.02); }
+                100% { transform: scale(1); }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>

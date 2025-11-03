@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PATHFINDER - Profile</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">PATHFINDER</h1>
+            <div class="nav-menu">
+                <a href="{{ url_for('home') }}" class="nav-link">Home</a>
+                <a href="{{ url_for('logout') }}" class="nav-link">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Your Profile</h1>
+        
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+        
+        <div class="profile-tabs">
+            <button type="button" class="tab-btn active" onclick="showTab('personal')">Personal Info</button>
+            <button type="button" class="tab-btn" onclick="showTab('academic')">Academic Details</button>
+            <button type="button" class="tab-btn" onclick="showTab('career')">Career Journey</button>
+        </div>
+        
+        <!-- Single comprehensive form for all profile data -->
+        <form method="post" action="/profile" class="profile-form" id="profile-form">
+            <div id="tab-personal" class="tab-content active">
+                <h2>Personal Information</h2>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" name="name" id="name" value="{{ user.name or '' }}" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="text" name="phone" id="phone" value="{{ user.phone or '' }}">
+                </div>
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" name="dob" id="dob" value="{{ user.dob.strftime('%Y-%m-%d') if user.dob else '' }}">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" value="{{ user.email }}" readonly>
+                    <small>Email cannot be changed</small>
+                </div>
+            </div>
+            
+            <div id="tab-academic" class="tab-content">
+                <h2>Academic Information</h2>
+                <p class="section-description">Your educational background and academic performance</p>
+                <p class="academic-level-info"><strong>Current Level: {{ academic_level }}</strong></p>
+                
+                <div class="academic-section">
+                    <h3>10th Grade</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="tenth_percent">Percentage/Grade</label>
+                            <input type="number" step="0.01" name="tenth_percent" id="tenth_percent" value="{{ user.tenth_percent or '' }}" min="0" max="100" required>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="academic-section">
+                    <h3>12th Grade (Optional)</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="twelfth_percent">Percentage/Grade</label>
+                            <input type="number" step="0.01" name="twelfth_percent" id="twelfth_percent" value="{{ user.twelfth_percent or '' }}" min="0" max="100">
+                            <small>Leave empty if you haven't completed 12th grade yet</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="family_income">Family Annual Income</label>
+                    <select name="family_income" id="family_income">
+                        <option value="">Select Income Range</option>
+                        <option value="low" {{ 'selected' if user.family_income == 'low' else '' }}>Below ₹3 Lakhs</option>
+                        <option value="medium" {{ 'selected' if user.family_income == 'medium' else '' }}>₹3-10 Lakhs</option>
+                        <option value="high" {{ 'selected' if user.family_income == 'high' else '' }}>Above ₹10 Lakhs</option>
+                    </select>
+                </div>
+                
+                <div class="interests-skills-section">
+                    <h3>Career Interests & Skills</h3>
+                    <p class="section-description">Select interests and skills from the appropriate level based on which quiz you plan to take:</p>
+                    
+                    <div class="level-sections">
+                        <div class="level-section">
+                            <h4>For 10th Grade Quiz</h4>
+                            <p class="level-description">Select these if you plan to take the "After 10th" career quiz:</p>
+                            
+                            <div class="form-group">
+                                <label>10th Grade Interests</label>
+                                <div class="checkbox-grid">
+                                    {% for interest in available_interests_10th %}
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" name="interests_10th" id="interest_10th_{{ loop.index }}" value="{{ interest }}" 
+                                               {% if user.interests and interest in user.interests %}checked{% endif %}>
+                                        <label for="interest_10th_{{ loop.index }}">{{ interest }}</label>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>10th Grade Skills</label>
+                                <div class="checkbox-grid skills-grid">
+                                    {% for skill in available_skills_10th %}
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" name="skills_10th" id="skill_10th_{{ loop.index }}" value="{{ skill }}" 
+                                               {% if user.skills and skill in user.skills %}checked{% endif %}>
+                                        <label for="skill_10th_{{ loop.index }}">{{ skill }}</label>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="level-section">
+                            <h4>For 12th Grade Quiz</h4>
+                            <p class="level-description">Select these if you plan to take the "After 12th" career quiz:</p>
+                            
+                            <div class="form-group">
+                                <label>12th Grade Interests</label>
+                                <div class="checkbox-grid">
+                                    {% for interest in available_interests_12th %}
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" name="interests_12th" id="interest_12th_{{ loop.index }}" value="{{ interest }}" 
+                                               {% if user.interests and interest in user.interests %}checked{% endif %}>
+                                        <label for="interest_12th_{{ loop.index }}">{{ interest }}</label>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>12th Grade Skills</label>
+                                <div class="checkbox-grid skills-grid">
+                                    {% for skill in available_skills_12th %}
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" name="skills_12th" id="skill_12th_{{ loop.index }}" value="{{ skill }}" 
+                                               {% if user.skills and skill in user.skills %}checked{% endif %}>
+                                        <label for="skill_12th_{{ loop.index }}">{{ skill }}</label>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Single submit button for entire form -->
+            <div class="form-actions">
+                <button type="submit" class="start-btn">Update Complete Profile</button>
+            </div>
+        </form>
+        
+        <div id="tab-career" class="tab-content">
+            <h2>Career Journey</h2>
+            <p class="section-description">Your quiz history and career suggestions</p>
+            
+            {% if quiz_results and quiz_results|length > 0 %}
+            <div class="quiz-history">
+                {% for result in quiz_results %}
+                <div class="quiz-result-card">
+                    <div class="quiz-header">
+                        <h3>{{ result.quiz_type.replace('_', ' ').title() }} Quiz</h3>
+                        <span class="quiz-date">{{ result.created_at.strftime('%Y-%m-%d %H:%M') }}</span>
+                    </div>
+                    <div class="quiz-results">
+                        {% for item in result.results %}
+                        <div class="career-item">
+                            <span class="career-name">{{ item.career }}</span>
+                            <span class="career-percent">{{ item.match_score }}%</span>
+                            <span class="career-skills">Required Skills: {{ item.required_skills }}</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="no-results">
+                <p>No quiz history yet. Take a quiz to see your career recommendations!</p>
+                <a href="{{ url_for('home') }}" class="start-btn">Take Quiz</a>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <script>
+        function showTab(tab) {
+            document.querySelectorAll('.tab-content').forEach(e => e.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(e => e.classList.remove('active'));
+            document.getElementById('tab-' + tab).classList.add('active');
+            document.querySelectorAll('.tab-btn')[tab === 'personal' ? 0 : tab === 'academic' ? 1 : 2].classList.add('active');
+        }
+    </script>
+</body>
+</html>
