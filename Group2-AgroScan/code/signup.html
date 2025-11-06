@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AgroScan - Sign Up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+    body { background: url('./imagebg.jpg') no-repeat center center fixed; background-size: cover; height: 100vh; display: flex; flex-direction: column; }
+    header { width: 100%; padding: 20px 60px; display: flex; justify-content: space-between; align-items: center; background: rgba(0, 0, 0, 0.4); color:white; font-weight:bold; font-size:1.5rem;}
+    .container { display: flex; justify-content: space-between; align-items: center; flex:1; padding:60px; }
+    .welcome { color:white; max-width:400px; }
+    .welcome h2 { font-size:2.4rem; margin-bottom:10px; }
+    .welcome p { font-size:1rem; }
+    .form-box { background: rgba(0, 0, 0, 0.5); padding:40px; border-radius:10px; width:320px; color:white; }
+    .form-box h2 { text-align:center; margin-bottom:30px; }
+    .form-box input[type="text"],
+    .form-box input[type="email"],
+    .form-box input[type="password"] { width:100%; padding:10px; margin-bottom:15px; border-radius:6px; border:none; background:#eee; }
+    .form-box input[type="checkbox"] { margin-right:8px; }
+    .form-box label { font-size:0.9rem; }
+    .form-box button { width:100%; padding:12px; background:#d32f2f; border:none; border-radius:6px; color:white; font-weight:bold; margin-top:10px; cursor:pointer; }
+    .form-box p { text-align:center; margin-top:15px; font-size:0.9rem; }
+    .form-box a { color:#81d4fa; text-decoration:none; }
+    .form-box a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+
+<header>🌿 AgroScan</header>
+
+<div class="container">
+  <div class="welcome">
+    <h2>Welcome!<br>To AgroScan: Your AI-powered plant</h2>
+    <p>Scan. Spot. Save your crop</p>
+  </div>
+
+  <div class="form-box">
+    <h2>Sign Up</h2>
+    <form id="signup-form">
+      <input type="text" id="name" placeholder="Name" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="password" id="password" placeholder="Password" required />
+      <label>
+        <input type="checkbox" id="terms" required />
+        I agree to the terms & conditions
+      </label>
+      <button type="submit">Sign Up</button>
+    </form>
+    <p>Already have an account? <a href="signin.html">Sign In</a></p>
+  </div>
+</div>
+
+<script>
+document.getElementById('signup-form').addEventListener('submit', (e) => {
+  e.preventDefault();
+
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const password = document.getElementById('password').value.trim();
+  const terms = document.getElementById('terms').checked;
+
+  if (!terms) {
+    alert("Please agree to the terms & conditions.");
+    return;
+  }
+
+  // Get existing users from localStorage or initialize empty object
+  const users = JSON.parse(localStorage.getItem('users')) || {};
+
+  if (users[email]) {
+    alert("Email is already registered. Please sign in.");
+    return;
+  }
+
+  // Save new user
+  users[email] = { name, password };
+  localStorage.setItem('users', JSON.stringify(users));
+
+  alert("Signup successful! You can now sign in.");
+  window.location.href = 'signin.html';
+});
+</script>
+
+</body>
+</html>

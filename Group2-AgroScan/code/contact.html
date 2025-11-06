@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us - AgroScan</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("homebg.jpg") center/cover no-repeat fixed;
+      color: #111;
+    }
+
+    header {
+      background-color: rgba(46,125,50,0.9);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 40px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    nav a:hover {
+      opacity: 0.8;
+    }
+
+    .contact-header {
+      text-align: center;
+      margin-top: 50px;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    .contact-header h1 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .contact-header p {
+      color: #f0f0f0;
+      font-size: 1rem;
+    }
+
+    .contact-container {
+      max-width: 600px;
+      margin: 60px auto;
+      background-color: rgba(255,255,255,0.9);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .contact-info {
+      margin-bottom: 25px;
+      font-size: 1rem;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+    }
+
+    form input,
+    form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      background-color: #fff;
+    }
+
+    form textarea {
+      height: 120px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      background-color: #2e7d32;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      width: 100%;
+      transition: background-color 0.2s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: #256b28;
+    }
+
+    footer {
+      background-color: rgba(46,125,50,0.9);
+      color: white;
+      text-align: center;
+      padding: 16px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div style="color:white; font-size: 1.5rem; font-weight: bold;">
+      🌿 AgroScan
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" style="color: yellow;">Contact</a></li>
+        <li><a href="signin.html" id="logout-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="contact-header">
+    <h1>Contact Us</h1>
+    <p>Have a question or need help? Fill out the form below and our team will reach out to you shortly.</p>
+  </div>
+
+  <div class="contact-container">
+    <div class="contact-info">
+      <p><strong>Email:</strong> support@agroscan.ai</p>
+      <p><strong>Phone:</strong> +91-9876543210</p>
+    </div>
+
+    <!-- ✅ Updated form to connect with backend -->
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <input type="text" id="subject" placeholder="Subject" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", async function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const subject = document.getElementById("subject").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !email || !subject || !message) {
+        alert("⚠️ Please fill out all fields before submitting.");
+        return;
+      }
+
+      try {
+        const response = await fetch("http://127.0.0.1:5000/save_feedback", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name, email, subject, message }),
+        });
+
+        const result = await response.json();
+
+        if (response.ok) {
+          alert("✅ Thank you! Your message has been sent.");
+          document.getElementById("contactForm").reset();
+        } else {
+          alert("⚠️ Something went wrong. " + (result.message || "Please try again."));
+        }
+      } catch (error) {
+        alert("⚠️ Could not connect to server. Make sure backend is running.");
+        console.error(error);
+      }
+    });
+  </script>
+
+  <footer>
+    © 2025 AgroScan. All rights reserved.
+  </footer>
+</body>
+</html>
