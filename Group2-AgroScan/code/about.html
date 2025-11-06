@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - AgroScan</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* ✅ Added background image with overlay */
+    body {
+      background:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("homebg.jpg") center/cover no-repeat fixed;
+      color: #333;
+    }
+
+    header {
+      background-color: rgba(46,125,50,0.9);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 40px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 1.6rem;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    nav a.active {
+      color: yellow;
+    }
+
+    main {
+      padding: 60px 20px;
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #fff;
+      margin-bottom: 40px;
+    }
+
+    .about-box {
+      background-color: rgba(255,255,255,0.9); /* Slight transparency for readability */
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      margin-bottom: 40px;
+      text-align: left;
+      color: #333;
+    }
+
+    .about-box p {
+      font-size: 1rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .mission-button {
+      background-color: #2e7d32;
+      color: rgb(188, 175, 175);
+      padding: 12px 18px;
+      font-size: 0.95rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: default;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .mission-button svg {
+      width: 18px;
+      height: 18px;
+      fill: rgb(221, 216, 216);
+    }
+
+    footer {
+      background-color: rgba(46,125,50,0.9);
+      color: white;
+      text-align: center;
+      padding: 16px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div style="color:white; font-size: 1.5rem; font-weight: bold;">
+      🌿 AgroScan
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="signin.html" id="logout-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>About AgroScan</h1>
+    <div class="about-box">
+      <p>
+        AgroScan is an innovative plant disease detection system powered by artificial intelligence.
+        Our mission is to help farmers and plant lovers diagnose plant diseases with just a picture,
+        saving crops and improving productivity.
+      </p>
+      <p>
+        Whether you are a commercial farmer or a home gardener, AgroScan gives you instant insights,
+        suggestions, and remedies for plant health. We believe technology can empower agriculture for a
+        sustainable future.
+      </p>
+      <p>
+        Our passionate team of engineers and agriculture experts built AgroScan with the goal of making
+        plant healthcare simple, accessible, and effective for everyone.
+      </p>
+
+      <button class="mission-button">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M12 2C8.13 2 4.84 4.37 3.35 7.82 5.62 6.97 8.6 7.76 10.18 9.75c.97 1.21 1.27 2.74 1.14 4.18-.1 1.15-.4 2.25-.85 3.28-1.13-.44-2.13-1.19-2.9-2.12-1.23-1.49-1.94-3.5-1.75-5.53C3.1 10.86 2 13.3 2 16c0 4.41 3.59 8 8 8s8-3.59 8-8V2h-6z"/>
+        </svg>
+        Helping farmers, empowering communities, and protecting plants worldwide.
+      </button>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 AgroScan. All rights reserved.
+  </footer>
+
+</body>
+</html>

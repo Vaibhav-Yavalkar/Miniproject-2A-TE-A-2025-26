@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AgroScan - Services</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Background with overlay */
+    body {
+      background: 
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("homebg.jpg") center/cover no-repeat fixed;
+      color: #fff;
+    }
+
+    header {
+      background-color: rgba(46,125,50,0.9);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 40px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 1.6rem;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: color 0.2s;
+    }
+
+    nav a.active {
+      color: yellow;
+    }
+
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+    main {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 50px;
+      color: #fff;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+
+    .card {
+      display: flex;
+      align-items: flex-start;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      margin-bottom: 25px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      color: #111;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .card img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 20px;
+    }
+
+    .card-text {
+      flex: 1;
+    }
+
+    .card-text h3 {
+      color: #2e7d32;
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+    }
+
+    .card-text p {
+      color: #333;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    footer {
+      background-color: rgba(46,125,50,0.9);
+      color: white;
+      text-align: center;
+      padding: 16px;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🌿 AgroScan</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="service.html" class="active">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="signin.html" id="logout-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>How We Work</h1>
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3303/3303893.png" alt="Start icon">
+      <div class="card-text">
+        <h3>Don’t know how to get started?</h3>
+        <p>Here’s a simple way to save your plant — click on the “Start Diagnosis” button on the homepage to begin.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1829/1829586.png" alt="Upload icon">
+      <div class="card-text">
+        <h3>Upload</h3>
+        <p>Upload a clear image of your plant leaf to our platform and let AgroScan’s AI analyze it instantly.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/4712/4712157.png" alt="Result icon">
+      <div class="card-text">
+        <h3>Get Results</h3>
+        <p>Receive accurate predictions about possible plant diseases and detailed advice on prevention and treatment.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/6204/6204763.png" alt="Help icon">
+      <div class="card-text">
+        <h3>Need More Help?</h3>
+        <p>If you’re not fully satisfied with the diagnosis or need expert support, contact us through our Contact page — we’ll respond quickly!</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 AgroScan. All rights reserved.
+  </footer>
+</body>
+</html>
