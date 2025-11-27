@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mental Health Prediction</title>
+    <style>
+        body {
+            background-color: #ffccd5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        button {
+            padding: 10px 25px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: none;
+            background-color: #fff;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1><b>🧠 Mental Health Prediction System</b></h1>
+    <p>
+        Mental health affects your emotional, psychological and social well-being. It impacts how we think, feel, and act.
+        The impact of mental illness in the workplace includes decreased productivity and increased absenteeism.
+    </p>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 30px 0;">
+        <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+            <h3>🔍 Assessment</h3>
+            <p>Take a comprehensive mental health assessment</p>
+            <form action="/pred" method="GET" style="margin-top: 15px;">
+                <button type="submit" style="background: #00b894; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">Start Assessment</button>
+            </form>
+        </div>
+        
+        <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+            <h3>📊 Progress Tracking</h3>
+            <p>Monitor your mental health journey over time</p>
+            <a href="/progress_dashboard" style="display: inline-block; background: #74b9ff; color: white; text-decoration: none; padding: 10px 20px; border-radius: 5px; margin-top: 15px;">View Dashboard</a>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+            <h3>🎯 Personalized Suggestions</h3>
+            <p>Get tailored recommendations for your mental health</p>
+            <a href="/personalized_suggestions" style="display: inline-block; background: #00cec9; color: white; text-decoration: none; padding: 10px 20px; border-radius: 5px; margin-top: 15px;">View Suggestions</a>
+        </div>
+        
+        <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+            <h3>📚 Resources</h3>
+            <p>Access mental health resources and support</p>
+            <a href="/resources" style="display: inline-block; background: #a29bfe; color: white; text-decoration: none; padding: 10px 20px; border-radius: 5px; margin-top: 15px;">Browse Resources</a>
+        </div>
+        
+        <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center;">
+            <h3>👥 Community</h3>
+            <p>Connect with others and share experiences</p>
+            <a href="/community" style="display: inline-block; background: #fd79a8; color: white; text-decoration: none; padding: 10px 20px; border-radius: 5px; margin-top: 15px;">Join Community</a>
+        </div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 30px;">
+        <a href="/logout" style="color: white; text-decoration: none; padding: 10px 20px; background: rgba(255,255,255,0.2); border-radius: 25px;">🚪 Logout</a>
+    </div>
+</body>
+</html>

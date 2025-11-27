@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized Suggestions - Mental Health Prediction</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .navigation {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 15px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            background: rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .suggestions-container {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .suggestions-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .suggestions-title {
+            font-size: 2rem;
+            color: #4a5568;
+            margin: 0;
+        }
+
+        .refresh-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .refresh-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .suggestions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+        }
+
+        .suggestion-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-left: 5px solid;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .suggestion-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .suggestion-card.completed {
+            opacity: 0.7;
+            background: #f7fafc;
+        }
+
+        .suggestion-card.completed::after {
+            content: "✓ Completed";
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #48bb78;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        /* Priority-based border colors */
+        .suggestion-card[data-priority="1.0"] { border-left-color: #e53e3e; }
+        .suggestion-card[data-priority="0.9"] { border-left-color: #dd6b20; }
+        .suggestion-card[data-priority="0.8"] { border-left-color: #d69e2e; }
+        .suggestion-card[data-priority="0.7"] { border-left-color: #38a169; }
+        .suggestion-card[data-priority="0.6"] { border-left-color: #3182ce; }
+        .suggestion-card[data-priority="0.5"] { border-left-color: #805ad5; }
+
+        .suggestion-type {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 15px;
+        }
+
+        /* Type-based colors */
+        .type-professional { background: #fed7d7; color: #c53030; }
+        .type-crisis { background: #fed7d7; color: #c53030; }
+        .type-workplace { background: #feebc8; color: #c05621; }
+        .type-wellness { background: #c6f6d5; color: #2f855a; }
+        .type-lifestyle { background: #bee3f8; color: #2c5282; }
+        .type-physical { background: #e9d8fd; color: #6b46c1; }
+        .type-stress { background: #fbb6ce; color: #b83280; }
+        .type-mood { background: #fef5e7; color: #c05621; }
+        .type-social { background: #e6fffa; color: #319795; }
+        .type-education { background: #edf2f7; color: #4a5568; }
+        .type-nutrition { background: #f0fff4; color: #38a169; }
+        .type-hobby { background: #faf5ff; color: #805ad5; }
+        .type-prevention { background: #e6fffa; color: #319795; }
+        .type-resources { background: #edf2f7; color: #4a5568; }
+
+        .suggestion-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .suggestion-description {
+            color: #4a5568;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .suggestion-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .complete-btn {
+            background: #48bb78;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .complete-btn:hover {
+            background: #38a169;
+            transform: translateY(-1px);
+        }
+
+        .priority-indicator {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #e2e8f0;
+        }
+
+        .priority-high { background: #e53e3e; }
+        .priority-medium { background: #d69e2e; }
+        .priority-low { background: #38a169; }
+
+        .no-suggestions {
+            text-align: center;
+            padding: 60px 20px;
+            color: #718096;
+        }
+
+        .no-suggestions h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .no-suggestions p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .flash-messages {
+            margin-bottom: 20px;
+        }
+
+        .flash-message {
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .flash-success {
+            background: #c6f6d5;
+            color: #2f855a;
+            border: 1px solid #9ae6b4;
+        }
+
+        .flash-error {
+            background: #fed7d7;
+            color: #c53030;
+            border: 1px solid #feb2b2;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .suggestions-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .suggestions-header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 Personalized Suggestions</h1>
+            <p>Tailored recommendations based on your mental health journey</p>
+        </div>
+
+        <div class="navigation">
+            <div class="nav-links">
+                <a href="{{ url_for('home') }}" class="nav-link">🏠 Home</a>
+                <a href="{{ url_for('pred') }}" class="nav-link">📊 Assessment</a>
+                <a href="{{ url_for('progress_dashboard') }}" class="nav-link">📈 Progress</a>
+                <a href="{{ url_for('resources') }}" class="nav-link">📚 Resources</a>
+                <a href="{{ url_for('community') }}" class="nav-link">👥 Community</a>
+                <a href="{{ url_for('logout') }}" class="nav-link">🚪 Logout</a>
+            </div>
+        </div>
+
+        <div class="suggestions-container">
+            <!-- Flash Messages -->
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    <div class="flash-messages">
+                        {% for category, message in messages %}
+                            <div class="flash-message flash-{{ category }}">{{ message }}</div>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            {% endwith %}
+
+            <div class="suggestions-header">
+                <h2 class="suggestions-title">Your Personalized Recommendations</h2>
+                <a href="{{ url_for('refresh_suggestions') }}" class="refresh-btn">
+                    🔄 Refresh Suggestions
+                </a>
+            </div>
+
+            {% if suggestions %}
+                <div class="suggestions-grid">
+                    {% for suggestion in suggestions %}
+                        <div class="suggestion-card {% if suggestion.is_completed %}completed{% endif %}" 
+                             data-priority="{{ suggestion.priority_score or suggestion.priority or 0.5 }}">
+                            
+                            <div class="priority-indicator 
+                                {% if (suggestion.priority_score or suggestion.priority or 0.5) >= 0.8 %}priority-high
+                                {% elif (suggestion.priority_score or suggestion.priority or 0.5) >= 0.6 %}priority-medium
+                                {% else %}priority-low{% endif %}">
+                            </div>
+
+                            <div class="suggestion-type type-{{ suggestion.suggestion_type or suggestion.type }}">
+                                {{ (suggestion.suggestion_type or suggestion.type).title() }}
+                            </div>
+
+                            <h3 class="suggestion-title">{{ suggestion.title }}</h3>
+                            
+                            <p class="suggestion-description">{{ suggestion.description }}</p>
+
+                            {% if not suggestion.is_completed %}
+                                <div class="suggestion-actions">
+                                    <a href="{{ url_for('mark_suggestion_complete', suggestion_id=suggestion.id) }}" 
+                                       class="complete-btn">✓ Mark Complete</a>
+                                </div>
+                            {% endif %}
+                        </div>
+                    {% endfor %}
+                </div>
+            {% else %}
+                <div class="no-suggestions">
+                    <h3>🌟 Welcome to Your Personalized Journey!</h3>
+                    <p>Complete your first mental health assessment to receive personalized suggestions tailored to your needs.</p>
+                    <br>
+                    <a href="{{ url_for('pred') }}" class="refresh-btn">Take Assessment</a>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <script>
+        // Auto-hide flash messages after 5 seconds
+        setTimeout(function() {
+            const flashMessages = document.querySelectorAll('.flash-message');
+            flashMessages.forEach(function(message) {
+                message.style.opacity = '0';
+                message.style.transform = 'translateY(-20px)';
+                setTimeout(function() {
+                    message.remove();
+                }, 300);
+            });
+        }, 5000);
+
+        // Add smooth scrolling for better UX
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+

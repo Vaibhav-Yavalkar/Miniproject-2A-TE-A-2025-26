@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mental Health Resources</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .crisis-alert {
+            background: linear-gradient(135deg, #e17055, #d63031);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            text-align: center;
+            border: 3px solid #fff;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .resource-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .resource-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .resource-card h3 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 10px;
+        }
+
+        .resource-item {
+            background: #f8f9fa;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid #74b9ff;
+            transition: background 0.3s ease;
+        }
+
+        .resource-item:hover {
+            background: #e3f2fd;
+        }
+
+        .resource-item h4 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .resource-item p {
+            color: #666;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+
+        .resource-item a {
+            color: #0984e3;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            padding: 5px 10px;
+            background: #e3f2fd;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        .resource-item a:hover {
+            background: #bbdefb;
+        }
+
+        .phone-number {
+            background: #00b894;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 5px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            border: 2px solid rgba(255,255,255,0.3);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 10px 20px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 25px;
+            transition: background 0.3s ease;
+        }
+
+        .footer a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .resources-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 Mental Health Resources</h1>
+            <p>Comprehensive support and resources for your mental health journey</p>
+        </div>
+
+        <!-- Crisis Alert -->
+        <div class="crisis-alert">
+            <h2>🚨 India 24/7 Crisis Support</h2>
+            <p style="font-size: 1.2rem; margin: 20px 0;">
+                If you are in crisis, use these official helplines. Times shown are IST.
+            </p>
+            <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+                <div class="phone-number">112 - Emergency Services (India)</div>
+                <div class="phone-number">1800-599-0019 - KIRAN Mental Health Helpline (24x7)</div>
+            </div>
+            <p style="margin-top: 20px; font-size: 0.9rem;">
+                Services are confidential and available in English and multiple Indian languages
+            </p>
+        </div>
+
+        <!-- Resources Grid -->
+        <div class="resources-grid">
+            <!-- Professional Help -->
+            <div class="resource-card">
+                <div class="icon">🏥</div>
+                <h3>Professional Help</h3>
+                
+                <div class="resource-item">
+                    <h4>Find a Therapist</h4>
+                    <p>Connect with licensed mental health professionals in your area</p>
+                    <a href="https://www.psychologytoday.com/us/therapists" target="_blank">Psychology Today Directory</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>GoodTherapy</h4>
+                    <p>Search for therapists, counselors, and treatment centers</p>
+                    <a href="https://www.goodtherapy.org/find-therapist.html" target="_blank">GoodTherapy Directory</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>American Psychiatric Association</h4>
+                    <p>Find psychiatrists and mental health information</p>
+                    <a href="https://www.psychiatry.org/patients-families" target="_blank">APA Resources</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>BetterHelp</h4>
+                    <p>Online therapy platform with licensed counselors</p>
+                    <a href="https://www.betterhelp.com/" target="_blank">Start Online Therapy</a>
+                </div>
+            </div>
+
+            <!-- Crisis Support -->
+            <div class="resource-card">
+                <div class="icon">🆘</div>
+                <h3>Crisis Support (India)</h3>
+                
+                <div class="resource-item">
+                    <h4>KIRAN Mental Health Helpline (MoSJE, Govt. of India)</h4>
+                    <p>24x7 pan-India mental health counselling</p>
+                    <div class="phone-number">1800-599-0019 (24x7, IST)</div>
+                    <a href="https://www.mosje.gov.in/" target="_blank">More Info (Ministry)</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>NIMHANS Helpline</h4>
+                    <p>National Institute of Mental Health and Neurosciences</p>
+                    <div class="phone-number">080-4611-0007 (Mon–Fri, 9:30 AM–5:30 PM IST)</div>
+                    <a href="https://nimhans.ac.in/" target="_blank">Visit Website</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>iCALL (TISS)</h4>
+                    <p>TISS telephone/email/chat counselling service</p>
+                    <div class="phone-number">+91-9152987821 (Mon–Sat, 10 AM–8 PM IST)</div>
+                    <a href="https://icallhelpline.org/" target="_blank">Visit Website</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>AASRA</h4>
+                    <p>Mumbai-based crisis intervention (24/7)</p>
+                    <div class="phone-number">+91-22-27546669 (24x7, IST)</div>
+                    <a href="https://www.aasra.info/" target="_blank">Visit Website</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>SNEHA Foundation (Chennai)</h4>
+                    <p>24/7 crisis support</p>
+                    <div class="phone-number">+91-44-24640050 (24x7, IST)</div>
+                    <a href="https://snehaindia.org/" target="_blank">Visit Website</a>
+                </div>
+            </div>
+
+            <!-- Educational Resources -->
+            <div class="resource-card">
+                <div class="icon">📖</div>
+                <h3>Educational Resources</h3>
+                
+                <div class="resource-item">
+                    <h4>NAMI (National Alliance on Mental Illness)</h4>
+                    <p>Education, support groups, and advocacy for mental health</p>
+                    <a href="https://www.nami.org/Support-Education" target="_blank">NAMI Education</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>MentalHealth.gov</h4>
+                    <p>Government resources and information about mental health</p>
+                    <a href="https://www.mentalhealth.gov/" target="_blank">Visit Website</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>Mind (UK)</h4>
+                    <p>Mental health information and support resources</p>
+                    <a href="https://www.mind.org.uk/information-support/" target="_blank">Mind Information</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>Mental Health America</h4>
+                    <p>Resources, screening tools, and mental health advocacy</p>
+                    <a href="https://www.mhanational.org/" target="_blank">Visit Website</a>
+                </div>
+            </div>
+
+            <!-- Self-Help Tools -->
+            <div class="resource-card">
+                <div class="icon">🧘</div>
+                <h3>Self-Help Tools</h3>
+                
+                <div class="resource-item">
+                    <h4>Headspace</h4>
+                    <p>Meditation and mindfulness app for stress relief</p>
+                    <a href="https://www.headspace.com/" target="_blank">Start Meditating</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>Calm</h4>
+                    <p>Relaxation app with sleep stories and meditation</p>
+                    <a href="https://www.calm.com/" target="_blank">Find Calm</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>Woebot</h4>
+                    <p>AI-powered therapy chatbot for mood tracking</p>
+                    <a href="https://www.woebot.io/" target="_blank">Chat with Woebot</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>MoodTools</h4>
+                    <p>Depression self-help tools and resources</p>
+                    <a href="https://www.moodtools.org/" target="_blank">Visit Website</a>
+                </div>
+            </div>
+
+            <!-- Support Groups -->
+            <div class="resource-card">
+                <div class="icon">👥</div>
+                <h3>Support Groups</h3>
+                
+                <div class="resource-item">
+                    <h4>NAMI Support Groups</h4>
+                    <p>Peer-led support groups for individuals and families</p>
+                    <a href="https://www.nami.org/Support-Education/Support-Groups" target="_blank">Find Groups</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>Depression and Bipolar Support Alliance</h4>
+                    <p>Support groups for mood disorders</p>
+                    <a href="https://www.dbsalliance.org/support/chapters-and-support-groups/" target="_blank">Find Groups</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>Anxiety and Depression Association</h4>
+                    <p>Support groups for anxiety and depression</p>
+                    <a href="https://adaa.org/supportgroups" target="_blank">Find Groups</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>Online Support Communities</h4>
+                    <p>Virtual support groups and forums</p>
+                    <a href="https://www.7cups.com/" target="_blank">7 Cups</a>
+                </div>
+            </div>
+
+            <!-- Workplace Mental Health -->
+            <div class="resource-card">
+                <div class="icon">💼</div>
+                <h3>Workplace Mental Health</h3>
+                
+                <div class="resource-item">
+                    <h4>Mental Health America - Workplace</h4>
+                    <p>Resources for workplace mental health and wellness</p>
+                    <a href="https://www.mhanational.org/workplace" target="_blank">Workplace Resources</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>Mind Share Partners</h4>
+                    <p>Workplace mental health training and consulting</p>
+                    <a href="https://www.mindsharepartners.org/" target="_blank">Visit Website</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>Employee Assistance Programs</h4>
+                    <p>Information about EAPs and workplace support</p>
+                    <a href="https://www.shrm.org/hr-today/trends-and-forecasting/research-and-surveys/pages/employee-assistance-programs.aspx" target="_blank">Learn About EAPs</a>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>Workplace Wellness</h4>
+                    <p>Strategies for maintaining mental health at work</p>
+                    <a href="https://www.cdc.gov/workplacehealthpromotion/initiatives/resource-center/case-studies/mental-health-and-stress-management.html" target="_blank">CDC Resources</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div style="text-align: center; margin: 30px 0;">
+            <a href="/home" class="btn">🏠 Home</a>
+            <a href="/pred" class="btn">🔄 New Assessment</a>
+            <a href="/progress_dashboard" class="btn">📊 Progress Dashboard</a>
+            <a href="/community" class="btn">👥 Community</a>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <a href="/home">🏠 Home</a>
+            <a href="/pred">🔄 New Assessment</a>
+            <a href="/progress_dashboard">📊 Progress Dashboard</a>
+            <a href="/community">👥 Community</a>
+            <a href="/logout">🚪 Logout</a>
+        </div>
+    </div>
+
+    <script>
+        // Add some interactive features
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate cards on load
+            const cards = document.querySelectorAll('.resource-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    card.style.transition = 'all 0.6s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+
+            // Add click handlers for resource links
+            const resourceLinks = document.querySelectorAll('.resource-item a');
+            resourceLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // Track resource clicks (you can add analytics here)
+                    console.log('Resource clicked:', this.href);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

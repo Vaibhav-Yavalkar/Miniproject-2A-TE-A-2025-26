@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Community Support - Mental Health</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .community-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 10px;
+        }
+
+        .support-group {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid #74b9ff;
+        }
+
+        .support-group h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .support-group p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .support-group .time {
+            background: #00b894;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .success-story {
+            background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+            color: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        .success-story h4 {
+            margin-bottom: 10px;
+        }
+
+        .success-story .quote {
+            font-style: italic;
+            margin: 10px 0;
+            padding: 10px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 5px;
+        }
+
+        .success-story .author {
+            text-align: right;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .chat-section {
+            background: linear-gradient(135deg, #fd79a8, #e84393);
+            color: white;
+        }
+
+        .chat-messages {
+            max-height: 300px;
+            overflow-y: auto;
+            margin: 20px 0;
+        }
+
+        .message {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+
+        .message .user {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .message .time {
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        .chat-input {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .chat-input input {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background: rgba(255,255,255,0.9);
+        }
+
+        .chat-input button {
+            padding: 10px 20px;
+            background: #00b894;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .chat-input button:hover {
+            background: #00a085;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            border: 2px solid rgba(255,255,255,0.3);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: #00b894;
+            border-color: #00b894;
+        }
+
+        .btn-primary:hover {
+            background: #00a085;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 10px 20px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 25px;
+            transition: background 0.3s ease;
+        }
+
+        .footer a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: rgba(255,255,255,0.1);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            .community-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>👥 Community Support</h1>
+            <p>Connect with others, share experiences, and find support in your mental health journey</p>
+        </div>
+
+        <!-- Community Stats -->
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">1,247</div>
+                <div class="stat-label">Community Members</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">156</div>
+                <div class="stat-label">Support Groups</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">89</div>
+                <div class="stat-label">Success Stories</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Peer Support</div>
+            </div>
+        </div>
+
+        <!-- Main Community Grid -->
+        <div class="community-grid">
+            <!-- Support Groups -->
+            <div class="card">
+                <div class="icon">🤝</div>
+                <h3>Support Groups</h3>
+                
+                <div class="support-group">
+                    <h4>Anxiety & Depression Support</h4>
+                    <p>A safe space for those dealing with anxiety and depression to share experiences and coping strategies.</p>
+                    <div class="time">Every Tuesday & Thursday, 7:00 PM EST</div>
+                    <button class="btn btn-primary">Join Group</button>
+                </div>
+                
+                <div class="support-group">
+                    <h4>Workplace Mental Health</h4>
+                    <p>Support for professionals dealing with workplace stress, burnout, and mental health challenges.</p>
+                    <div class="time">Every Monday, 6:00 PM EST</div>
+                    <button class="btn btn-primary">Join Group</button>
+                </div>
+                
+                <div class="support-group">
+                    <h4>Mindfulness & Wellness</h4>
+                    <p>Learn meditation, mindfulness techniques, and wellness practices for better mental health.</p>
+                    <div class="time">Every Wednesday, 8:00 PM EST</div>
+                    <button class="btn btn-primary">Join Group</button>
+                </div>
+                
+                <div class="support-group">
+                    <h4>Family & Friends Support</h4>
+                    <p>For family members and friends supporting loved ones with mental health challenges.</p>
+                    <div class="time">Every Saturday, 10:00 AM EST</div>
+                    <button class="btn btn-primary">Join Group</button>
+                </div>
+            </div>
+
+            <!-- Success Stories -->
+            <div class="card">
+                <div class="icon">🌟</div>
+                <h3>Success Stories</h3>
+                
+                <div class="success-story">
+                    <h4>Sarah's Journey to Recovery</h4>
+                    <div class="quote">
+                        "After struggling with depression for years, finding this community and getting professional help changed everything. I'm now living a life I never thought possible."
+                    </div>
+                    <div class="author">- Sarah M., 2 years in recovery</div>
+                </div>
+                
+                <div class="success-story">
+                    <h4>Mike's Workplace Transformation</h4>
+                    <div class="quote">
+                        "The workplace mental health group helped me set boundaries and prioritize my well-being. My career has never been better, and neither has my mental health."
+                    </div>
+                    <div class="author">- Mike R., 1 year in recovery</div>
+                </div>
+                
+                <div class="success-story">
+                    <h4>Emma's Anxiety Breakthrough</h4>
+                    <div class="quote">
+                        "Learning mindfulness techniques through this community gave me the tools to manage my anxiety. I'm now able to enjoy life without constant worry."
+                    </div>
+                    <div class="author">- Emma L., 6 months in recovery</div>
+                </div>
+                
+                <button class="btn btn-primary" style="width: 100%; margin-top: 20px;">Share Your Story</button>
+            </div>
+        </div>
+
+        <!-- Community Chat -->
+        <div class="card chat-section">
+            <div class="icon">💬</div>
+            <h3>Community Chat</h3>
+            <p>Connect with others in real-time. Share experiences, ask questions, and offer support.</p>
+            
+            <div class="chat-messages">
+                <div class="message">
+                    <div class="user">Alex (they/them)</div>
+                    <div>Hi everyone! I'm new here and looking for advice on managing work stress. Any tips?</div>
+                    <div class="time">2 minutes ago</div>
+                </div>
+                
+                <div class="message">
+                    <div class="user">Maria</div>
+                    <div>Welcome Alex! I found that taking short breaks every hour and practicing deep breathing really helps me with work stress.</div>
+                    <div class="time">1 minute ago</div>
+                </div>
+                
+                <div class="message">
+                    <div class="user">David</div>
+                    <div>I also recommend setting clear boundaries with work hours. It's okay to say no to extra work when you're already overwhelmed.</div>
+                    <div class="time">Just now</div>
+                </div>
+            </div>
+            
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message..." id="chatInput">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+
+        <!-- Expert Q&A -->
+        <div class="card">
+            <div class="icon">👨‍⚕️</div>
+            <h3>Expert Q&A Sessions</h3>
+            <p>Join live Q&A sessions with mental health professionals and experts.</p>
+            
+            <div class="support-group">
+                <h4>Dr. Jennifer Chen - Anxiety Management</h4>
+                <p>Licensed psychologist specializing in anxiety disorders and cognitive behavioral therapy.</p>
+                <div class="time">Next Session: Friday, 6:00 PM EST</div>
+                <button class="btn btn-primary">Register for Session</button>
+            </div>
+            
+            <div class="support-group">
+                <h4>Dr. Marcus Rodriguez - Workplace Wellness</h4>
+                <p>Organizational psychologist helping professionals maintain mental health in demanding work environments.</p>
+                <div class="time">Next Session: Sunday, 2:00 PM EST</div>
+                <button class="btn btn-primary">Register for Session</button>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div style="text-align: center; margin: 30px 0;">
+            <a href="/home" class="btn">🏠 Home</a>
+            <a href="/pred" class="btn">🔄 New Assessment</a>
+            <a href="/progress_dashboard" class="btn">📊 Progress Dashboard</a>
+            <a href="/resources" class="btn">📚 Resources</a>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <a href="/home">🏠 Home</a>
+            <a href="/pred">🔄 New Assessment</a>
+            <a href="/progress_dashboard">📊 Progress Dashboard</a>
+            <a href="/resources">📚 Resources</a>
+            <a href="/logout">🚪 Logout</a>
+        </div>
+    </div>
+
+    <script>
+        // Add some interactive features
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate cards on load
+            const cards = document.querySelectorAll('.card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    card.style.transition = 'all 0.6s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+
+            // Add click handlers for buttons
+            const buttons = document.querySelectorAll('.btn');
+            buttons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    if (this.textContent.includes('Join') || this.textContent.includes('Register')) {
+                        e.preventDefault();
+                        alert('Feature coming soon! This would integrate with a real community platform.');
+                    }
+                });
+            });
+        });
+
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            
+            if (message) {
+                const chatMessages = document.querySelector('.chat-messages');
+                const newMessage = document.createElement('div');
+                newMessage.className = 'message';
+                newMessage.innerHTML = `
+                    <div class="user">You</div>
+                    <div>${message}</div>
+                    <div class="time">Just now</div>
+                `;
+                chatMessages.appendChild(newMessage);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+                input.value = '';
+            }
+        }
+
+        // Allow Enter key to send messages
+        document.getElementById('chatInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mental Health Assessment Results</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .result-card {
+            grid-column: 1 / -1;
+            text-align: center;
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+        }
+
+        .risk-level {
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 10px;
+            background: rgba(255,255,255,0.2);
+        }
+
+        .risk-low { background: linear-gradient(135deg, #00b894, #00a085); }
+        .risk-medium { background: linear-gradient(135deg, #fdcb6e, #e17055); }
+        .risk-high { background: linear-gradient(135deg, #e17055, #d63031); }
+
+        .recommendations {
+            background: linear-gradient(135deg, #74b9ff, #0984e3);
+            color: white;
+        }
+
+        .resources {
+            background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+            color: white;
+        }
+
+        .progress-tracking {
+            background: linear-gradient(135deg, #fd79a8, #e84393);
+            color: white;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+            padding-bottom: 10px;
+        }
+
+        .recommendation-item {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid rgba(255,255,255,0.5);
+        }
+
+        .resource-item {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+
+        .resource-item:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .resource-item a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .progress-form {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .progress-form input, .progress-form select {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: none;
+            border-radius: 5px;
+            background: rgba(255,255,255,0.9);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            border: 2px solid rgba(255,255,255,0.3);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: #00b894;
+            border-color: #00b894;
+        }
+
+        .btn-primary:hover {
+            background: #00a085;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 10px 20px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 25px;
+            transition: background 0.3s ease;
+        }
+
+        .footer a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .crisis-alert {
+            background: linear-gradient(135deg, #e17055, #d63031);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+            border: 3px solid #fff;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧠 Mental Health Assessment Results</h1>
+            <p>Your personalized mental health analysis and recommendations</p>
+        </div>
+
+        <!-- Main Result Card -->
+        <div class="card result-card">
+            <h2 class="section-title">Assessment Summary</h2>
+            <div class="risk-level {{ 'risk-high' if 'requires' in y else 'risk-low' }}">
+                {% if 'requires' in y %}
+                    ⚠️ HIGH RISK - Professional Help Recommended
+                {% else %}
+                    ✅ LOW RISK - Self-Care Recommended
+                {% endif %}
+            </div>
+            <p style="font-size: 1.2rem; margin: 20px 0;">{{ y }}</p>
+            
+            <!-- Crisis Alert for High Risk -->
+            {% if 'requires' in y %}
+            <div class="crisis-alert">
+                <h3>🚨 Crisis Support Available 24/7</h3>
+                <p><strong>National Suicide Prevention Lifeline:</strong> 988</p>
+                <p><strong>Crisis Text Line:</strong> Text HOME to 741741</p>
+                <p>You're not alone. Help is available right now.</p>
+            </div>
+            {% endif %}
+        </div>
+
+        <!-- Detailed Analysis Grid -->
+        <div class="main-content">
+            <!-- Recommendations -->
+            <div class="card recommendations">
+                <h3 class="section-title">📋 Personalized Recommendations</h3>
+                
+                {% if 'requires' in y %}
+                    <div class="recommendation-item">
+                        <h4>🔴 Immediate Actions</h4>
+                        <p>• Schedule an appointment with a mental health professional</p>
+                        <p>• Consider therapy or counseling sessions</p>
+                        <p>• Discuss medication options with a psychiatrist</p>
+                    </div>
+                    
+                    <div class="recommendation-item">
+                        <h4>🟡 Short-term Strategies</h4>
+                        <p>• Practice daily mindfulness or meditation</p>
+                        <p>• Establish a regular sleep schedule</p>
+                        <p>• Engage in physical activity 3-4 times per week</p>
+                        <p>• Limit alcohol and caffeine intake</p>
+                    </div>
+                    
+                    <div class="recommendation-item">
+                        <h4>🟢 Long-term Wellness</h4>
+                        <p>• Build a support network of friends and family</p>
+                        <p>• Develop healthy coping mechanisms</p>
+                        <p>• Consider joining support groups</p>
+                        <p>• Maintain regular check-ins with healthcare providers</p>
+                    </div>
+                {% else %}
+                    <div class="recommendation-item">
+                        <h4>🟢 Preventive Care</h4>
+                        <p>• Continue current healthy habits</p>
+                        <p>• Regular exercise and balanced nutrition</p>
+                        <p>• Maintain social connections</p>
+                        <p>• Practice stress management techniques</p>
+                    </div>
+                    
+                    <div class="recommendation-item">
+                        <h4>🟡 Self-Monitoring</h4>
+                        <p>• Keep a mood journal</p>
+                        <p>• Regular self-assessment</p>
+                        <p>• Stay aware of stress triggers</p>
+                        <p>• Seek help if symptoms worsen</p>
+                    </div>
+                {% endif %}
+            </div>
+
+            <!-- Resources -->
+            <div class="card resources">
+                <h3 class="section-title">📚 Resources & Support</h3>
+                
+                <div class="resource-item">
+                    <h4>🏥 Professional Help</h4>
+                    <p><a href="https://www.psychologytoday.com/us/therapists" target="_blank">Find a Therapist</a></p>
+                    <p><a href="https://www.goodtherapy.org/find-therapist.html" target="_blank">GoodTherapy Directory</a></p>
+                    <p><a href="https://www.psychiatry.org/patients-families" target="_blank">American Psychiatric Association</a></p>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>📱 Crisis Support</h4>
+                    <p><strong>988</strong> - Suicide & Crisis Lifeline</p>
+                    <p><strong>Text HOME to 741741</strong> - Crisis Text Line</p>
+                    <p><a href="https://www.crisistextline.org/" target="_blank">Crisis Text Line</a></p>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>📖 Educational Resources</h4>
+                    <p><a href="https://www.nami.org/Support-Education" target="_blank">NAMI Education</a></p>
+                    <p><a href="https://www.mind.org.uk/information-support/" target="_blank">Mind Information</a></p>
+                    <p><a href="https://www.mentalhealth.gov/" target="_blank">MentalHealth.gov</a></p>
+                </div>
+                
+                <div class="resource-item">
+                    <h4>🧘 Self-Help Tools</h4>
+                    <p><a href="https://www.headspace.com/" target="_blank">Headspace (Meditation)</a></p>
+                    <p><a href="https://www.calm.com/" target="_blank">Calm (Relaxation)</a></p>
+                    <p><a href="https://www.woebot.io/" target="_blank">Woebot (AI Therapy)</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Tracking -->
+        <div class="card progress-tracking">
+            <h3 class="section-title">📊 Track Your Progress</h3>
+            <p>Monitor your mental health journey and see improvements over time.</p>
+            
+            <form class="progress-form" action="/save_progress" method="POST">
+                <h4>Today's Mood Check-in</h4>
+                <select name="mood" required>
+                    <option value="">How are you feeling today?</option>
+                    <option value="excellent">😊 Excellent</option>
+                    <option value="good">🙂 Good</option>
+                    <option value="okay">😐 Okay</option>
+                    <option value="poor">😔 Poor</option>
+                    <option value="terrible">😢 Terrible</option>
+                </select>
+                
+                <select name="stress_level" required>
+                    <option value="">Stress Level</option>
+                    <option value="1">1 - Very Low</option>
+                    <option value="2">2 - Low</option>
+                    <option value="3">3 - Moderate</option>
+                    <option value="4">4 - High</option>
+                    <option value="5">5 - Very High</option>
+                </select>
+                
+                <input type="text" name="notes" placeholder="Any notes about today (optional)">
+                
+                <button type="submit" class="btn btn-primary">Save Progress</button>
+            </form>
+            
+            <div style="margin-top: 20px;">
+                <a href="/progress_dashboard" class="btn">View Progress Dashboard</a>
+                <a href="/export_progress" class="btn">Export Progress Report</a>
+            </div>
+        </div>
+
+        <!-- Personalized Suggestions Call-to-Action -->
+        <div class="card" style="background: linear-gradient(135deg, #00cec9, #00b894); color: white; text-align: center; margin: 30px 0;">
+            <h3 class="section-title">🎯 Get Your Personalized Suggestions</h3>
+            <p style="font-size: 1.1rem; margin-bottom: 20px;">
+                Based on your assessment results, we've generated personalized recommendations just for you. 
+                These suggestions are tailored to your specific needs and can help guide your mental health journey.
+            </p>
+            <a href="/personalized_suggestions" class="btn" style="background: rgba(255,255,255,0.2); font-size: 1.1rem; padding: 15px 30px;">
+                View My Personalized Suggestions
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <a href="/home">🏠 Home</a>
+            <a href="/pred">🔄 New Assessment</a>
+            <a href="/personalized_suggestions">🎯 Suggestions</a>
+            <a href="/resources">📚 Resources</a>
+            <a href="/community">👥 Community</a>
+            <a href="/logout">🚪 Logout</a>
+        </div>
+    </div>
+
+    <script>
+        // Add some interactive features
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate cards on load
+            const cards = document.querySelectorAll('.card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    card.style.transition = 'all 0.6s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+
+            // Add click handlers for resource links
+            const resourceLinks = document.querySelectorAll('.resource-item a');
+            resourceLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // Track resource clicks (you can add analytics here)
+                    console.log('Resource clicked:', this.href);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

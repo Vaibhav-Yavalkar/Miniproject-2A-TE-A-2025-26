@@ -1,0 +1,321 @@
+A. What is HTTP? Explain its working along with request and response example.
+
+(5 Marks)
+
+HTTP (HyperText Transfer Protocol) is a communication protocol used for transferring data between a client (browser) and a web server. It follows a request-response model.
+
+Working of HTTP:
+
+The client (like a browser) sends an HTTP request to the server.
+
+The server processes the request and sends back an HTTP response.
+
+The response contains the requested data (like a web page, image, etc.).
+
+Example:
+
+Request:
+
+GET /index.html HTTP/1.1
+Host: www.example.com
+
+
+Response:
+
+HTTP/1.1 200 OK
+Content-Type: text/html
+
+<html>
+  <body>Welcome to Example Website!</body>
+</html>
+
+B. JavaScript to change background color using buttons.
+
+(5 Marks)
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Change Background Color</title>
+  <script>
+    function changeColor(color) {
+      document.body.style.backgroundColor = color;
+    }
+  </script>
+</head>
+<body>
+  <button onclick="changeColor('red')">RED</button>
+  <button onclick="changeColor('green')">GREEN</button>
+</body>
+</html>
+
+C. Create a simple HTTP server using Node.js
+
+(5 Marks)
+
+// server.js
+const http = require('http');
+
+const server = http.createServer((req, res) => {
+  res.writeHead(200, {'Content-Type': 'text/plain'});
+  res.end('Welcome to Node.js HTTP Server!');
+});
+
+server.listen(3000, () => {
+  console.log('Server running at http://localhost:3000/');
+});
+
+
+Output:
+When you open http://localhost:3000/
+ in your browser, it displays:
+
+Welcome to Node.js HTTP Server!
+
+D. Components in React — Create Class Component “Car”
+
+(5 Marks)
+
+Car.js
+
+import React, { Component } from 'react';
+
+class Car extends Component {
+  render() {
+    return <h2>I am a Car Component!</h2>;
+  }
+}
+
+export default Car;
+
+
+index.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+import Car from './Car';
+
+ReactDOM.render(<Car />, document.getElementById('root'));
+
+Q2
+A. JavaScript Validation for Username, Password, and Email
+
+(10 Marks)
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Validation</title>
+  <script>
+    function validateForm() {
+      var user = document.getElementById("username").value;
+      var pass = document.getElementById("password").value;
+      var email = document.getElementById("email").value;
+
+      if (user === "" || pass === "") {
+        alert("Username and Password cannot be blank!");
+        return false;
+      }
+      if (pass.length < 8) {
+        alert("Password must be at least 8 characters long!");
+        return false;
+      }
+      if (email.indexOf("@") === -1) {
+        alert("Email must contain @ symbol!");
+        return false;
+      }
+      alert("Form submitted successfully!");
+      return true;
+    }
+  </script>
+</head>
+<body>
+  <form onsubmit="return validateForm()">
+    Username: <input type="text" id="username"><br><br>
+    Password: <input type="password" id="password"><br><br>
+    Email: <input type="text" id="email"><br><br>
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>
+
+B. Single Page Application (SPA) and React JSX Example
+
+(10 Marks)
+
+Single Page Application (SPA):
+A SPA loads a single HTML page and dynamically updates the content using JavaScript without reloading the page. Frameworks like React are commonly used to build SPAs.
+
+React JSX:
+JSX is a syntax extension of JavaScript used in React to write HTML elements directly in JavaScript.
+
+Example:
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+const greeting = <h1>Hello! Welcome to React</h1>;
+
+ReactDOM.render(greeting, document.getElementById('root'));
+
+Q3
+A1. JavaScript to accept two numbers and display their sum using pop-up box
+
+(6 Marks)
+
+<script>
+  var num1 = parseInt(prompt("Enter first number:"));
+  var num2 = parseInt(prompt("Enter second number:"));
+  var sum = num1 + num2;
+  alert("Sum = " + sum);
+</script>
+
+A2. React Hooks – Concept, Rules, and Example (useState)
+
+(6 Marks)
+
+Concept:
+Hooks are special functions in React that allow you to use state and other React features in functional components.
+
+Rules for using Hooks:
+
+Hooks can only be called inside React function components.
+
+Hooks must be called at the top level (not inside loops or conditions).
+
+Hooks names always start with “use”.
+
+Example using useState:
+
+import React, { useState } from 'react';
+
+function ClickCounter() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <div>
+      <p>Button clicked {count} times</p>
+      <button onClick={() => setCount(count + 1)}>CLICK</button>
+    </div>
+  );
+}
+
+export default ClickCounter;
+
+B. React Component Lifecycle (with Diagram)
+
+(8 Marks)
+
+Phases:
+
+Mounting – Component is created and inserted (Methods: constructor, componentDidMount).
+
+Updating – Component re-renders when state or props change (componentDidUpdate).
+
+Unmounting – Component is removed (componentWillUnmount).
+
+Diagram:
+
+Mounting → Updating → Unmounting
+constructor() → render() → componentDidMount()
+         ↘ state/props change ↙
+              componentDidUpdate()
+                    ↓
+             componentWillUnmount()
+
+Q4
+A. XML File – marksheet.xml
+
+(5 Marks)
+
+<?xml version="1.0" encoding="UTF-8"?>
+<marksheet>
+  <student>
+    <name>Dev Maru</name>
+    <rollno>25</rollno>
+    <semester>5</semester>
+    <subject name="Web Programming" marks="85"/>
+    <subject name="Database Management" marks="90"/>
+  </student>
+</marksheet>
+
+
+Well-formed XML:
+
+Has a single root element
+
+Properly closed tags
+
+Case-sensitive tags
+
+Proper nesting
+
+Valid XML:
+If it follows a DTD or XML Schema that defines structure and data types.
+
+B. Types of Node.js Modules & Core Modules
+
+(5 Marks)
+
+Types of Modules:
+
+Core Modules – Built into Node.js (e.g., http, fs, path).
+
+Local Modules – Created by users in local files.
+
+Third-Party Modules – Installed via npm (e.g., express, mongoose).
+
+Core Modules Examples:
+
+http – Create web servers.
+
+fs – File system operations.
+
+path – Work with file paths.
+
+url – Parse URLs.
+
+os – Get system information.
+
+C. Features of React.js
+
+(5 Marks)
+
+Component-Based Architecture
+
+Virtual DOM for fast rendering
+
+Reusable UI Components
+
+JSX for writing HTML in JavaScript
+
+Unidirectional Data Flow
+
+Support for Hooks and State Management
+
+D. 3-Tier Web Architecture
+
+(5 Marks)
+
+Diagram:
+
++-------------------+
+|  Presentation     |  → User Interface (HTML, CSS, JS)
++-------------------+
+          ↓
++-------------------+
+|  Application      |  → Business Logic (Node.js, Python, etc.)
++-------------------+
+          ↓
++-------------------+
+|  Data Layer       |  → Database (MySQL, MongoDB)
++-------------------+
+
+
+Explanation:
+
+Presentation Layer: Handles UI and user interaction.
+
+Application Layer: Processes user requests, applies business logic.
+
+Data Layer: Stores and manages data in databases.
